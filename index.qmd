@@ -3,73 +3,389 @@ title: "Welcome to DataFest 2027!"
 format: html
 ---
 
-![Participants, judges, and mentors at DataFest 2026](images/index2.JPG)
+```{=html}
+<style>
+:root {
+  --df-purple: #4E2A84;
+  --df-purple-dark: #3b1f63;
+  --df-purple-soft: rgba(78, 42, 132, 0.07);
+  --df-text: #2f2f35;
+  --df-muted: #6b7280;
+  --df-border: rgba(78, 42, 132, 0.14);
+  --df-shadow: 0 10px 24px rgba(46, 16, 84, 0.08);
+}
 
-Welcome to the official website of the annual **ASA DataFest** at Northwestern University! The event is hosted by the Department of Statistics and Data Science in collaborating with the ASA (American Statistical Association)
+/* ---------- Hero photo ---------- */
+.hero { margin: 0.5rem 0 1.75rem; }
+.hero img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: var(--df-shadow);
+  display: block;
+}
+.hero figcaption {
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--df-muted);
+  margin-top: 0.5rem;
+}
 
-DataFest is an **international competition** organized by the American Statistical Association and hosted at universities across the world. Students are provided with a **large dataset** inspired by a **real-world challenge** and attempt to use their skills in data visualization, exploratory data analysis, and machine learning to propose a solution within 48 hours (over a weekend).
+.lead {
+  font-size: 1.12rem;
+  line-height: 1.65;
+  color: var(--df-text);
+}
 
-Students, operating in teams of 3-5, benefit from working alongside graduate students, professors, and industry professionals as expert mentors. 
+/* ---------- Key facts ---------- */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+.fact {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-left: 5px solid var(--df-purple);
+  border-radius: 14px;
+  padding: 0.9rem 1.1rem;
+  box-shadow: var(--df-shadow);
+}
+.fact-label {
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--df-purple);
+  margin-bottom: 0.25rem;
+}
+.fact-main { font-size: 1.05rem; font-weight: 700; color: var(--df-text); line-height: 1.35; }
+.fact-sub  { font-size: 0.9rem; color: var(--df-muted); line-height: 1.45; margin-top: 0.2rem; }
+.fact-sub a, .fact-main a { color: var(--df-purple); }
+
+/* ---------- Sign-up banner ---------- */
+.cta {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 18px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  box-shadow: var(--df-shadow);
+}
+.cta-title { font-size: 1.25rem; font-weight: 800; }
+.cta-sub { opacity: 0.88; font-size: 0.95rem; }
+.cta-btn {
+  background: #fff;
+  color: var(--df-purple) !important;
+  font-weight: 800;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: transform 0.15s ease;
+}
+.cta-btn:hover { transform: translateY(-2px); }
+
+/* ---------- How it works (3 steps) ---------- */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1rem 0 1.25rem;
+}
+.step {
+  background: var(--df-purple-soft);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  position: relative;
+}
+.step-num {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: var(--df-purple);
+  color: #fff;
+  font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.step-day { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--df-purple); }
+.step-title { font-weight: 800; font-size: 1.05rem; color: var(--df-text); margin: 0.1rem 0 0.3rem; }
+.step-text { font-size: 0.92rem; color: var(--df-muted); line-height: 1.45; }
+
+/* ---------- Chips (judging criteria) ---------- */
+.chip-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.6rem 0 1rem; }
+.chip {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  color: var(--df-purple);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+
+/* ---------- Prizes ---------- */
+.prizes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin: 0.75rem 0 1.25rem;
+}
+.prize {
+  text-align: center;
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 14px;
+  padding: 0.8rem 0.5rem;
+  box-shadow: var(--df-shadow);
+}
+.prize-icon { font-size: 1.8rem; line-height: 1; }
+.prize-name { font-weight: 700; font-size: 0.95rem; margin-top: 0.35rem; color: var(--df-text); }
+
+/* ---------- Why participate ---------- */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.why-card {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 16px;
+  padding: 1.1rem 1.2rem;
+  box-shadow: var(--df-shadow);
+}
+.why-icon {
+  font-size: 1.6rem;
+  width: 48px; height: 48px;
+  border-radius: 12px;
+  background: var(--df-purple-soft);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 0.6rem;
+}
+.why-title { font-weight: 800; color: var(--df-text); font-size: 1.05rem; margin-bottom: 0.25rem; }
+.why-text { font-size: 0.93rem; color: var(--df-muted); line-height: 1.5; }
+
+/* ---------- Past events ---------- */
+.past-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.past-card {
+  border: 1px solid var(--df-border);
+  border-radius: 16px;
+  padding: 1rem 1.2rem;
+  background: #fff;
+  box-shadow: var(--df-shadow);
+}
+.past-year { font-size: 1.6rem; font-weight: 800; color: var(--df-purple); line-height: 1.1; }
+.past-text { font-size: 0.95rem; color: var(--df-text); line-height: 1.5; margin: 0.35rem 0 0.6rem; }
+.past-link {
+  font-weight: 700;
+  color: var(--df-purple) !important;
+  text-decoration: none !important;
+}
+.past-link:hover { text-decoration: underline !important; }
+
+.world-box {
+  background: var(--df-purple-soft);
+  border-radius: 16px;
+  padding: 1.1rem 1.3rem;
+  line-height: 1.6;
+}
+.world-stats { display: flex; flex-wrap: wrap; gap: 2rem; margin-bottom: 0.6rem; }
+.world-stat strong { display: block; font-size: 1.6rem; color: var(--df-purple); line-height: 1.1; }
+.world-stat span { font-size: 0.88rem; color: var(--df-muted); }
+
+.insta-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #E1306C;
+  color: white !important;
+  text-decoration: none !important;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+@media (max-width: 800px) {
+  .facts, .steps, .past-grid { grid-template-columns: 1fr; }
+  .prizes { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+
+<figure class="hero">
+  <img src="images/index2.JPG" alt="Participants, judges, and mentors at DataFest 2026">
+  <figcaption>Participants, judges, and mentors at DataFest 2026</figcaption>
+</figure>
+
+<p class="lead">
+  Welcome to the official website of the annual <strong>ASA DataFest</strong> at Northwestern University!
+  The event is hosted by the Department of Statistics and Data Science in collaboration with the
+  American Statistical Association (ASA).
+</p>
+
+<p>
+  DataFest is an <strong>international competition</strong> organized by the ASA and hosted at universities
+  across the world. Students receive a <strong>large dataset</strong> inspired by a <strong>real-world challenge</strong>
+  and use their skills in data visualization, exploratory data analysis, and machine learning to propose a
+  solution within 48 hours. Working in teams of 3–5, students are supported by graduate students, professors,
+  and industry professionals who serve as expert mentors.
+</p>
+```
 
 ## Event details
 
-**Date:** Friday, April 2 at 4 pm - Sunday, April 4 at 7:30 pm
+```{=html}
+<div class="facts">
+  <div class="fact">
+    <div class="fact-label">📅 When</div>
+    <div class="fact-main">Friday, April 2 – Sunday, April 4, 2027</div>
+    <div class="fact-sub">Starts Friday at 4:00 pm · Ends Sunday at 7:30 pm · <a href="schedule.html">Full schedule</a></div>
+  </div>
+  <div class="fact">
+    <div class="fact-label">📍 Where</div>
+    <div class="fact-main"><a href="https://www.google.com/maps?q=Guild+Lounge,+Scott+Hall,+601+University+Pl,+Evanston,+IL+60208" target="_blank">Guild Lounge, Scott Hall (Evanston)</a></div>
+    <div class="fact-sub">All three days. On Friday &amp; Saturday, UChicago students may instead join at UChicago (location to be announced). Everyone attends in person.</div>
+  </div>
+  <div class="fact">
+    <div class="fact-label">🎓 Who can compete</div>
+    <div class="fact-main">Undergraduates at Northwestern &amp; UChicago</div>
+    <div class="fact-sub">Teams of 3–5 students</div>
+  </div>
+  <div class="fact">
+    <div class="fact-label">🤝 Get involved</div>
+    <div class="fact-main">Mentors &amp; volunteers welcome</div>
+    <div class="fact-sub">Graduate students from both universities are invited to mentor teams, and volunteers help run the event.</div>
+  </div>
+</div>
 
-**Venue:** 
+<div class="cta">
+  <div>
+    <div class="cta-title">Ready to join DataFest 2027?</div>
+    <div class="cta-sub">Sign up as a participant, mentor, or volunteer.</div>
+  </div>
+  <a class="cta-btn" href="signup.html">Sign up →</a>
+</div>
+```
 
-* 2-3 Apr 2027: [Guild Lounge (Evanaton)](https://www.google.com/maps/place/Scott+Hall/@42.0515594,-87.6801948,17z/data=!3m1!4b1!4m6!3m5!1s0x880fd074ca661347:0xb3d0721c09135496!8m2!3d42.0515594!4d-87.6776199!16s%2Fg%2F1tdwfjbm?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D) / UChicago location
+### How it works
 
-University of Chicago students are welcome to join us at Guild Lounge at Northwestern University. However, they may also join the event at UChicago (location to be announced).
+```{=html}
+<div class="steps">
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-day">Friday evening</div>
+    <div class="step-title">Get the data</div>
+    <div class="step-text">The dataset and an open-ended challenge are revealed. Teams plan their strategy with mentors.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-day">Saturday</div>
+    <div class="step-title">Dig in</div>
+    <div class="step-text">A full day of analysis, with mentors from academia and industry on hand to advise.</div>
+  </div>
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-day">Sunday</div>
+    <div class="step-title">Present &amp; win</div>
+    <div class="step-text">Teams present to a panel of faculty and industry judges, followed by a careers panel and awards.</div>
+  </div>
+</div>
 
-* 4 Apr 2026: [Guild lounge (Evanston)](https://www.google.com/maps/place/Scott+Hall/@42.0515594,-87.6801948,17z/data=!3m1!4b1!4m6!3m5!1s0x880fd074ca661347:0xb3d0721c09135496!8m2!3d42.0515594!4d-87.6776199!16s%2Fg%2F1tdwfjbm?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D) 
+<p><strong>Teams are judged on:</strong></p>
+<div class="chip-row">
+  <span class="chip">Quality of recommendations</span>
+  <span class="chip">Soundness of analysis</span>
+  <span class="chip">Clarity of presentation</span>
+  <span class="chip">Data visualization</span>
+  <span class="chip">Use of external data</span>
+  <span class="chip">Creativity</span>
+</div>
 
-All competitors will need to be at the venue in-person. 
+<p><strong>Prizes:</strong></p>
+<div class="prizes">
+  <div class="prize"><div class="prize-icon">🥇</div><div class="prize-name">First place</div></div>
+  <div class="prize"><div class="prize-icon">🥈</div><div class="prize-name">Second place</div></div>
+  <div class="prize"><div class="prize-icon">🥉</div><div class="prize-name">Third place</div></div>
+  <div class="prize"><div class="prize-icon">⭐</div><div class="prize-name">People's choice</div></div>
+</div>
 
-**Sign-up:** Please sign up on the [Sign Up](https://nustat.github.io/2027-datafest/signup.html) page.
-
-**Participants:** All UG students of **Northwestern University** and **University of Chicago** are invited to participate, while graduate students from both universities are invited to mentor student teams. We are also inviting volunteers from each university to help us organize and run the event.
-
-Students will be provided with a dataset and an open-ended goal on Friday evening. By Sunday afternoon, they will have to develop and present solutions to a panel of judges comprised of faculty and industry professionals. There will be prizes for first, second, and third place, and a people's choice award. Teams will be evaluated on the quality of their recommendations, soundness of analysis, clarity of presentation, data visualization, use of external data, and overall creativity. Graduate students and industry professionals will be mentoring student teams as they develop their solution.
-
-The event also includes a keynote speech from a leading industry expert, and a panel discussion on *Careers in data science* comprising of both faculty and industry professionals.
+<p>
+  The event also features a <strong>keynote</strong> from a leading industry expert and a
+  <strong>panel discussion on <em>Careers in Data Science</em></strong> with faculty and industry professionals.
+</p>
+```
 
 ## Why participate in DataFest?
 
-* ASA DataFest is a great opportunity to **gain experience** that employers are looking for. Having worked on a data analysis problem at this scale will certainly help make student a good candidate for any position that **involves analysis and critical thinking**, and will provide a concrete example to **demonstrate experience during interviews**.
-
-* Students will get the opportunity to **interact with data scientists** from industry and academia, to get some insights about a data science career.
-
-* Students can **apply classroom skills** to real-world problems, **gaining hands-on experience** that accelerates their growth as data scientists.
-
-* Students will **build connections** and be a part of a strong peer data science community
-
-* Lastly, students will **enjoy** a dynamic, inspiring, and truly unforgettable weekend
+```{=html}
+<div class="why-grid">
+  <div class="why-card">
+    <div class="why-icon">💼</div>
+    <div class="why-title">Gain experience employers want</div>
+    <div class="why-text">Tackling a large, real data problem builds the analysis and critical-thinking skills employers look for, and gives you a concrete story to tell in interviews.</div>
+  </div>
+  <div class="why-card">
+    <div class="why-icon">🧑‍🔬</div>
+    <div class="why-title">Meet data scientists</div>
+    <div class="why-text">Work alongside data scientists from industry and academia and get insights into a data science career.</div>
+  </div>
+  <div class="why-card">
+    <div class="why-icon">🛠️</div>
+    <div class="why-title">Apply classroom skills</div>
+    <div class="why-text">Put what you've learned to work on a real-world problem and gain hands-on experience that accelerates your growth.</div>
+  </div>
+  <div class="why-card">
+    <div class="why-icon">🌐</div>
+    <div class="why-title">Build connections</div>
+    <div class="why-text">Become part of a strong community of peers who share your interest in data science.</div>
+  </div>
+  <div class="why-card">
+    <div class="why-icon">🎉</div>
+    <div class="why-title">Have fun</div>
+    <div class="why-text">Enjoy a dynamic, inspiring, and truly unforgettable weekend.</div>
+  </div>
+</div>
+```
 
 ## Previous ASA DataFests at Northwestern
 
-
-**2026**: Check the pictures on our [Instagram channel](https://www.instagram.com/nudatafest/)
-
-**2025**:
-Northwestern University hosted its first ever DataFest in April 2025. Check out the [gallery](https://nustat.github.io/2025-datafest/pictures.html).
-
-Over 60 universities around the world host the ASA DataFest. Checkout the list of universities [here](https://ww2.amstat.org/education/datafest/participants.cfm))
+```{=html}
+<div class="past-grid">
+  <div class="past-card">
+    <div class="past-year">2026</div>
+    <div class="past-text">Our second DataFest, hosted April 24–26, 2026.</div>
+    <a class="past-link" href="https://www.instagram.com/nudatafest/" target="_blank">See photos on Instagram →</a>
+  </div>
+  <div class="past-card">
+    <div class="past-year">2025</div>
+    <div class="past-text">Northwestern hosted its first-ever DataFest in April 2025.</div>
+    <a class="past-link" href="https://nustat.github.io/2025-datafest/pictures.html" target="_blank">View the gallery →</a>
+  </div>
+</div>
+```
 
 ## Previous ASA DataFests around the world
 
-Although Northwestern started having the ASA DataFest since 2025, several top universities all over the world have been collaborating with ASA to host DataFests since 2011. Here is the link to the problem statements of the [previous DataFests](https://ww2.amstat.org/education/datafest/previous.cfm).
-
-<div style="margin-top: 20px;">
-  <a href="https://www.instagram.com/nudatafest/" target="_blank"
-     style="
-       display: inline-block;
-       padding: 10px 18px;
-       background-color: #E1306C;
-       color: white;
-       text-decoration: none;
-       border-radius: 8px;
-       font-weight: 600;
-     ">
-     Follow us on Instagram for updates about the event
-  </a>
+```{=html}
+<div class="world-box">
+  <div class="world-stats">
+    <div class="world-stat"><strong>2011</strong><span>First ASA DataFest</span></div>
+    <div class="world-stat"><strong>60+</strong><span>Host universities worldwide</span></div>
+  </div>
+  Universities around the world have partnered with the ASA to host DataFest since 2011; Northwestern joined in 2025.
+  See the <a href="https://ww2.amstat.org/education/datafest/participants.cfm" target="_blank">list of participating universities</a>
+  and the <a href="https://ww2.amstat.org/education/datafest/previous.cfm" target="_blank">problem statements from previous DataFests</a>.
 </div>
+
+<a class="insta-btn" href="https://www.instagram.com/nudatafest/" target="_blank">Follow us on Instagram for updates about the event</a>
+```
