@@ -209,7 +209,7 @@ format: html
     <div class="a">Teams can be made up of <strong>3–5 students</strong>.</div></details>
 
   <details class="faq"><summary><span class="q">Q</span>Do I have to compete in a team?</summary>
-    <div class="a">Yes. But if you don't have a team in mind, select the <strong>"Looking for team"</strong> option on the <a href="signup.html#participants">Sign Up</a> page and we'll match you with others looking for teammates.</div></details>
+    <div class="a">Yes, everyone competes in a team. But <strong>don't worry if you don't have one!</strong> You can <strong>sign up as an individual</strong> on the <a href="signup.html#participants">Sign Up</a> page, and we'll place you on a team with other students.</div></details>
 </div>
 ```
 
