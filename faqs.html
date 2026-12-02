@@ -183,26 +183,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#how-do-i-sign-up" id="toc-how-do-i-sign-up" class="nav-link active" data-scroll-target="#how-do-i-sign-up">How do I sign up?</a></li>
-  <li><a href="#what-do-i-bring-to-datafest" id="toc-what-do-i-bring-to-datafest" class="nav-link" data-scroll-target="#what-do-i-bring-to-datafest">What do I bring to DataFest?</a></li>
-  <li><a href="#is-there-a-registration-fee" id="toc-is-there-a-registration-fee" class="nav-link" data-scroll-target="#is-there-a-registration-fee">Is there a registration fee?</a></li>
-  <li><a href="#who-is-eligible-to-compete" id="toc-who-is-eligible-to-compete" class="nav-link" data-scroll-target="#who-is-eligible-to-compete">Who is eligible to compete?</a></li>
-  <li><a href="#what-about-phd-and-masters-students" id="toc-what-about-phd-and-masters-students" class="nav-link" data-scroll-target="#what-about-phd-and-masters-students">What about PhD and Masters students?</a></li>
-  <li><a href="#how-large-are-the-teams" id="toc-how-large-are-the-teams" class="nav-link" data-scroll-target="#how-large-are-the-teams">How large are the teams?</a></li>
-  <li><a href="#do-i-have-to-compete-in-a-team" id="toc-do-i-have-to-compete-in-a-team" class="nav-link" data-scroll-target="#do-i-have-to-compete-in-a-team">Do I have to compete in a team?</a></li>
-  <li><a href="#what-do-i-need-to-compete" id="toc-what-do-i-need-to-compete" class="nav-link" data-scroll-target="#what-do-i-need-to-compete">What do I need to compete?</a></li>
-  <li><a href="#what-are-the-rules-of-the-competition" id="toc-what-are-the-rules-of-the-competition" class="nav-link" data-scroll-target="#what-are-the-rules-of-the-competition">What are the rules of the competition?</a></li>
-  <li><a href="#how-do-i-submit-my-analysis" id="toc-how-do-i-submit-my-analysis" class="nav-link" data-scroll-target="#how-do-i-submit-my-analysis">How do I submit my analysis?</a></li>
-  <li><a href="#where-can-i-get-help-during-the-competition" id="toc-where-can-i-get-help-during-the-competition" class="nav-link" data-scroll-target="#where-can-i-get-help-during-the-competition">Where can I get help during the competition?</a></li>
-  <li><a href="#what-can-i-win" id="toc-what-can-i-win" class="nav-link" data-scroll-target="#what-can-i-win">What can I win?</a></li>
-  <li><a href="#how-many-prizes-are-there" id="toc-how-many-prizes-are-there" class="nav-link" data-scroll-target="#how-many-prizes-are-there">How many prizes are there?</a></li>
-  <li><a href="#where-else-is-asa-datafest-happening" id="toc-where-else-is-asa-datafest-happening" class="nav-link" data-scroll-target="#where-else-is-asa-datafest-happening">Where else is ASA DataFest happening?</a></li>
-  <li><a href="#are-there-any-online-resources-that-could-be-useful" id="toc-are-there-any-online-resources-that-could-be-useful" class="nav-link" data-scroll-target="#are-there-any-online-resources-that-could-be-useful">Are there any online resources that could be useful?</a>
-  <ul class="collapse">
-  <li><a href="#data-wrangling-and-visualization" id="toc-data-wrangling-and-visualization" class="nav-link" data-scroll-target="#data-wrangling-and-visualization">Data wrangling and visualization</a></li>
-  <li><a href="#interactive-dashboard" id="toc-interactive-dashboard" class="nav-link" data-scroll-target="#interactive-dashboard">Interactive dashboard:</a></li>
-  <li><a href="#code-repository-version-control-and-collaboration" id="toc-code-repository-version-control-and-collaboration" class="nav-link" data-scroll-target="#code-repository-version-control-and-collaboration">Code repository, version control, and collaboration</a></li>
-  </ul></li>
+  <li><a href="#getting-started" id="toc-getting-started" class="nav-link active" data-scroll-target="#getting-started">Getting started</a></li>
+  <li><a href="#teams" id="toc-teams" class="nav-link" data-scroll-target="#teams">Teams</a></li>
+  <li><a href="#the-competition" id="toc-the-competition" class="nav-link" data-scroll-target="#the-competition">The competition</a></li>
+  <li><a href="#prizes" id="toc-prizes" class="nav-link" data-scroll-target="#prizes">Prizes</a></li>
+  <li><a href="#helpful-resources" id="toc-helpful-resources" class="nav-link" data-scroll-target="#helpful-resources">Helpful resources</a></li>
   </ul>
 </nav>
     </div>
@@ -228,97 +213,304 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="how-do-i-sign-up" class="level2">
-<h2 class="anchored" data-anchor-id="how-do-i-sign-up">How do I sign up?</h2>
-<p>Register on the <a href="https://nustat.github.io/2026-datafest/signup.html">sign-up</a> page.</p>
+<style>
+:root {
+  --df-purple: #4E2A84;
+  --df-purple-dark: #3b1f63;
+  --df-purple-soft: rgba(78, 42, 132, 0.07);
+  --df-text: #2f2f35;
+  --df-muted: #6b7280;
+  --df-border: rgba(78, 42, 132, 0.14);
+  --df-shadow: 0 10px 24px rgba(46, 16, 84, 0.08);
+}
+
+/* ---------- Search ---------- */
+.faq-search-wrap {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  border-radius: 18px;
+  padding: 1.3rem 1.4rem;
+  margin: 0.5rem 0 1rem;
+  box-shadow: var(--df-shadow);
+  color: #fff;
+}
+.faq-search-wrap .title { font-size: 1.25rem; font-weight: 800; margin-bottom: 0.6rem; }
+.faq-search {
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.1rem 0.7rem 2.6rem;
+  font-size: 1rem;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 0.95rem center;
+  color: var(--df-text);
+  outline: none;
+}
+.faq-search:focus { box-shadow: 0 0 0 3px rgba(255, 213, 74, 0.7); }
+.no-results { display: none; color: var(--df-muted); font-style: italic; margin: 1rem 0; }
+
+/* ---------- Quick links ---------- */
+.quick-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  margin: 0 0 1.6rem;
+}
+.quick-links a {
+  display: flex; align-items: center; gap: 0.6rem;
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 14px;
+  padding: 0.75rem 0.95rem;
+  box-shadow: var(--df-shadow);
+  text-decoration: none !important;
+  color: var(--df-text) !important;
+  font-weight: 700;
+  transition: transform 0.15s ease;
+}
+.quick-links a:hover { transform: translateY(-2px); }
+.quick-links .icon { font-size: 1.4rem; }
+
+/* ---------- Accordion ---------- */
+.faq-group { margin: 0.6rem 0 1.6rem; display: grid; gap: 0.6rem; }
+.faq {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(46, 16, 84, 0.05);
+  overflow: hidden;
+}
+.faq summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.9rem 1.1rem;
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--df-text);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary .q {
+  flex: 0 0 auto;
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--df-purple-soft);
+  color: var(--df-purple);
+  font-weight: 800; font-size: 0.85rem;
+  display: flex; align-items: center; justify-content: center;
+}
+.faq summary::after {
+  content: "+";
+  margin-left: auto;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--df-purple);
+  transition: transform 0.2s ease;
+}
+.faq[open] summary::after { transform: rotate(45deg); }
+.faq[open] { border-color: rgba(78, 42, 132, 0.3); }
+.faq[open] summary { background: var(--df-purple-soft); }
+.faq .a {
+  padding: 0.85rem 1.1rem 1rem 3.35rem;
+  line-height: 1.65;
+  color: var(--df-text);
+}
+.faq .a a { color: var(--df-purple); font-weight: 600; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+.pill {
+  background: var(--df-purple-soft);
+  color: var(--df-purple);
+  font-weight: 700;
+  font-size: 0.86rem;
+  border-radius: 999px;
+  padding: 0.22rem 0.7rem;
+}
+
+/* ---------- Resources ---------- */
+.res-intro { color: var(--df-muted); margin-top: -0.3rem; }
+.res-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 0.8rem 0 1.5rem;
+}
+.res-card {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-top: 5px solid var(--df-purple);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  box-shadow: var(--df-shadow);
+}
+.res-card .icon { font-size: 1.7rem; line-height: 1; }
+.res-card .head { font-weight: 800; font-size: 1.05rem; color: var(--df-text); margin: 0.45rem 0 0.6rem; }
+.res-card .sub { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--df-muted); margin: 0.6rem 0 0.3rem; }
+.res-link {
+  display: block;
+  padding: 0.45rem 0.65rem;
+  margin-bottom: 0.35rem;
+  border-radius: 10px;
+  background: var(--df-purple-soft);
+  color: var(--df-purple) !important;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none !important;
+  transition: background 0.15s ease;
+}
+.res-link:hover { background: rgba(78, 42, 132, 0.14); }
+.res-link::after { content: " ↗"; font-size: 0.8rem; opacity: 0.7; }
+
+.contact-box {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--df-purple-soft);
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  margin-top: 0.5rem;
+}
+.contact-box .icon { font-size: 1.8rem; }
+.contact-box a { color: var(--df-purple); font-weight: 700; }
+
+@media (max-width: 800px) {
+  .quick-links, .res-grid { grid-template-columns: 1fr; }
+  .faq .a { padding-left: 1.1rem; }
+}
+</style>
+
+<div class="faq-search-wrap">
+  <div class="title">❓ Got a question? We've got answers.</div>
+  <input class="faq-search" id="faqSearch" type="search" placeholder="Search the FAQs, e.g. team size, prizes, laptop…" aria-label="Search FAQs">
+</div>
+
+<div class="quick-links">
+  <a href="signup.html"><span class="icon">📝</span> Sign up</a>
+  <a href="schedule.html"><span class="icon">📅</span> Schedule</a>
+  <a href="coc.html"><span class="icon">📜</span> Rules &amp; Code of Conduct</a>
+</div>
+
+<p class="no-results" id="noResults">No questions match your search. Try another word, or email us at nudatafest@gmail.com.</p>
+<section id="getting-started" class="level2">
+<h2 class="anchored" data-anchor-id="getting-started">Getting started</h2>
+<div class="faq-group">
+  <details class="faq"><summary><span class="q">Q</span>How do I sign up?</summary>
+    <div class="a">Register on the <a href="signup.html">Sign Up</a> page.</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>Is there a registration fee?</summary>
+    <div class="a"><strong>No, registration is free!</strong> However, the event takes significant resources to run, so if you sign up, we expect you to show up. If your plans change, let us know as soon as possible so we can give your spot to someone else.</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>Who is eligible to compete?</summary>
+    <div class="a">All <strong>undergraduate students</strong> at Northwestern University and the University of Chicago are eligible.</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>What about PhD and Master's students?</summary>
+    <div class="a">We'd love for PhD and Master's students from Northwestern and the University of Chicago to get involved as <strong>mentors</strong> during the event. Sign up on the <a href="signup.html#mentors">Sign Up</a> page.</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>What do I bring to DataFest?</summary>
+    <div class="a">
+      <div class="pill-row"><span class="pill">💻 Laptop</span><span class="pill">🔌 Charger</span><span class="pill">💧 Refillable water bottle</span></div>
+    </div></details>
+</div>
 </section>
-<section id="what-do-i-bring-to-datafest" class="level2">
-<h2 class="anchored" data-anchor-id="what-do-i-bring-to-datafest">What do I bring to DataFest?</h2>
-<p>Please bring a laptop, charger and refillable water bottle.</p>
+<section id="teams" class="level2">
+<h2 class="anchored" data-anchor-id="teams">Teams</h2>
+<div class="faq-group">
+  <details class="faq"><summary><span class="q">Q</span>How large are the teams?</summary>
+    <div class="a">Teams can be made up of <strong>2–5 students</strong>.</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>Do I have to compete in a team?</summary>
+    <div class="a">Yes. But if you don't have a team in mind, select the <strong>"Looking for team"</strong> option on the <a href="signup.html#participants">Sign Up</a> page and we'll match you with others looking for teammates.</div></details>
+</div>
 </section>
-<section id="is-there-a-registration-fee" class="level2">
-<h2 class="anchored" data-anchor-id="is-there-a-registration-fee">Is there a registration fee?</h2>
-<p>No, there is no registration fee. However note that the event takes significant resources to run. So, if you sign up, we expect that you will show up! If your plans change, let us know as soon as possible so we can make your spot available to someone else.</p>
+<section id="the-competition" class="level2">
+<h2 class="anchored" data-anchor-id="the-competition">The competition</h2>
+<div class="faq-group">
+  <details class="faq"><summary><span class="q">Q</span>What do I need to compete?</summary>
+    <div class="a">All you need is a laptop with tools for data analysis (<em>you can use any software you like</em>) and enthusiasm for data!</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>What are the rules of the competition?</summary>
+    <div class="a">See the <a href="coc.html">Rules &amp; Code of Conduct</a> page.</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>How do I submit my analysis?</summary>
+    <div class="a">Once the registration window closes, participants will receive an email with a link to the project submission form.</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>Where can I get help during the competition?</summary>
+    <div class="a">Mentors will be available in person at both the Northwestern and University of Chicago venues on <strong>Saturday</strong> (at times to be announced) to answer your questions.</div></details>
+</div>
 </section>
-<section id="who-is-eligible-to-compete" class="level2">
-<h2 class="anchored" data-anchor-id="who-is-eligible-to-compete">Who is eligible to compete?</h2>
-<p>All undergraduate students at Northwestern University and University of Chicago are eligible.</p>
+<section id="prizes" class="level2">
+<h2 class="anchored" data-anchor-id="prizes">Prizes</h2>
+<div class="faq-group">
+  <details class="faq"><summary><span class="q">Q</span>How many prizes are there?</summary>
+    <div class="a">There are four prizes:
+      <div class="pill-row"><span class="pill">🥇 First</span><span class="pill">🥈 Second</span><span class="pill">🥉 Third</span><span class="pill">⭐ People's Choice</span></div>
+    </div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>What can I win?</summary>
+    <div class="a">Winning teams receive an <strong>ASA student membership</strong> along with other prizes.</div></details>
+
+  <details class="faq"><summary><span class="q">Q</span>Where else is ASA DataFest happening?</summary>
+    <div class="a">ASA DataFest is held at universities around the world! See the full list of <a href="https://ww2.amstat.org/education/datafest/participants.cfm" target="_blank">participating institutions</a>.</div></details>
+</div>
 </section>
-<section id="what-about-phd-and-masters-students" class="level2">
-<h2 class="anchored" data-anchor-id="what-about-phd-and-masters-students">What about PhD and Masters students?</h2>
-<p>We would like to have Ph.D.&nbsp;and Masters students from both Northwestern and University of Chicago be involved as mentors during the event.</p>
-</section>
-<section id="how-large-are-the-teams" class="level2">
-<h2 class="anchored" data-anchor-id="how-large-are-the-teams">How large are the teams?</h2>
-<p>Teams can be made up of 2 - 5 students.</p>
-</section>
-<section id="do-i-have-to-compete-in-a-team" class="level2">
-<h2 class="anchored" data-anchor-id="do-i-have-to-compete-in-a-team">Do I have to compete in a team?</h2>
-<p>Yes, but if you don’t have a team in mind, select the “Looking for team” registration on the <a href="https://nustat.github.io/2026-datafest/signup.html">Sign Up</a> page and we’ll match you with others looking for teammates.</p>
-</section>
-<section id="what-do-i-need-to-compete" class="level2">
-<h2 class="anchored" data-anchor-id="what-do-i-need-to-compete">What do I need to compete?</h2>
-<p>All you need is a laptop with tools for data analysis <em>(there is no limitation on which software you use)</em> and enthusiasm for data.</p>
-</section>
-<section id="what-are-the-rules-of-the-competition" class="level2">
-<h2 class="anchored" data-anchor-id="what-are-the-rules-of-the-competition">What are the rules of the competition?</h2>
-<p>Check the <a href="https://nustat.github.io/2026-datafest/coc.html">rules</a> tab.</p>
-</section>
-<section id="how-do-i-submit-my-analysis" class="level2">
-<h2 class="anchored" data-anchor-id="how-do-i-submit-my-analysis">How do I submit my analysis?</h2>
-<p>Once the registration window closes, participants will receive an email with a link to the project submission form.</p>
-</section>
-<section id="where-can-i-get-help-during-the-competition" class="level2">
-<h2 class="anchored" data-anchor-id="where-can-i-get-help-during-the-competition">Where can I get help during the competition?</h2>
-<p>Mentors will be available in-person at venues of both Northwestern and University of Chicago on Saturday <em>(at times to be announced)</em> to answer questions.</p>
-</section>
-<section id="what-can-i-win" class="level2">
-<h2 class="anchored" data-anchor-id="what-can-i-win">What can I win?</h2>
-<p>Winning teams will be awarded the ASA Student Membership along with other prizes.</p>
-</section>
-<section id="how-many-prizes-are-there" class="level2">
-<h2 class="anchored" data-anchor-id="how-many-prizes-are-there">How many prizes are there?</h2>
-<p>There are four prizes - First, Second, Third, and People’s Choice Award!</p>
-</section>
-<section id="where-else-is-asa-datafest-happening" class="level2">
-<h2 class="anchored" data-anchor-id="where-else-is-asa-datafest-happening">Where else is ASA DataFest happening?</h2>
-<p>ASA DataFest is happening in several top universities around the world! See the list of all <a href="https://ww2.amstat.org/education/datafest/participants.cfm">participating institutions</a>.</p>
-</section>
-<section id="are-there-any-online-resources-that-could-be-useful" class="level2">
-<h2 class="anchored" data-anchor-id="are-there-any-online-resources-that-could-be-useful">Are there any online resources that could be useful?</h2>
-<p>Yes, you may find the following resources useful:</p>
-<section id="data-wrangling-and-visualization" class="level3">
-<h3 class="anchored" data-anchor-id="data-wrangling-and-visualization">Data wrangling and visualization</h3>
-<ul>
-<li><p>Data wrangling with Python: <a href="https://nustat.github.io/DataScience_Intro_python/">https://nustat.github.io/DataScience_Intro_python/</a></p></li>
-<li><p>Data wrangling with R: <a href="https://r4ds.had.co.nz/">https://r4ds.had.co.nz/</a></p></li>
-<li><p>Data visualization with R: <a href="https://ggplot2-book.org/">https://ggplot2-book.org/</a></p></li>
-</ul>
-</section>
-<section id="interactive-dashboard" class="level3">
-<h3 class="anchored" data-anchor-id="interactive-dashboard">Interactive dashboard:</h3>
-<ul>
-<li>Shiny
-<ul>
-<li>Deploy Shiny app on shinyapps.io: <a href="https://docs.rstudio.com/shinyapps.io/getting-started.html">https://docs.rstudio.com/shinyapps.io/getting-started.html</a></li>
-<li>Shiny tutorials: <a href="https://shiny.rstudio.com/tutorial/">https://shiny.rstudio.com/tutorial/</a></li>
-</ul></li>
-<li>Tableau:
-<ul>
-<li>Tableau Public: <a href="https://public.tableau.com/en-us/s">https://public.tableau.com/en-us/s</a></li>
-<li>Tableau Desktop - free student license: <a href="https://www.tableau.com/academic">https://www.tableau.com/academic</a></li>
-</ul></li>
-</ul>
-</section>
-<section id="code-repository-version-control-and-collaboration" class="level3">
-<h3 class="anchored" data-anchor-id="code-repository-version-control-and-collaboration">Code repository, version control, and collaboration</h3>
-<ul>
-<li><p>GitHub: <a href="https://www.github.com">https://www.github.com</a></p></li>
-<li><p>Happy Git with R: <a href="https://happygitwithr.com/">https://happygitwithr.com/</a></p></li>
-</ul>
+<section id="helpful-resources" class="level2">
+<h2 class="anchored" data-anchor-id="helpful-resources">Helpful resources</h2>
+<p class="res-intro">Brush up on your skills before the event with these free resources.</p>
+
+<div class="res-grid">
+  <div class="res-card">
+    <div class="icon">🧹</div>
+    <div class="head">Data wrangling &amp; visualization</div>
+    <a class="res-link" href="https://nustat.github.io/DataScience_Intro_python/" target="_blank">Data wrangling with Python</a>
+    <a class="res-link" href="https://r4ds.had.co.nz/" target="_blank">Data wrangling with R (R4DS)</a>
+    <a class="res-link" href="https://ggplot2-book.org/" target="_blank">Data visualization with R (ggplot2)</a>
+  </div>
+
+  <div class="res-card">
+    <div class="icon">📊</div>
+    <div class="head">Interactive dashboards</div>
+    <div class="sub">Shiny</div>
+    <a class="res-link" href="https://docs.rstudio.com/shinyapps.io/getting-started.html" target="_blank">Deploy on shinyapps.io</a>
+    <a class="res-link" href="https://shiny.rstudio.com/tutorial/" target="_blank">Shiny tutorials</a>
+    <div class="sub">Tableau</div>
+    <a class="res-link" href="https://public.tableau.com/en-us/s" target="_blank">Tableau Public</a>
+    <a class="res-link" href="https://www.tableau.com/academic" target="_blank">Free student license (Desktop)</a>
+  </div>
+
+  <div class="res-card">
+    <div class="icon">🔀</div>
+    <div class="head">Version control &amp; collaboration</div>
+    <a class="res-link" href="https://www.github.com" target="_blank">GitHub</a>
+    <a class="res-link" href="https://happygitwithr.com/" target="_blank">Happy Git with R</a>
+  </div>
+</div>
+
+<div class="contact-box">
+  <div class="icon">✉️</div>
+  <div>Still have a question? Email us at <a href="mailto:nudatafest@gmail.com">nudatafest@gmail.com</a>.</div>
+</div>
+
+<script>
+(function () {
+  const input = document.getElementById('faqSearch');
+  if (!input) return;
+  input.addEventListener('input', function () {
+    const q = this.value.trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll('.faq-group').forEach(function (group) {
+      let groupShown = 0;
+      group.querySelectorAll('.faq').forEach(function (item) {
+        const match = !q || item.textContent.toLowerCase().includes(q);
+        item.style.display = match ? '' : 'none';
+        if (q) item.open = match;
+        if (match) { groupShown++; shown++; }
+      });
+      // hide the section heading above an empty group
+      const heading = group.closest('section') ? group.closest('section').querySelector('h2') : null;
+      if (heading) heading.style.display = groupShown ? '' : 'none';
+      group.style.display = groupShown ? '' : 'none';
+    });
+    if (!q) document.querySelectorAll('.faq').forEach(function (i) { i.open = false; });
+    document.getElementById('noResults').style.display = shown ? 'none' : 'block';
+  });
+})();
+</script>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
