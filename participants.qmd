@@ -1,132 +1,287 @@
 ---
 title: "Participant Teams"
+format: html
 ---
 
-**14 teams, 50 brilliant minds** competed in the ultimate data-analytics showdown
+```{=html}
+<style>
+:root {
+  --df-purple: #4E2A84;
+  --df-purple-dark: #3b1f63;
+  --df-purple-soft: rgba(78, 42, 132, 0.07);
+  --df-text: #2f2f35;
+  --df-muted: #6b7280;
+  --df-border: rgba(78, 42, 132, 0.14);
+  --df-shadow: 0 10px 24px rgba(46, 16, 84, 0.08);
+  --df-shadow-hover: 0 16px 36px rgba(46, 16, 84, 0.16);
+}
 
+/* ---------- 2027 banner ---------- */
+.soon-card {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 20px;
+  padding: 1.6rem 1.6rem 1.5rem;
+  margin: 0.5rem 0 2.2rem;
+  box-shadow: var(--df-shadow);
+  text-align: center;
+}
+.soon-badge {
+  display: inline-block;
+  font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  margin-bottom: 0.7rem;
+}
+.soon-title { font-size: 1.6rem; font-weight: 800; line-height: 1.2; margin-bottom: 0.4rem; }
+.soon-sub { opacity: 0.9; max-width: 600px; margin: 0 auto 1.1rem; line-height: 1.55; }
+.soon-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; }
+.soon-btn {
+  display: inline-block;
+  background: #fff;
+  color: var(--df-purple) !important;
+  font-weight: 800;
+  padding: 0.55rem 1.3rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+}
+.soon-btn.ghost {
+  background: transparent;
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,0.55);
+}
 
-## 1. Byte me{style="color:#4E2A84;"}
-*(Fiona, Ashley, Zara, Samuel, & Benjamin)*
+/* ---------- 2026 stats ---------- */
+.year-intro { color: var(--df-muted); margin-top: -0.3rem; }
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1rem 0 1.6rem;
+}
+.stat {
+  background: var(--df-purple-soft);
+  border-radius: 16px;
+  padding: 1rem;
+  text-align: center;
+}
+.stat strong { display: block; font-size: 2.1rem; line-height: 1.1; color: var(--df-purple); font-weight: 800; }
+.stat span { color: var(--df-muted); font-size: 0.92rem; }
 
-*We have our own T-shirts*
+/* ---------- Team cards ---------- */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.3rem;
+  margin-bottom: 2rem;
+}
+.team-card {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 18px;
+  box-shadow: var(--df-shadow);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.team-card:hover { transform: translateY(-4px); box-shadow: var(--df-shadow-hover); }
+.team-photo { position: relative; }
+.team-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+.team-num {
+  position: absolute;
+  top: 0.7rem; left: 0.7rem;
+  background: var(--df-purple);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.85rem;
+  border-radius: 999px;
+  padding: 0.25rem 0.65rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.team-body { padding: 0.95rem 1.1rem 1.1rem; }
+.team-name { font-size: 1.3rem; font-weight: 800; color: var(--df-purple); line-height: 1.2; }
+.team-tagline { font-style: italic; color: var(--df-muted); margin: 0.2rem 0 0.7rem; line-height: 1.4; }
+.team-members { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
+.member {
+  background: var(--df-purple-soft);
+  color: var(--df-text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0.22rem 0.65rem;
+}
+.team-mentors {
+  font-size: 0.9rem;
+  color: var(--df-text);
+  border-top: 1px solid var(--df-border);
+  padding-top: 0.6rem;
+}
+.team-mentors .lbl {
+  font-weight: 800;
+  color: var(--df-purple);
+  margin-right: 0.25rem;
+}
 
-**Mentor:** Isabel Knight & Karthik Prabhu
+@media (max-width: 760px) {
+  .team-grid { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr; }
+}
+</style>
 
-![](images/byteme2.JPG){width=80%}
+<div class="soon-card">
+  <div class="soon-badge">DataFest 2027</div>
+  <div class="soon-title">2027 teams will be announced soon!</div>
+  <div class="soon-sub">Participating teams will be added here as they register. Want to see your team on this page?</div>
+  <div class="soon-btns">
+    <a class="soon-btn" href="signup.html#participants">Register your team →</a>
+    <a class="soon-btn ghost" href="https://www.instagram.com/nudatafest/" target="_blank">Follow on Instagram</a>
+  </div>
+</div>
+```
 
-## 2. Data Hunters{style="color:#4E2A84;"}
-*(MinJun, Jonathan, Martin & Tendai)*
+## Looking back: DataFest 2026 Teams
 
-*Hunting for stories hidden in data*
+```{=html}
+<p class="year-intro">In 2026, these teams took on the ultimate data-analytics showdown.</p>
 
-**Mentor:** David Gormley & Shreeya Behera
+<div class="stats">
+  <div class="stat"><strong>14</strong><span>Teams</span></div>
+  <div class="stat"><strong>50</strong><span>Brilliant minds</span></div>
+  <div class="stat"><strong>48</strong><span>Hours of analysis</span></div>
+</div>
 
-![](images/hunters.JPG){width=80%}
-
-## 3. Lakeside Data Center{style="color:#4E2A84;"}
-*(Emmanuel)*
-
-*Seeking truth in the mess*
-
-**Mentor:** Jeffrey Yuan & Moses Chan
-
-![](images/lakeside.JPG){width=80%}
-
-## 4. Livin la vida loca{style="color:#4E2A84;"}
-*(Sofie, Ethan, Edwin & Edwin)*
-
-*Life is data—messy, imperfect, and full of value*
-
-**Mentor:** Kyle Williams & Moses Chan
-
-![](images/livin.JPG){width=80%}
-
-## 5. Lunar Knights{style="color:#4E2A84;"}
-*(Vincent & John)*
-
-*Even in darkness, there is light when we shine like the moon*
-
-**Mentor:** Harvey Wang & Karthik Prabhu
-
-![](images/lunar.JPG){width=80%}
-
-## 6. New Team 1{style="color:#4E2A84;"}
-*(Saafya & Adonai)*
-
-*Tagline 1*
-
-**Mentor:** Aryaman Chawla & Shengbin Ye
-
-![](images/nt.JPG){width=80%}
-
-## 7. Human{style="color:#4E2A84;"}
-*(Sara, Caesar, Aidan & Dayo)*
-
-*Very fleshy*
-
-**Mentor:** UChicago mentor
-
-![](images/human.jpg){width=80%}
-
-## 8. NorthBestern{style="color:#4E2A84;"}
-*(Owen & Emmett)*
-
-*Best it*
-
-**Mentor:** Harvey Wang & Shengbin Ye
-
-![](images/NB.jpeg){width=80%}
-
-## 9. Penguin{style="color:#4E2A84;"}
-*(Oliver, Alan, Dawson & Jeremy)*
-
-*On our feet*
-
-**Mentor:** Jake Miller & Karthik Prabhu
-
-![](images/peng.JPG){width=80%}
-
-## 10. Standard Deviants{style="color:#4E2A84;"}
-*(Will, Ryan, Matias & Adithya)*
-
-*100% confidence interval*
-
-**Mentor:** David Gormley & Shreeya Behera
-
-![](images/std_dev.JPG){width=80%}
-
-## 11. Stay Saavy{style="color:#4E2A84;"}
-*(Diane, Eva, Vivian & Inaaya)*
-
-*Stay savvy, at least it looks good!*
-
-**Mentor:** Jake Miller & Shreeya Behera
-
-![](images/ss.JPG){width=80%}
-
-## 12. The Monsters{style="color:#4E2A84;"}
-*(Joonsung, Colin, Jet & Dylan)*
-
-*3 Beasts, 1 Monster*
-
-**Mentor:** Sutter Augur & Karthik Prabhu
-
-![](images/monsters.JPG){width=80%}
-
-## 13. The Perfect Fit{style="color:#4E2A84;"}
-*(Sophia, Hannah, Kay, Takeshi & Selina)*
-
-*Our imperfection is irreducible*
-
-**Mentor:** Isabel Knight & Shengbin Ye
-
-![](images/perf.JPG){width=80%}
-
-## 14. The Winning Team{style="color:#4E2A84;"}
-*(Vikas, Marina, Julie, Johnny, & Belinda)*
-
-*Confidence is key*
-
-**Mentor:** Harrison Gillespie & Shengbin Ye
-
-![](images/winning.JPG){width=80%}
+<div class="team-grid">
+<div class="team-card">
+<div class="team-photo"><img src="images/byteme2.JPG" alt="Team Byte me" loading="lazy"><span class="team-num">#1</span></div>
+<div class="team-body">
+<div class="team-name">Byte me</div>
+<div class="team-tagline">“We have our own T-shirts”</div>
+<div class="team-members"><span class="member">Fiona</span><span class="member">Ashley</span><span class="member">Zara</span><span class="member">Samuel</span><span class="member">Benjamin</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Isabel Knight & Karthik Prabhu</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/hunters.JPG" alt="Team Data Hunters" loading="lazy"><span class="team-num">#2</span></div>
+<div class="team-body">
+<div class="team-name">Data Hunters</div>
+<div class="team-tagline">“Hunting for stories hidden in data”</div>
+<div class="team-members"><span class="member">MinJun</span><span class="member">Jonathan</span><span class="member">Martin</span><span class="member">Tendai</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> David Gormley & Shreeya Behera</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/lakeside.JPG" alt="Team Lakeside Data Center" loading="lazy"><span class="team-num">#3</span></div>
+<div class="team-body">
+<div class="team-name">Lakeside Data Center</div>
+<div class="team-tagline">“Seeking truth in the mess”</div>
+<div class="team-members"><span class="member">Emmanuel</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Jeffrey Yuan & Moses Chan</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/livin.JPG" alt="Team Livin la vida loca" loading="lazy"><span class="team-num">#4</span></div>
+<div class="team-body">
+<div class="team-name">Livin la vida loca</div>
+<div class="team-tagline">“Life is data—messy, imperfect, and full of value”</div>
+<div class="team-members"><span class="member">Sofie</span><span class="member">Ethan</span><span class="member">Edwin</span><span class="member">Edwin</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Kyle Williams & Moses Chan</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/lunar.JPG" alt="Team Lunar Knights" loading="lazy"><span class="team-num">#5</span></div>
+<div class="team-body">
+<div class="team-name">Lunar Knights</div>
+<div class="team-tagline">“Even in darkness, there is light when we shine like the moon”</div>
+<div class="team-members"><span class="member">Vincent</span><span class="member">John</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Harvey Wang & Karthik Prabhu</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/nt.JPG" alt="Team New Team 1" loading="lazy"><span class="team-num">#6</span></div>
+<div class="team-body">
+<div class="team-name">New Team 1</div>
+<div class="team-tagline">“Tagline 1”</div>
+<div class="team-members"><span class="member">Saafya</span><span class="member">Adonai</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Aryaman Chawla & Shengbin Ye</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/human.jpg" alt="Team Human" loading="lazy"><span class="team-num">#7</span></div>
+<div class="team-body">
+<div class="team-name">Human</div>
+<div class="team-tagline">“Very fleshy”</div>
+<div class="team-members"><span class="member">Sara</span><span class="member">Caesar</span><span class="member">Aidan</span><span class="member">Dayo</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> UChicago mentor</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/NB.jpeg" alt="Team NorthBestern" loading="lazy"><span class="team-num">#8</span></div>
+<div class="team-body">
+<div class="team-name">NorthBestern</div>
+<div class="team-tagline">“Best it”</div>
+<div class="team-members"><span class="member">Owen</span><span class="member">Emmett</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Harvey Wang & Shengbin Ye</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/peng.JPG" alt="Team Penguin" loading="lazy"><span class="team-num">#9</span></div>
+<div class="team-body">
+<div class="team-name">Penguin</div>
+<div class="team-tagline">“On our feet”</div>
+<div class="team-members"><span class="member">Oliver</span><span class="member">Alan</span><span class="member">Dawson</span><span class="member">Jeremy</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Jake Miller & Karthik Prabhu</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/std_dev.JPG" alt="Team Standard Deviants" loading="lazy"><span class="team-num">#10</span></div>
+<div class="team-body">
+<div class="team-name">Standard Deviants</div>
+<div class="team-tagline">“100% confidence interval”</div>
+<div class="team-members"><span class="member">Will</span><span class="member">Ryan</span><span class="member">Matias</span><span class="member">Adithya</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> David Gormley & Shreeya Behera</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/ss.JPG" alt="Team Stay Saavy" loading="lazy"><span class="team-num">#11</span></div>
+<div class="team-body">
+<div class="team-name">Stay Saavy</div>
+<div class="team-tagline">“Stay savvy, at least it looks good!”</div>
+<div class="team-members"><span class="member">Diane</span><span class="member">Eva</span><span class="member">Vivian</span><span class="member">Inaaya</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Jake Miller & Shreeya Behera</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/monsters.JPG" alt="Team The Monsters" loading="lazy"><span class="team-num">#12</span></div>
+<div class="team-body">
+<div class="team-name">The Monsters</div>
+<div class="team-tagline">“3 Beasts, 1 Monster”</div>
+<div class="team-members"><span class="member">Joonsung</span><span class="member">Colin</span><span class="member">Jet</span><span class="member">Dylan</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Sutter Augur & Karthik Prabhu</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/perf.JPG" alt="Team The Perfect Fit" loading="lazy"><span class="team-num">#13</span></div>
+<div class="team-body">
+<div class="team-name">The Perfect Fit</div>
+<div class="team-tagline">“Our imperfection is irreducible”</div>
+<div class="team-members"><span class="member">Sophia</span><span class="member">Hannah</span><span class="member">Kay</span><span class="member">Takeshi</span><span class="member">Selina</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Isabel Knight & Shengbin Ye</div>
+</div>
+</div>
+<div class="team-card">
+<div class="team-photo"><img src="images/winning.JPG" alt="Team The Winning Team" loading="lazy"><span class="team-num">#14</span></div>
+<div class="team-body">
+<div class="team-name">The Winning Team</div>
+<div class="team-tagline">“Confidence is key”</div>
+<div class="team-members"><span class="member">Vikas</span><span class="member">Marina</span><span class="member">Julie</span><span class="member">Johnny</span><span class="member">Belinda</span></div>
+<div class="team-mentors"><span class="lbl">🧭 Mentors</span> Harrison Gillespie & Shengbin Ye</div>
+</div>
+</div>
+</div>
+```
