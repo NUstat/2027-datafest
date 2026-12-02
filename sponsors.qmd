@@ -21,7 +21,7 @@ format: html
 /* ---------- Logo wall ---------- */
 .logo-wall {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.1rem;
   margin: 1rem 0 2rem;
 }
@@ -141,6 +141,10 @@ format: html
   <div class="logo-card">
     <div class="logo-box"><img src="images/StatisticsDataScience-Logo-HorizPurple.png" alt="Northwestern Department of Statistics and Data Science"></div>
     <div class="logo-name">Department of Statistics and Data Science, Northwestern University</div>
+  </div>
+  <div class="logo-card">
+    <div class="logo-box"><img src="images/McCormick_logo.png" alt="McCormick School of Engineering, Northwestern University"></div>
+    <div class="logo-name">McCormick School of Engineering, Northwestern University</div>
   </div>
   <div class="logo-card">
     <div class="logo-box"><img src="images/ASA.jpg" alt="American Statistical Association"></div>
