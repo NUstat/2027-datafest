@@ -157,7 +157,7 @@ format: html
   <div class="kf"><div class="icon">👥</div><div class="big">3–5</div><div class="small">students per team</div></div>
   <div class="kf"><div class="icon">⏰</div><div class="big">11:45 am</div><div class="small">Sunday submission deadline</div></div>
   <div class="kf"><div class="icon">📄</div><div class="big">PDF</div><div class="small">slides + 1-page write-up</div></div>
-  <div class="kf"><div class="icon">🏆</div><div class="big">4 awards</div><div class="small">1st, 2nd, 3rd &amp; people's choice</div></div>
+  <div class="kf"><div class="icon">💰</div><div class="big">Cash prizes</div><div class="small">for 4 winning teams</div></div>
 </div>
 ```
 
@@ -257,7 +257,7 @@ format: html
 
   <div class="rule"><div class="icon">🏆</div><div>
     <div class="head">Awards &amp; prizes</div>
-    <div class="text">Awards go to four teams: <strong>first, second, and third place, and people's choice</strong>. Winners receive an <strong>ASA student membership</strong>, along with other prizes to be announced.</div>
+    <div class="text">Awards go to four teams: <strong>first, second, and third place, and people's choice</strong>. Winning teams receive <strong>💰 cash prizes</strong> and an <strong>ASA student membership</strong>. Prize amounts will be announced closer to the event.</div>
   </div></div>
 </div>
 ```
