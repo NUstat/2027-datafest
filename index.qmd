@@ -48,9 +48,9 @@ The event also includes a keynote speech from a leading industry expert, and a p
 ## Previous ASA DataFests at Northwestern
 
 
-*2026*: Check the pictures on our [Instagram channel](https://www.instagram.com/nudatafest/)
+**2026**: Check the pictures on our [Instagram channel](https://www.instagram.com/nudatafest/)
 
-*2025*:
+**2025**:
 Northwestern University hosted its first ever DataFest in April 2025. Check out the [gallery](https://nustat.github.io/2025-datafest/pictures.html).
 
 Over 60 universities around the world host the ASA DataFest. Checkout the list of universities [here](https://ww2.amstat.org/education/datafest/participants.cfm))
