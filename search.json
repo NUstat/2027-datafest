@@ -1,115 +1,59 @@
 [
   {
-    "objectID": "faqs.html",
-    "href": "faqs.html",
-    "title": "FAQs",
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "DataFest 2027",
     "section": "",
-    "text": "Register on the sign-up page."
+    "text": "Below is the tentative schedule for the event.\n\n\n\n\n  \n    Day 1 · Friday\n    April 2\n    4:00 – 9:00 pm · Kickoff & problem reveal\n  \n  \n    Day 2 · Saturday\n    April 3\n    10:00 am – 10:00 pm · Work day with mentors\n  \n  \n    Day 3 · Sunday\n    April 4\n    10:00 am – 7:30 pm · Presentations, panel & awards\n  \n\n\n\n   Key session\n   Team work time\n   Food\n\n\n\n  🥡 Tip: Bring a to-go box! If there is extra food, you are welcome to take some home.\n\n\n\n\n  \n    \n      Day 1\n      Friday, April 2\n    \n    📍 Guild Lounge (Evanston) / UChicago*\n  \n  \n    4:00 – 4:30 pmCheck-in & snacks\n    4:30 – 4:45 pmOpening remarksHongmei Jiang, Department Chair\n    4:45 – 5:30 pmCompetition problem statement announced\n    5:30 – 6:30 pmQ&A with the stakeholder & judges\n    6:30 – 7:30 pmTeams decide their strategy\n    7:30 – 8:30 pmTeams discuss their strategy with mentors\n    8:30 – 9:00 pmTeam pictures 📸\n  \n\n\n\n\n  \n    \n      Day 2\n      Saturday, April 3\n    \n    📍 Guild Lounge (Evanston) / UChicago*\n  \n  \n    10:00 – 10:30 amCheck-in\n    10:30 am – 12:30 pmTeams meet mentors & work on their solution\n    12:30 – 2:00 pmLunch\n    2:00 – 6:00 pmTeams work on their solution\n    6:00 – 7:00 pmDinner\n    7:00 – 8:00 pmEvening check-in with mentors\n    8:00 – 10:00 pmTeams work on their solution\n  \n\n\n\n\n  \n    \n      Day 3\n      Sunday, April 4\n    \n    📍 Guild Lounge (Evanston)**\n  \n  \n    10:00 – 11:45 amCheck-in & wrap up presentations\n    11:45 am – 12:45 pmStop work & lunchAll analysis must stop at 11:45 am\n    12:45 – 1:00 pmPresentation preparation\n    1:00 – 4:30 pmStudent presentations to judges\n    4:30 – 5:00 pmSnack break & panel setup\n    5:00 – 6:30 pmPanel discussion: Careers in Data Science\n    6:30 – 7:00 pmAwards 🏆\n    7:00 – 7:30 pmBuffer timeExtra time in case the schedule runs late\n  \n\n\n\n\n  * Friday & Saturday (April 2–3): University of Chicago students can attend in person either at UChicago (location to be announced) or at Northwestern. Northwestern students attend in Evanston.\n  ** Sunday (April 4): Students from both Northwestern and the University of Chicago attend in person at Guild Lounge in Evanston.\n  Mentors will be available to advise teams at both universities at set times on Saturday, April 3."
   },
   {
-    "objectID": "faqs.html#how-do-i-sign-up",
-    "href": "faqs.html#how-do-i-sign-up",
-    "title": "FAQs",
+    "objectID": "schedule.html#schedule",
+    "href": "schedule.html#schedule",
+    "title": "DataFest 2027",
     "section": "",
-    "text": "Register on the sign-up page."
+    "text": "Below is the tentative schedule for the event.\n\n\n\n\n  \n    Day 1 · Friday\n    April 2\n    4:00 – 9:00 pm · Kickoff & problem reveal\n  \n  \n    Day 2 · Saturday\n    April 3\n    10:00 am – 10:00 pm · Work day with mentors\n  \n  \n    Day 3 · Sunday\n    April 4\n    10:00 am – 7:30 pm · Presentations, panel & awards\n  \n\n\n\n   Key session\n   Team work time\n   Food\n\n\n\n  🥡 Tip: Bring a to-go box! If there is extra food, you are welcome to take some home.\n\n\n\n\n  \n    \n      Day 1\n      Friday, April 2\n    \n    📍 Guild Lounge (Evanston) / UChicago*\n  \n  \n    4:00 – 4:30 pmCheck-in & snacks\n    4:30 – 4:45 pmOpening remarksHongmei Jiang, Department Chair\n    4:45 – 5:30 pmCompetition problem statement announced\n    5:30 – 6:30 pmQ&A with the stakeholder & judges\n    6:30 – 7:30 pmTeams decide their strategy\n    7:30 – 8:30 pmTeams discuss their strategy with mentors\n    8:30 – 9:00 pmTeam pictures 📸\n  \n\n\n\n\n  \n    \n      Day 2\n      Saturday, April 3\n    \n    📍 Guild Lounge (Evanston) / UChicago*\n  \n  \n    10:00 – 10:30 amCheck-in\n    10:30 am – 12:30 pmTeams meet mentors & work on their solution\n    12:30 – 2:00 pmLunch\n    2:00 – 6:00 pmTeams work on their solution\n    6:00 – 7:00 pmDinner\n    7:00 – 8:00 pmEvening check-in with mentors\n    8:00 – 10:00 pmTeams work on their solution\n  \n\n\n\n\n  \n    \n      Day 3\n      Sunday, April 4\n    \n    📍 Guild Lounge (Evanston)**\n  \n  \n    10:00 – 11:45 amCheck-in & wrap up presentations\n    11:45 am – 12:45 pmStop work & lunchAll analysis must stop at 11:45 am\n    12:45 – 1:00 pmPresentation preparation\n    1:00 – 4:30 pmStudent presentations to judges\n    4:30 – 5:00 pmSnack break & panel setup\n    5:00 – 6:30 pmPanel discussion: Careers in Data Science\n    6:30 – 7:00 pmAwards 🏆\n    7:00 – 7:30 pmBuffer timeExtra time in case the schedule runs late\n  \n\n\n\n\n  * Friday & Saturday (April 2–3): University of Chicago students can attend in person either at UChicago (location to be announced) or at Northwestern. Northwestern students attend in Evanston.\n  ** Sunday (April 4): Students from both Northwestern and the University of Chicago attend in person at Guild Lounge in Evanston.\n  Mentors will be available to advise teams at both universities at set times on Saturday, April 3."
   },
   {
-    "objectID": "faqs.html#what-do-i-bring-to-datafest",
-    "href": "faqs.html#what-do-i-bring-to-datafest",
-    "title": "FAQs",
-    "section": "What do I bring to DataFest?",
-    "text": "What do I bring to DataFest?\nPlease bring a laptop, charger and refillable water bottle."
+    "objectID": "schedule.html#locations",
+    "href": "schedule.html#locations",
+    "title": "DataFest 2027",
+    "section": "Locations",
+    "text": "Locations\n\n  \n    \n    Guild Lounge, Scott HallAll three days (Friday – Sunday) · 601 University Pl, Evanston\n  \n\n\n📍 The UChicago location for April 2 & 3 is to be announced.\n\n\n  \n     Follow us on Instagram for updates about the event"
   },
   {
-    "objectID": "faqs.html#is-there-a-registration-fee",
-    "href": "faqs.html#is-there-a-registration-fee",
-    "title": "FAQs",
-    "section": "Is there a registration fee?",
-    "text": "Is there a registration fee?\nNo, there is no registration fee. However note that the event takes significant resources to run. So, if you sign up, we expect that you will show up! If your plans change, let us know as soon as possible so we can make your spot available to someone else."
+    "objectID": "pre_datafest.html",
+    "href": "pre_datafest.html",
+    "title": "Pre-DataFest Event",
+    "section": "",
+    "text": "We are excited to host the following sessions on Friday, April 17 in the Louis Room at Norris (1999 Campus Dr, Evanston, IL 60208), as part of the pre-DataFest event:"
   },
   {
-    "objectID": "faqs.html#who-is-eligible-to-compete",
-    "href": "faqs.html#who-is-eligible-to-compete",
-    "title": "FAQs",
-    "section": "Who is eligible to compete?",
-    "text": "Who is eligible to compete?\nAll undergraduate students at Northwestern University and University of Chicago are eligible."
+    "objectID": "pre_datafest.html#data-analytics-competition-strategy-200-pm-300-pm",
+    "href": "pre_datafest.html#data-analytics-competition-strategy-200-pm-300-pm",
+    "title": "Pre-DataFest Event",
+    "section": "1. Data Analytics Competition Strategy (2:00 PM – 3:00 PM)",
+    "text": "1. Data Analytics Competition Strategy (2:00 PM – 3:00 PM)\n\nHow to approach a 48-hour competition effectively\nQuick data quality checks before deep-dive\nStructuring teamwork and task delegation\n\nBalancing:\n\nExploration vs. execution\n\nModeling vs. storytelling\n\n\nTips from prior DataFest experience\n\nSnacks and beverages will be served during the event"
   },
   {
-    "objectID": "faqs.html#what-about-phd-and-masters-students",
-    "href": "faqs.html#what-about-phd-and-masters-students",
-    "title": "FAQs",
-    "section": "What about PhD and Masters students?",
-    "text": "What about PhD and Masters students?\nWe would like to have Ph.D. and Masters students from both Northwestern and University of Chicago be involved as mentors during the event."
+    "objectID": "pre_datafest.html#ai-seminar-300-pm-430-pm",
+    "href": "pre_datafest.html#ai-seminar-300-pm-430-pm",
+    "title": "Pre-DataFest Event",
+    "section": "2. AI Seminar (3:00 PM – 4:30 PM)",
+    "text": "2. AI Seminar (3:00 PM – 4:30 PM)\nTopic: First Ever Sovereign Livelihood AI Model in the World\n\nSpeakers\n\n\n\n\nAshwin Srivastava is a Forbes Asia 30 Under 30 honouree with experience in global investments and impact-focused serial entrepreneurship. He has also been recognized among the top 1% of growth-stage entrepreneurs in the world by Webit, and his innovations have been featured in Paradigm Shift by Microsoft India.\n\nMode of participation: Ashwin will join virtually\nAffiliation: Ashwin represents the Government of Maharashtra, India, particularly the Office of District Collector, Mumbai Suburban\n\n\n\n\nRick Rummler is the Performance Architect at CodecaX, a partner supporting the Saksham Skill Census, an initiative by the Government of Maharashtra (India) and Sapio Analytics. Rick and CodecaX are working with Sapio Analytics on developing the complex livelihood and skilling frameworks that define Livelihood Intelligence. Rick has led process and performance design and improvement initiatives at leading global organisations, while working with consulting groups worldwide on public health, microfinance and international development needs.\nIn-person presentation: Rick will join in-person.\n\n\n\n\n\nAbstract\nWe’ve all heard of Legal AI, Health AI, and other sector-specific AI models. But what if AI could help solve unemployment at scale?\nIndia is leading this effort through a Sovereign Livelihood AI Model—an innovative, AI-driven framework designed to transform employment, skilling, and livelihoods in developing economies by reshaping how governments make decisions.\n\n\nRead more\n\n\nStarting with the Mumbai Suburban District, through Shri Saurabh Kariyar, Honorable District Collector, and visionary guidance of Honorable Guardian Minister of the district, Shri Ashish Shelar, India is pioneering an AI-powered Skill Census to address some of the most complex societal challenges.\nThis AI model is designed to understand the hyper-diverse, rapidly changing socio-economic landscape of a city like Mumbai, where neighborhoods can change drastically within just a few hundred meters.\nSome of the challenges include:\n\nAreas and bylanes not covered by Google Maps\n\nCultural nuances that even today’s major foundation models (GPT, Claude or Gemini) can’t capture\n\nCommunities not adequately understood by government systems\n\nYouth whose voices are often unheard by institutions that influence livelihoods, including businesses, governments, and academia\n\nThis seminar will offer a glimpse into how Mumbai is addressing these challenges by conducting a complex census with foundational AI at its center.\nIt will also introduce a broader way of thinking about AI—one grounded in data, human realities, and public decision-making—while showing its real impact on the ground.\n\n\nWhat to Expect (Takeaways)\n\nAI Reinvented\n\nLearn about foundational AI models that go beyond familiar approaches\nUnderstand how humans are at the center of building AI for humans\nThink more broadly about how foundational models can be designed\n\nReal-World Impact\n\nSee how AI is helping guide decisions related to:\n\nSkilling\nEmployment\nSelf-employment\n\n\nBroaden Your Perspective\n\nExplore how the developing world is solving complex societal challenges\nGain ideas that could reshape how you think about AI, your career, and the future of the field\n\n\n\n\n\nWhy Attend?\n\nUnlock New Ideas\n\nThis seminar is not just about theory; it focuses on real impact on the ground\n\nAccess a Government Perspective\n\nMost courses focus on academic or business settings, but governments will play a major role in shaping the future of AI\n\nGet Inspired\n\nBe part of a conversation about how AI can redefine livelihoods across the globe\n\n\n\n\n\n\n\n3. How to Use AI Efficiently and Responsibly + Menolearn (4:30 PM – 5:00 PM)\n\nSetting up AI tools and building an efficient data analysis workflow\nRules for appropriate AI usage during the DataFest\nUnderstanding:\n\nWhen to use AI vs. when not to\n\nRisks of over-reliance\n\n\nEthical and responsible AI usage in data science workflows\n\n\n\n4. Socials (5:00 PM – 7:00 PM)\n\nMeet your teammates and connect with other participants\nInteract with the organizers\nBuild connections ahead of the competition\nTeam photo session\nWe are finalizing the logistics and will share updates about snacks during the socials soon\n\nSnacks will be served during the event"
   },
   {
-    "objectID": "faqs.html#how-large-are-the-teams",
-    "href": "faqs.html#how-large-are-the-teams",
-    "title": "FAQs",
-    "section": "How large are the teams?",
-    "text": "How large are the teams?\nTeams can be made up of 2 - 5 students."
+    "objectID": "pre_datafest.html#how-to-use-ai-efficiently-and-responsibly-menolearn-430-pm-500-pm",
+    "href": "pre_datafest.html#how-to-use-ai-efficiently-and-responsibly-menolearn-430-pm-500-pm",
+    "title": "Pre-DataFest Event",
+    "section": "3. How to Use AI Efficiently and Responsibly + Menolearn (4:30 PM – 5:00 PM)",
+    "text": "3. How to Use AI Efficiently and Responsibly + Menolearn (4:30 PM – 5:00 PM)\n\nSetting up AI tools and building an efficient data analysis workflow\nRules for appropriate AI usage during the DataFest\nUnderstanding:\n\nWhen to use AI vs. when not to\n\nRisks of over-reliance\n\n\nEthical and responsible AI usage in data science workflows"
   },
   {
-    "objectID": "faqs.html#do-i-have-to-compete-in-a-team",
-    "href": "faqs.html#do-i-have-to-compete-in-a-team",
-    "title": "FAQs",
-    "section": "Do I have to compete in a team?",
-    "text": "Do I have to compete in a team?\nYes, but if you don’t have a team in mind, select the “Looking for team” registration on the Sign Up page and we’ll match you with others looking for teammates."
-  },
-  {
-    "objectID": "faqs.html#what-do-i-need-to-compete",
-    "href": "faqs.html#what-do-i-need-to-compete",
-    "title": "FAQs",
-    "section": "What do I need to compete?",
-    "text": "What do I need to compete?\nAll you need is a laptop with tools for data analysis (there is no limitation on which software you use) and enthusiasm for data."
-  },
-  {
-    "objectID": "faqs.html#what-are-the-rules-of-the-competition",
-    "href": "faqs.html#what-are-the-rules-of-the-competition",
-    "title": "FAQs",
-    "section": "What are the rules of the competition?",
-    "text": "What are the rules of the competition?\nCheck the rules tab."
-  },
-  {
-    "objectID": "faqs.html#how-do-i-submit-my-analysis",
-    "href": "faqs.html#how-do-i-submit-my-analysis",
-    "title": "FAQs",
-    "section": "How do I submit my analysis?",
-    "text": "How do I submit my analysis?\nOnce the registration window closes, participants will receive an email with a link to the project submission form."
-  },
-  {
-    "objectID": "faqs.html#where-can-i-get-help-during-the-competition",
-    "href": "faqs.html#where-can-i-get-help-during-the-competition",
-    "title": "FAQs",
-    "section": "Where can I get help during the competition?",
-    "text": "Where can I get help during the competition?\nMentors will be available in-person at venues of both Northwestern and University of Chicago on Saturday (at times to be announced) to answer questions."
-  },
-  {
-    "objectID": "faqs.html#what-can-i-win",
-    "href": "faqs.html#what-can-i-win",
-    "title": "FAQs",
-    "section": "What can I win?",
-    "text": "What can I win?\nWinning teams will be awarded the ASA Student Membership along with other prizes."
-  },
-  {
-    "objectID": "faqs.html#how-many-prizes-are-there",
-    "href": "faqs.html#how-many-prizes-are-there",
-    "title": "FAQs",
-    "section": "How many prizes are there?",
-    "text": "How many prizes are there?\nThere are four prizes - First, Second, Third, and People’s Choice Award!"
-  },
-  {
-    "objectID": "faqs.html#where-else-is-asa-datafest-happening",
-    "href": "faqs.html#where-else-is-asa-datafest-happening",
-    "title": "FAQs",
-    "section": "Where else is ASA DataFest happening?",
-    "text": "Where else is ASA DataFest happening?\nASA DataFest is happening in several top universities around the world! See the list of all participating institutions."
-  },
-  {
-    "objectID": "faqs.html#are-there-any-online-resources-that-could-be-useful",
-    "href": "faqs.html#are-there-any-online-resources-that-could-be-useful",
-    "title": "FAQs",
-    "section": "Are there any online resources that could be useful?",
-    "text": "Are there any online resources that could be useful?\nYes, you may find the following resources useful:\n\nData wrangling and visualization\n\nData wrangling with Python: https://nustat.github.io/DataScience_Intro_python/\nData wrangling with R: https://r4ds.had.co.nz/\nData visualization with R: https://ggplot2-book.org/\n\n\n\nInteractive dashboard:\n\nShiny\n\nDeploy Shiny app on shinyapps.io: https://docs.rstudio.com/shinyapps.io/getting-started.html\nShiny tutorials: https://shiny.rstudio.com/tutorial/\n\nTableau:\n\nTableau Public: https://public.tableau.com/en-us/s\nTableau Desktop - free student license: https://www.tableau.com/academic\n\n\n\n\nCode repository, version control, and collaboration\n\nGitHub: https://www.github.com\nHappy Git with R: https://happygitwithr.com/"
+    "objectID": "pre_datafest.html#socials-500-pm-700-pm",
+    "href": "pre_datafest.html#socials-500-pm-700-pm",
+    "title": "Pre-DataFest Event",
+    "section": "4. Socials (5:00 PM – 7:00 PM)",
+    "text": "4. Socials (5:00 PM – 7:00 PM)\n\nMeet your teammates and connect with other participants\nInteract with the organizers\nBuild connections ahead of the competition\nTeam photo session\nWe are finalizing the logistics and will share updates about snacks during the socials soon\n\nSnacks will be served during the event"
   },
   {
     "objectID": "mentors.html",
@@ -140,179 +84,123 @@
     "text": "Full Profiles\n\n\n\n\n\n\nSuper Mentor\n\n\nGo back to top ↑\n\n\nMoses Chan\n\n\n\n\n\nAssistant Professor of Instruction, IEMS, Northwestern University\n\nMoses co-directs the Minor in Machine Learning & Data Science. His research focuses on developing efficient algorithms at the intersection of statistical theory, computer modeling, and the physical sciences, with particular emphasis on Bayesian computation and data science education in engineering.\n\n\nRead full profile\n\n\nHe holds a Ph.D. in Industrial Engineering and Management Sciences from Northwestern University. He is the recipient of the 2025/26 Searle Fellowship.\nChan is an active contributor to the NSF CSSI Framework for Bayesian Analysis of Nuclear Dynamics, developing and maintaining the open-source packages surmise and LCGP. In Summer 2025, he collaborated as a Visiting Researcher on projects quantifying parameter importance in numerical physics models at Chalmers University of Technology in Gothenburg, Sweden.\nMentorship Style: Chan believes progress matters more than perfection. He works closely with students to build a genuine understanding of their data problems — encouraging them to question assumptions, communicate findings clearly, and think critically at every step. His goal is to make sure students feel supported as they tackle real-world challenges together.\n\n\n\n\n\n\n\n\n\n\nSuper Mentor\n\n\nGo back to top ↑\n\n\nShengbin Ye\n\n\n\n\n\nAssistant Professor of Instruction, Department of Statistics and Data Science, Northwestern University\n\nShengbin co-instructs the undergraduate data science curriculum and co-advises the MS program in Statistics and Data Science. He is passionate about making complex data easy to understand. His research focuses on symbolic regression—a way of teaching computers to find simple, human-readable math equations that explain patterns in data. By combining statistical theory with efficient algorithms, he helps turn “black box” models into transparent insights that anyone can interpret.\n\n\nRead full profile\n\n\nShengbin holds a Ph.D. in Statistics from Rice University. He joined the Department of Statistics and Data Science in September 2025. His research background includes work on high-dimensional regression and nonparametric variable selection. He is an advocate for open-source software and reproducible research, frequently working with R and Python to solve complex data challenges.\nMentorship Style: Shengbin believes in the iterative nature of data science. He encourages students to view model building as a process of continuous refinement rather than a single destination. He is an active listener who helps students think critically about their evidence, guiding them to bridge the gap between complex statistical results and persuasive, high-level narratives.\n\n\n\n\n\n\n\n\n\n\nSuper Mentor\n\n\nGo back to top ↑\n\n\nShreeya Behera\n\n\n\n\n\nAssistant Professor of Instruction, Department of Statistics and Data Science, Northwestern University\n\nBefore joining Northwestern, Shreeya was a Data Scientist at Pandora Bio. She is also a passionate educator and deeply interested in using data science to improve education and student mental health.\n\n\nRead full profile\n\n\nShreeya received her PhD in Mathematics and a minor in Computer Science from The Ohio State University in 2024. Her research spans combinatorics, graph theory, and machine learning. At Pandora Bio, she built machine learning models for early detection of stress and anxiety triggers in college students, contributing to work at the intersection of data science, mental health, and education.\nMentorship Style: She is a careful listener who takes the time to understand exactly where a student is struggling before offering guidance. She focuses on strengthening fundamentals and explaining concepts in a way that is clear, approachable, and tailored to each student’s level of experience.\n\n\n\n\n\n\n\n\n\n\nSuper Mentor\n\n\nGo back to top ↑\n\n\nKarthik Prabhu\n\n\n\n\n\nAssociate, Fraud analytics at Avant\n\nKarthik currently works as an Associate in fraud analytics at Avant where he is building models for fraud detection and risk assessment. He is a recent PhD graduate in Physics from UC Davis, where his work focused on cosmology, machine learning, and statistical modeling.\n\n\nRead full profile\n\n\nKarthik is an AI enthusiast and enjoys keeping up with breakthroughs in foundational models. He has worked on topics ranging from Bayesian inference, image processing, time-series analysis, anomaly detection, and generative AI.\nMentorship Style: Karthik encourages curiosity-driven learning and is passionate about helping others grow in their data science and machine learning journey. He asks questions to help the mentees think through the problems and build confidence in their problem-solving skills.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nHarvey Wang\n\n\n\n\n\nCorporate Strategy and Development Analyst, Molex\n\nHarvey is a recent graduate of Northwestern with majors in Data Science and Economics and a minor in Comparative Literature. He builds internal data tools and designs go-to-market strategies for AI-driven data center infrastructure.\n\n\nRead full profile\n\n\nHe has also participated in a Northwestern ML research team where he trained neural networks to classify ocular cancer. Additionally, Harvey has worked with Chicagoland nonprofits to manage large-scale donor data and identify high-impact retention tactics. He is experienced in data structures, statistical modeling, and market sizing. Harvey is passionate about discussing ML concepts and helping teams bridge the gap between technical analysis and executive-level strategy.\nMentorship Style: Harvey is creative, communicative, and evidence-driven, focusing on impactful modeling and clear data storytelling. He is an active listener who enjoys helping teams translate complex outputs into persuasive, high-level narratives that drive decision-making.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nJeffrey Yuan\n\n\n\n\n\nFourth-year BS/MS Student in Statistics and Data Science, Northwestern University\n\nJeffrey is passionate about data science, machine learning, and AI, and currently works as a Data Scientist at CME Group. His work has explored topics such as graph neural networks, recommendation systems, LLM chain-of-thought reasoning, and agentic AI tools for complex data workflows.\n\n\nRead full profile\n\n\nOn campus, Jeffrey’s research focuses on applying statistical and machine learning methods to problems in drug discovery and medical AI, including improving reasoning and counterfactual analysis in large language models. He also enjoys teaching and mentoring students in statistics and data science and has served as a teaching assistant for Northwestern’s Data Science sequence and Advanced Machine Learning courses. Outside of data science, he enjoys playing basketball, swimming, and exploring new food spots around Chicago.\nMentorship Style: At DataFest, Jeffrey is excited to collaborate with different teams, dive into new datasets, and uncover the interesting stories hidden in data.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nJake Miller\n\n\n\n\n\nData Science Senior, Northwestern University\n\nThroughout his college career, Jake has taken many classes in the Statistics department and has especially enjoyed his coursework in machine learning techniques.\n\n\nRead full profile\n\n\nSome projects he has worked on include building and quantizing a CNN model to create a lightweight word detection model and building a dashboard to help break down call data for a non-profit law firm. Though he started full-time work in September, he is currently working on a personal project to build an NBA salary cap manager application.\nMentorship Style: As a mentor, Jake hopes to be a great sounding board for his mentees to bounce ideas off of. Jake also loves to talk more about his school and career path to give insights in any way and place that he can.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nKyle Williams\n\n\n\n\n\nSoftware Engineer, Lakeview Investment Group\n\nKyle earned his BS in Computer Science with a Minor in Data Science in June 2023, followed by an MS in Computer Science in June 2024. While he took a majority of his courseload in the CS Department, it is the application of math, statistics, and science through code that is the most interesting to him.\n\n\nRead full profile\n\n\nKyle has always been drawn to Machine Learning and Data Analysis. Being able to understand and communicate about data makes him feel powerful and responsible.\nAs a part of his master’s, Kyle completed a Thesis on LLMs (Large Language Models), where he augmented the attention mechanism to use Euclidean distance instead of dot-product to improve the performance of small models on OpenBookQA by 14%. Currently, Kyle is helping build high-speed, real-time dashboards and trading systems to display important statistics and execute orders when certain triggers are reached.\nMentorship Style: Kyle’s greatest strength as a mentor is his patience. As a triplet, Kyle had to share everything – even a birthday – and it’s made him a great listener, effective mediator and strong communicator. Kyle loves talking about code, and he hopes to be a resource for any student who wants to learn more about what it means to be a Computer Scientist in industry. Outside of tech, Kyle’s also a big fan of wrestling and football—and always happy to connect over either!\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nHarrison Gillespie\n\n\n\n\n\nMaster’s student, Computer Science, Northwestern University\n\nHarrison is a Master’s student in Computer Science at Northwestern University, where he also earned his B.S. in Computer Science with minors in Data Science & Engineering and Business Institutions. His academic and professional interests center on applied AI and data driven decision making.\n\n\nRead full profile\n\n\nDuring his time at Northwestern, Harrison has gained industry experience through multiple data science and analytics internships. He previously worked as a Technology Analyst at a private equity firm which included a project analyzing ESG data across 10,000+ residential properties to uncover cost inefficiencies and resource usage patterns, ultimately informing a proposal for more sustainable and cost effective management strategies. He also served as an Analytics Intern at Caterpillar, where his work included projects that leveraged agentic AI to collect, synthesize, and identify trends in machine health metrics and other customer data. Following graduation, Harrison will join Caterpillar full-time as a Data Scientist within their Data & AI group. In addition to his professional work, he was part of the team that earned the People’s Choice Award and Honorable Mention at last year’s DataFest.\nMentorship Style: Harrison approaches mentorship with a strong emphasis on adaptability, learning, and team centered support. He focuses on meeting teams where they are, whether that means helping clarify problem direction or providing structure during the high intensity moments. He aims to be a calm, steady presence when teams feel stuck, helping them regain momentum through thoughtful guidance rather than prescriptive solutions. Harrison is also happy to share insights on his experience with recruiting and working in the data science field.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nIsabel Knight\n\n\n\n\n\nAssociate, Forensic Data and Analytics at Ankura\n\nIsabel is a recent graduate of Northwestern University, where she earned a degree in Data Science with minors in Spanish and Legal Studies. She is interested in the intersection of technology and law. At Ankura, her work focuses on data-driven investigations, including investment fraud, as well as supporting litigation and trial strategy through data analysis.\n\n\nRead full profile\n\n\nDuring her time at Northwestern, Isabel served as a teaching assistant for two years in the Department of Statistics and Data Science, primarily supporting coursework in the STAT 303 sequence and STAT 302. Isabel also gained industry experience through two summers interning at Toyota within the HR People Analytics team. There, she applied her data science skill set to a variety of impactful projects, including developing an attrition model in Python to predict employee turnover. Currently, Isabel applies her experience to clean, analyze, and visualize large, complex datasets in support of client-facing investigations and litigation matters. Her work often involves transforming unstructured or messy data into clear, actionable insights. Outside of work, Isabel enjoys spending time with her family and keeping up with reality TV, especially Survivor and The Traitors!\nMentorship Style: Isabel approaches mentorship with a strong emphasis on collaboration, curiosity, and inclusivity. The best ideas come from open dialogue and values creating an environment where every team member feels comfortable sharing their thoughts, regardless of experience level. Drawing from her background as both a teaching assistant and young professional, she enjoys helping others connect foundational concepts to real-world applications, making complex problems feel more approachable. As a mentor, she aims to foster a team dynamic where individuals feel empowered to contribute meaningfully and support one another.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nAryaman Chawla\n\n\n\n\n\nMasters student, CS, Northwestern University\n\nAryaman has a background across a variety of domains such as quantum computing, cryptography, symbolic AI and ML/DL.\n\n\nRead full profile\n\n\nHe was the first runner-up in Datafest 2025, and is excited to share his experience.\nMentorship Style: His focus is on helping teams break down complex problems to build practical solutions, and communicate results clearly.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nRaman Khurana\n\n\n\n\n\nLLM/ML Researcher and Lecturer, Northwestern University\n\nRaman is a Postdoctoral Researcher at the Center for Deep Learning and a Lecturer in the MS in Machine Learning & Data Science program at Northwestern University.\n\n\nRead full profile\n\n\nWith a PhD in Physics and over 15 years of experience working with large-scale data, he brings a unique blend of scientific rigor and AI innovation to his work. At CERN, he contributed to the Nobel Prize-winning discovery of the Higgs boson. His current research focuses on time series forecasting, automated feature engineering for streaming data, and generative AI\nRaman builds agentic AI systems using open-source small- and medium-sized models and explores methods to apply them to real-world business problems. Drawing on his physics background, he developed a physics-inspired feature generator that models time series data as a flowing river. He finds joy in exploring numbers and algorithms but finds it even more rewarding to share those experiences with fellow data scientists in industry and the next generation of data professionals in the MS in Machine Learning & Data Science program. For Raman, the true excitement lies not just in solving complex problems, but in making those insights accessible, collaborative, and impactful.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nDavid Gormley\n\n\n\n\n\nNLP research associate, Stanford\n\nDavid is an education-NLP research associate under Professors Loeb and Demszky at Stanford GSE. H\n\n\nRead full profile\n\n\nHe is interested in co-designing NLP-based education tools with students, educators, and researchers to support young learners. As a data scientist, David specializes in scaled NLP, though he also has experience with computer vision and exploring novel ML modeling approaches.\nMentorship Style: His mentorship style is rooted in pedagogy: he aims to create a student-centered environment where students feel empowered to use data science to tackle problems they care about.\n\n\n\n\n\n\n\n\n\n\nMentor\n\n\nGo back to top ↑\n\n\nSutter Augur\n\n\n\n\n\nBS-MS student in Data Science & Statistics, Northwestern University\n\nSutter’s academic and professional interests center on machine learning, regression analysis, and statistical inference.\n\n\nRead full profile\n\n\nHis experience includes developing RAG models related to energy policy, building interactive maps in R, visualizing neural networks, and working with traditional machine learning methods such as ensembling, boosting, and random forests. He is currently an Incoming Data Science Intern at Strata Decision Technologies, where he will be working with RAG systems and custom GPT models.\nMentorship Style: As a mentor, Sutter aims to be positive, approachable, and supportive so that mentees feel comfortable asking him for advice. He hopes to share practical insights from his DataFest experience last year, including what worked well, what did not, and what set the winning teams apart!"
   },
   {
-    "objectID": "panel_discussion.html",
-    "href": "panel_discussion.html",
-    "title": "DataFest 2027",
+    "objectID": "participants.html",
+    "href": "participants.html",
+    "title": "Participant Teams",
     "section": "",
-    "text": "There will be a panel discussion on Careers in data science on Sunday, 6th April from 5 to 6:30 pm at Guild Lounge.\nWe are thrilled to introduce a diverse panel of six experts, each with a distinct career path, yet all united by their connection to data science. Their journeys will illuminate the vast opportunities in the field, providing valuable insights into its complexities, work-life balance, and real-world impact. Don’t miss this chance to learn from their experiences, ask questions, and grow your network!"
+    "text": "14 teams, 50 brilliant minds competed in the ultimate data-analytics showdown"
   },
   {
-    "objectID": "panel_discussion.html#panel-discussion-session",
-    "href": "panel_discussion.html#panel-discussion-session",
-    "title": "DataFest 2027",
+    "objectID": "participants.html#byte-me",
+    "href": "participants.html#byte-me",
+    "title": "Participant Teams",
+    "section": "1. Byte me",
+    "text": "1. Byte me\n(Fiona, Ashley, Zara, Samuel, & Benjamin)\nWe have our own T-shirts\nMentor: Isabel Knight & Karthik Prabhu"
+  },
+  {
+    "objectID": "participants.html#data-hunters",
+    "href": "participants.html#data-hunters",
+    "title": "Participant Teams",
+    "section": "2. Data Hunters",
+    "text": "2. Data Hunters\n(MinJun, Jonathan, Martin & Tendai)\nHunting for stories hidden in data\nMentor: David Gormley & Shreeya Behera"
+  },
+  {
+    "objectID": "participants.html#lakeside-data-center",
+    "href": "participants.html#lakeside-data-center",
+    "title": "Participant Teams",
+    "section": "3. Lakeside Data Center",
+    "text": "3. Lakeside Data Center\n(Emmanuel)\nSeeking truth in the mess\nMentor: Jeffrey Yuan & Moses Chan"
+  },
+  {
+    "objectID": "participants.html#livin-la-vida-loca",
+    "href": "participants.html#livin-la-vida-loca",
+    "title": "Participant Teams",
+    "section": "4. Livin la vida loca",
+    "text": "4. Livin la vida loca\n(Sofie, Ethan, Edwin & Edwin)\nLife is data—messy, imperfect, and full of value\nMentor: Kyle Williams & Moses Chan"
+  },
+  {
+    "objectID": "participants.html#lunar-knights",
+    "href": "participants.html#lunar-knights",
+    "title": "Participant Teams",
+    "section": "5. Lunar Knights",
+    "text": "5. Lunar Knights\n(Vincent & John)\nEven in darkness, there is light when we shine like the moon\nMentor: Harvey Wang & Karthik Prabhu"
+  },
+  {
+    "objectID": "participants.html#new-team-1",
+    "href": "participants.html#new-team-1",
+    "title": "Participant Teams",
+    "section": "6. New Team 1",
+    "text": "6. New Team 1\n(Saafya & Adonai)\nTagline 1\nMentor: Aryaman Chawla & Shengbin Ye"
+  },
+  {
+    "objectID": "participants.html#human",
+    "href": "participants.html#human",
+    "title": "Participant Teams",
+    "section": "7. Human",
+    "text": "7. Human\n(Sara, Caesar, Aidan & Dayo)\nVery fleshy\nMentor: UChicago mentor"
+  },
+  {
+    "objectID": "participants.html#northbestern",
+    "href": "participants.html#northbestern",
+    "title": "Participant Teams",
+    "section": "8. NorthBestern",
+    "text": "8. NorthBestern\n(Owen & Emmett)\nBest it\nMentor: Harvey Wang & Shengbin Ye"
+  },
+  {
+    "objectID": "participants.html#penguin",
+    "href": "participants.html#penguin",
+    "title": "Participant Teams",
+    "section": "9. Penguin",
+    "text": "9. Penguin\n(Oliver, Alan, Dawson & Jeremy)\nOn our feet\nMentor: Jake Miller & Karthik Prabhu"
+  },
+  {
+    "objectID": "participants.html#standard-deviants",
+    "href": "participants.html#standard-deviants",
+    "title": "Participant Teams",
+    "section": "10. Standard Deviants",
+    "text": "10. Standard Deviants\n(Will, Ryan, Matias & Adithya)\n100% confidence interval\nMentor: David Gormley & Shreeya Behera"
+  },
+  {
+    "objectID": "participants.html#stay-saavy",
+    "href": "participants.html#stay-saavy",
+    "title": "Participant Teams",
+    "section": "11. Stay Saavy",
+    "text": "11. Stay Saavy\n(Diane, Eva, Vivian & Inaaya)\nStay savvy, at least it looks good!\nMentor: Jake Miller & Shreeya Behera"
+  },
+  {
+    "objectID": "participants.html#the-monsters",
+    "href": "participants.html#the-monsters",
+    "title": "Participant Teams",
+    "section": "12. The Monsters",
+    "text": "12. The Monsters\n(Joonsung, Colin, Jet & Dylan)\n3 Beasts, 1 Monster\nMentor: Sutter Augur & Karthik Prabhu"
+  },
+  {
+    "objectID": "participants.html#the-perfect-fit",
+    "href": "participants.html#the-perfect-fit",
+    "title": "Participant Teams",
+    "section": "13. The Perfect Fit",
+    "text": "13. The Perfect Fit\n(Sophia, Hannah, Kay, Takeshi & Selina)\nOur imperfection is irreducible\nMentor: Isabel Knight & Shengbin Ye"
+  },
+  {
+    "objectID": "participants.html#the-winning-team",
+    "href": "participants.html#the-winning-team",
+    "title": "Participant Teams",
+    "section": "14. The Winning Team",
+    "text": "14. The Winning Team\n(Vikas, Marina, Julie, Johnny, & Belinda)\nConfidence is key\nMentor: Harrison Gillespie & Shengbin Ye"
+  },
+  {
+    "objectID": "panelists_judges_AI.html",
+    "href": "panelists_judges_AI.html",
+    "title": "Meet our Distinguished Guests",
     "section": "",
-    "text": "There will be a panel discussion on Careers in data science on Sunday, 6th April from 5 to 6:30 pm at Guild Lounge.\nWe are thrilled to introduce a diverse panel of six experts, each with a distinct career path, yet all united by their connection to data science. Their journeys will illuminate the vast opportunities in the field, providing valuable insights into its complexities, work-life balance, and real-world impact. Don’t miss this chance to learn from their experiences, ask questions, and grow your network!"
+    "text": "Below are the keynote speaker(s), judges, and panelists confirmed for DataFest 2026. These distinguished guests will guide discussions, provide industry insights, and evaluate team presentations throughout the event.\nWe’ll keep updating this page as we finalize the guests for the event."
   },
   {
-    "objectID": "panel_discussion.html#networking-with-capital-one",
-    "href": "panel_discussion.html#networking-with-capital-one",
-    "title": "DataFest 2027",
-    "section": "Networking with Capital One",
-    "text": "Networking with Capital One\nInterested in connecting with Capital One? Capital one is the ninth largest bank in the United States by total assets as of 31st December 2024, the third largest issuer of Visa and Mastercard credit cards, and one of the largest car finance companies in the United States.\nCapital One associates, Tuan, Cathy, and David will be on campus Saturday, April 5th. During this time they will be holding a session titled Using Data to Drive Impact at Capital One. In this session, they will talk about the following, followed by Q&A:\n\nCapital One experience (Day in the Life of a Capital One associate)\nHow Capital One uses data, and\nCareer insights\n\nBe sure to attend to connect with Capital One and learn more about upcoming career opportunities!"
-  },
-  {
-    "objectID": "coc.html",
-    "href": "coc.html",
-    "title": "Rules & Code of Conduct",
-    "section": "",
-    "text": "Students compete in teams of 2 - 5 people.\nStudents from Northwestern and the University of Chicago may form teams together, i.e., a single team may have students of both universities.\nAny additional data used in the project must be publicly available or openly licensed.\nAll interactive dashboards must be deployed online.\nAll slide decks and write ups must be submitted as a PDF document.\nIt’s a friendly competition, so collaboration between teams is encouraged. However, teams will compete each other for prizes.\nYou can come and go as you please, but all work must be completed at the indicated venue for the day.\nBefore downloading the dataset you must sign the Non-Disclosure Agreement by agreeing to the terms of use and entering your name and email address. At the end of DataFest, delete all data from thumb drives, hard drives, etc. The data are sensitive.\nShould members of your team drop out at the last minute, you might be merged with another team who is also missing members.\nMentors will be present for guidance at certain times of the competition, which will be announced close to the event. They are likely to have different areas of expertise, so ask accordingly. Feel free to ask anything. This is not an exam, but a collaboratory competition. Do not expect the mentors to write code for you, or do data management, etc. They are there to help point you in the right direction, but you’re responsible for getting there on your own. Schedule of mentors will be made available at the beginning of the event."
-  },
-  {
-    "objectID": "coc.html#general-rules",
-    "href": "coc.html#general-rules",
-    "title": "Rules & Code of Conduct",
-    "section": "",
-    "text": "Students compete in teams of 2 - 5 people.\nStudents from Northwestern and the University of Chicago may form teams together, i.e., a single team may have students of both universities.\nAny additional data used in the project must be publicly available or openly licensed.\nAll interactive dashboards must be deployed online.\nAll slide decks and write ups must be submitted as a PDF document.\nIt’s a friendly competition, so collaboration between teams is encouraged. However, teams will compete each other for prizes.\nYou can come and go as you please, but all work must be completed at the indicated venue for the day.\nBefore downloading the dataset you must sign the Non-Disclosure Agreement by agreeing to the terms of use and entering your name and email address. At the end of DataFest, delete all data from thumb drives, hard drives, etc. The data are sensitive.\nShould members of your team drop out at the last minute, you might be merged with another team who is also missing members.\nMentors will be present for guidance at certain times of the competition, which will be announced close to the event. They are likely to have different areas of expertise, so ask accordingly. Feel free to ask anything. This is not an exam, but a collaboratory competition. Do not expect the mentors to write code for you, or do data management, etc. They are there to help point you in the right direction, but you’re responsible for getting there on your own. Schedule of mentors will be made available at the beginning of the event."
-  },
-  {
-    "objectID": "coc.html#presentation-rules",
-    "href": "coc.html#presentation-rules",
-    "title": "Rules & Code of Conduct",
-    "section": "Presentation rules",
-    "text": "Presentation rules\n\nThe maximum time / number of slides to present for each team will be announced at the beginning of the event.\nAll team members must be present for the presentation, but not all team members need to actually speak (given the time limitation).\nYour presentation must be uploaded in the link provided by 11:45 am on Sunday. If using a web-based tool like GoogleDocs or Prezi, please export to PDF and send the PDF as your submission, you will not have time to log on/off to your account during the presentations.\nAlong with your presentation you will also turn in a one-page write-up of your project. You can think about this as the text of your presentation. The judges will refer to these during deliberation.\nAwards will be given to four teams - first, second, third place, and people’s choice.\nWinners will be awarded the ASA Student membership, along with other prizes that will be announced later."
-  },
-  {
-    "objectID": "coc.html#guidelines-to-students",
-    "href": "coc.html#guidelines-to-students",
-    "title": "Rules & Code of Conduct",
-    "section": "Guidelines to students",
-    "text": "Guidelines to students\n\nWe recommend that every member of the team bring a laptop.You might find it helpful to have a mix of PCs and Macs, since they have different strengths.\nWe recommend that you make sure beforehand that the software you will be using throughout the weekend is properly installed and running on your computer. You will probably be working with a large dataset so make sure that you have the space for it on your drive.\nWe strongly recommend you create a small data set that you can use to test things on. Then, if it works out, you can apply your procedure to the large dataset. Some procedures can take a long time to run on large data sets, and so it will be comforting to know that your procedure works (because you tested it on a smaller data set) while you wait. We recommend taking a random sample of rows from the original data set, but there might be other approaches you find useful.\nThis is a collaborative event, and team work is required. We recommend creating an interdisciplinary team with a variety of skills. Find friends who are skilled in different software like Python, R, Tableau, AWS, SAS, or any other software package that you feel will be helpful. We encourage interdisciplinary educational backgrounds. For example, a team might consist of students studying Data Science, Mathematics, Computer Science, Business, and Art."
-  },
-  {
-    "objectID": "coc.html#code-of-conduct",
-    "href": "coc.html#code-of-conduct",
-    "title": "Rules & Code of Conduct",
-    "section": "Code of Conduct",
-    "text": "Code of Conduct\nEveryone must follow the ASA Code of Conduct during the entire duration of the event."
-  },
-  {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "DataFest 2027",
-    "section": "",
-    "text": "Data wrangling with Python: https://nustat.github.io/DataScience_Intro_python/\nData wrangling with R: https://r4ds.had.co.nz/\nData visualization with R: https://ggplot2-book.org/"
-  },
-  {
-    "objectID": "resources.html#data-wrangling-and-visualization",
-    "href": "resources.html#data-wrangling-and-visualization",
-    "title": "DataFest 2027",
-    "section": "",
-    "text": "Data wrangling with Python: https://nustat.github.io/DataScience_Intro_python/\nData wrangling with R: https://r4ds.had.co.nz/\nData visualization with R: https://ggplot2-book.org/"
-  },
-  {
-    "objectID": "resources.html#interactive-dashboard",
-    "href": "resources.html#interactive-dashboard",
-    "title": "DataFest 2027",
-    "section": "Interactive dashboard:",
-    "text": "Interactive dashboard:\n\nShiny\n\nDeploy Shiny app on shinyapps.io: https://docs.rstudio.com/shinyapps.io/getting-started.html\nShiny tutorials: https://shiny.rstudio.com/tutorial/\n\nTableau:\n\nTableau Public: https://public.tableau.com/en-us/s\nTableau Desktop - free student license: https://www.tableau.com/academic"
-  },
-  {
-    "objectID": "resources.html#code-repository-version-control-and-collaboration",
-    "href": "resources.html#code-repository-version-control-and-collaboration",
-    "title": "DataFest 2027",
-    "section": "Code repository, version control, and collaboration",
-    "text": "Code repository, version control, and collaboration\n\nGitHub: https://www.github.com\nHappy Git with R: https://happygitwithr.com/"
-  },
-  {
-    "objectID": "sponsors.html",
-    "href": "sponsors.html",
-    "title": "Sponsors",
-    "section": "",
-    "text": "The event will not be possible without the support of our generous sponsors:\n\n\n\n\n\nSponsorship opportunities mainly include:\n\nFinancial contribution to support the event.\nFood, prizes, t-shirts, and freebies distributed during the event.\nContributing as a judge of the data analysis competition / panel discussion member on Careers in Data Science / mentor to advise student teams during the 48-hour event.\n\nPlease contact the DataFest Organizing Committee Chair, Krish (Arvind Krishna) at krish [AT] northwestern.edu if you are interested or have questions on ways to contribute to the event!"
-  },
-  {
-    "objectID": "winners.html",
-    "href": "winners.html",
-    "title": "Winners 🔥",
-    "section": "",
-    "text": "After 3.5 hours of team presentations and nearly an hour of thoughtful deliberation by the judges, 4 standout teams (out of 14) emerged as the winners of DataFest 2026. Teams were evaluated on the quality of their recommendations, soundness of analysis, clarity of presentation, data visualization, use of external data, and overall creativity."
-  },
-  {
-    "objectID": "winners.html#first-place-award---lakeside-data-center",
-    "href": "winners.html#first-place-award---lakeside-data-center",
-    "title": "Winners 🔥",
-    "section": "1. First Place Award - Lakeside Data Center",
-    "text": "1. First Place Award - Lakeside Data Center\n(Emmanuel)\nPresentation title: Patient Treatment Adherence Analysis\nMentors: Jeffrey Yuan & Moses Chan\n\n\nEmmanuel identified a very specific, consequential problem inspired from his own life: fracture patients who make an initial visit but do not return for needed follow-up care. He made the clinical and financial stakes immediately clear.\nHe moved from descriptive analysis to a practical decision tool: a patient-classification and outreach-prioritization system that tells staff whom to contact, when to contact them, and why.\nThe analysis connected actionable drivers—especially geographic variation and MyChart activation—to a concrete intervention: targeted reminders, calls, and care coordination.\nEmmanuel showed strong analytical maturity by emphasizing interpretability, patient-level prediction, class imbalance, regularization, and limitations in the available data, and answered judges questions convincingly\nWhy it won: It was the most complete end-to-end solution: a compelling problem, credible analysis, a usable prototype, solid answers to judges’ questions, and a clear path from prediction to intervention and savings."
-  },
-  {
-    "objectID": "winners.html#second-place-award---the-perfect-fit",
-    "href": "winners.html#second-place-award---the-perfect-fit",
-    "title": "Winners 🔥",
-    "section": "2. Second Place Award - The Perfect Fit",
-    "text": "2. Second Place Award - The Perfect Fit\n(Sophia, Hannah, Kay, Takeshi & Selina)\nPresentation title: Understanding the Patient Journey for SVH\nMentors: Isabel Knight & Shengbin Ye\n\n\nThe team identified a specific problem - geographic inequity gave the analysis a memorable human frame through Emre’s story  making geographic inequity and long travel burdens feel tangible rather than abstract.\nTheir recommendations were practically actionable and data driven: new clinics or partnerships, improved digital scheduling, community access hubs, and a real-time journey dashboard.\nThe deck was especially polished visually, using maps, care-journey diagrams, and a clear narrative arc from patient problem to solution.\nWhy it won: It combined a strong equity-centered story with visually effective analysis and thoughtful, practically implementable recommendations that could improve access in both rural and underserved areas."
-  },
-  {
-    "objectID": "winners.html#third-place-award---the-monsters",
-    "href": "winners.html#third-place-award---the-monsters",
-    "title": "Winners 🔥",
-    "section": "3. Third Place Award - The Monsters",
-    "text": "3. Third Place Award - The Monsters\n(Joonsung, Colin, Jet & Dylan)\nPresentation title: Predicting Patient Journeys to Optimize Hospital Resources\nMentors: Sutter Augur & Karthik Prabhu\n\n\nThe team introduced a distinctive and technically strong idea: a two-step Markov-chain model that forecasts what is likely to happen next in a patient’s care pathway.\nThey translated the model into concrete operational findings—for example, predicting ED-return risk, anticipating imaging bottlenecks, and forecasting rehab and skilled-nursing demand several days ahead.\nThey connected care-path fragmentation to hospital finances, using external payment benchmarks to show how avoidable repeat encounters can create excess costs.\nTheir recommendations were highly implementable: better advance staffing, earlier bed planning, targeted care coordination, and a phased rollout using existing EHR data.\nWhy it won: It stood out for combining an original, interpretable modeling approach with highly specific operational decisions that hospital managers could act on quickly.\n\nWhat made the three winning teams stand out was their ability to: (1) identify a focused and meaningful problem, (2) develop technically sound, interpretable analyses that led to practical, actionable recommendations, and (3) defend their methods, findings, and choices thoughtfully in response to the judges’ questions."
-  },
-  {
-    "objectID": "winners.html#peoples-choice-award---byte-me",
-    "href": "winners.html#peoples-choice-award---byte-me",
-    "title": "Winners 🔥",
-    "section": "4, People’s Choice Award - Byte Me",
-    "text": "4, People’s Choice Award - Byte Me\n(Fiona, Ashley, Zara, Samuel, & Benjamin)\nMentor: Cara Chang & Karthik Prabhu\n\nByte Me stood out as the most enthusiastic team at DataFest. They even printed and wore their own team T-shirts, and introduced themselves with a musical backgdrop. Their energy, positivity, and sense of fun resonated strongly with the audience. Their award reflected not only the quality of their work, but also the memorable and engaging way they brought the DataFest spirit to life."
-  },
-  {
-    "objectID": "judges.html",
-    "href": "judges.html",
-    "title": "DataFest 2027",
-    "section": "",
-    "text": "Below are the judges confirmed for DataFest 2026. These distinguished professionals and faculty bring expertise across AI, healthcare, statistics, and industry practice."
-  },
-  {
-    "objectID": "judges.html#daniel-kirsner",
-    "href": "judges.html#daniel-kirsner",
-    "title": "DataFest 2027",
-    "section": "Daniel Kirsner",
-    "text": "Daniel Kirsner\n\nAI/ML Lead at JPMorganChase\n\nDaniel Kirsner has a PhD in Bayesian Statistics from UC Santa Cruz. He specializes in synthesizing machine learning, optimization, and traditional statistical approaches to make better decisions at scale.\n\n\nRead more\n\n\nHis experience at JPMorganChase includes cobrand credit card acquisitions, the supply chain of physical currency, and ATM fleet optimization. Away from work, he can usually be found in Oak Park playing his tuba or tending to his garden."
-  },
-  {
-    "objectID": "judges.html#kumar-murukurthy",
-    "href": "judges.html#kumar-murukurthy",
-    "title": "DataFest 2027",
-    "section": "Kumar Murukurthy",
-    "text": "Kumar Murukurthy\n\nAI Executive, Chief Clinical Officer, Optimum Healthcare\n\nKumar Murukurthy is a distinguished leader in the healthcare sector with over 25 years of experience, known for his expertise in data governance and analytics.\n\n\nRead more\n\n\nHis roles as VP of IT/CIO at CommonSpirit, CIO at Walmart, CIO of Altais/Blue Shield, and Chief Clinical Officer of Optimum HIT highlight his ability to enhance patient care through effective data integration. Kumar excels in engaging stakeholders to create solutions that prioritize patient experience and satisfaction.\nHis skills in project management and strategic planning enable him to deliver sustainable, efficient solutions that align with organizational goals. Passionate about technology and continuous improvement, Kumar remains at the forefront of healthcare IT, driving positive change and shaping the future of the industry."
-  },
-  {
-    "objectID": "judges.html#monica-mittal",
-    "href": "judges.html#monica-mittal",
-    "title": "DataFest 2027",
-    "section": "Monica Mittal",
-    "text": "Monica Mittal\n\nSenior Data Scientist in Applied AI and ML, JPMorganChase\n\nDr. Monika Mittal has a PhD in Physics and over 15 years of experience working with large-scale scientific and enterprise data. She spent more than a decade as a Postdoctoral Researcher at CERN, where she contributed to advanced Particle Physics research associated with the Nobel Prize–winning discovery of the Higgs boson.\n\n\nRead more\n\n\nAt CERN, her work focused on extracting insights from massive experimental datasets using advanced statistical and computational techniques for the precise measurement of Vector Boson Fusion at CMS and ATLAS experiment. She also led development efforts at the detector edge.\nTransitioning from fundamental science to industry, Monika now applies her expertise in machine learning, predictive modeling, and data-driven decision systems to solve complex business problems. She specializes in working with regulatory and compliance-related data, leveraging large language models (LLMs), agentic AI, and RAG systems to automate analysis, extract knowledge from complex documents, and support intelligent decision-making. Monika is passionate about building scalable AI solutions that bridge scientific methodology with real-world business needs, transforming complex data into actionable insights and impactful applications."
-  },
-  {
-    "objectID": "judges.html#hui-zhang",
-    "href": "judges.html#hui-zhang",
-    "title": "DataFest 2027",
-    "section": "Hui Zhang",
-    "text": "Hui Zhang\n\nProfessor, Biostatistics and Informatics, Department of Preventive Medicine, Northwestern University\n\nDr. Hui Zhang is a Professor of Preventive Medicine (Biostatistics) in the Division of Biostatistics & Informatics, Department of Preventive Medicine, Northwestern University Feinberg School of Medicine.\n\n\nRead more\n\n\nHe is Director of Data Management and Statistics Core in the Mesulam Center for Cognitive Neurology and Alzheimer’s Disease, and Director of Biostatistics and Bioinformatics Core of Northwestern Brain Tumor SPORE. He obtained his Ph.D. in Statistics from the University of Rochester, and before joining Northwestern, he was an Associate Member at the Department of Biostatistics, St. Jude Children’s Research Hospital.\nHe has extensive experience in applying statistics in biomedical research and expertise in cancer research, neuroscience, and cell biology. He has designed and participated in more than one hundred Phase I, II and III clinical trial studies. His methodology research interests include categorical data, longitudinal data, missing data, and, recently, high-resolution microscope image data analysis.\nIn addition to regularly teaching statistical learning and mentoring Ph.D./master’s students, he has also mentored multiple junior faculty, postdocs, and master-level biostatisticians. He was the president of the West Tennessee Chapter of the American Statistical Association (WTASA)."
-  },
-  {
-    "objectID": "judges.html#beth-andrews",
-    "href": "judges.html#beth-andrews",
-    "title": "DataFest 2027",
-    "section": "Beth Andrews",
-    "text": "Beth Andrews\n\nAssociate Professor of Statistics and Data Science, Northwestern University\n\nBeth Andrews is an expert on modeling and forecasting dependent data processes, with applications in fields such as economics and finance, the medical sciences, and signal processing.\n\n\nRead more\n\n\nHer work has been supported by grants from the National Science Foundation, the National Institutes of Health, and the U.S. Department of Health and Human Services. At Northwestern, Professor Andrews teaches courses on general statistical methods, probability, and the analysis of dependent data. She is currently Chair of the Business and Economics Statistics Section of the American Statistical Association."
-  },
-  {
-    "objectID": "judges.html#aziz-pulatov",
-    "href": "judges.html#aziz-pulatov",
-    "title": "DataFest 2027",
-    "section": "Aziz Pulatov",
-    "text": "Aziz Pulatov\n\nSenior Software Engineer III at JPMorgan Chase\n\nAziz has driven key projects in the Navigator platform, achieving significant efficiency gains through AI automation. With over 25 years in software development and data science, he excels in full lifecycle delivery.\n\n\nRead more\n\n\nFrom end-to-end implementation to deployment and auditing, Aziz has developed end-to-end ML solutions, from data preparation to production deployment."
+    "objectID": "panelists_judges_AI.html#kaveh-safavi",
+    "href": "panelists_judges_AI.html#kaveh-safavi",
+    "title": "Meet our Distinguished Guests",
+    "section": "Kaveh Safavi",
+    "text": "Kaveh Safavi\nSenior Executive Advisor / Investor / Educator\n(Keynote speaker)\nKaveh Safavi is a healthcare strategist with extensive experience in digital health, growth strategy, and international expansion. He is a Partner at Guidon Partners, a firm that advises and co-invests in healthcare services companies, and a Health Senior Advisor at Accenture. He is also an Adjunct Lecturer in Health Enterprise Management at the Kellogg School of Management (Northwestern University).\nHe recently retired as a Senior Managing Director at Accenture for Global Health, where he helped providers, health insurers, and public health systems across the Americas, Europe, and Asia Pacific harness the promise of technology and human ingenuity. Prior to Accenture, he held leadership roles at Cisco, Thomson Reuters, UnitedHealthcare, and Alexian Brothers Health System.\nDr. Safavi brings more than three decades of leadership experience. Highlights include:\n\nEstablishing one of the Midwest’s first electronic-health-record-enabled primary care practices\nBeing named by The IT Services Report among the top 5 healthcare IT executives (2020 and 2025)\n\nDr. Safavi has published numerous papers and is frequently quoted on healthcare issues in major outlets, including The Wall Street Journal, the BBC, The New York Times, Consumer Reports, U.S. News & World Report, Harvard Business Review, and The Economist.\nDr. Safavi earned an M.D. from Loyola University Chicago Stritch School of Medicine and a J.D. from DePaul University College of Law. He is board-certified in internal medicine and pediatrics and completed his residency at the University of Michigan Medical Center. He also serves on the Weinberg College of Arts and Sciences Board of Visitors (Northwestern University) and is a member of the Easterseals National Board of Directors.\nDr. Safavi is a lifelong Chicagoan."
   },
   {
     "objectID": "panelists_judges.html",
@@ -427,39 +315,256 @@
     "text": "Zichen (Victoria) Shi\nFirst-year data science PhD student at University of Chicago\n(Panelist)\nVictoria Shi is a first-year Data Science Ph.D. student at the University of Chicago. She graduated from Northwestern University in 2024 with a triple major in Industrial Engineering, Data Science, and Statistics, plus a minor in Economics. Victoria decided to pursue a Ph.D. after her sophomore internship at Goldman Sachs, where she worked as a quant strat, constructing a robust data pipeline for a knowledge graph for data-driven investment. Currently, she draws on insights from machine learning, optimization, and inference to develop a unified theoretical framework for risk-aware decision-making—a theme inspired by her undergraduate honors thesis in Statistics with Professor Thomas Severini on stochastic dominance and its implications for portfolio selection under uncertainty. During her undergraduate studies, Victoria managed her jam-packed academic load in just three years while still finding time to climb and chase new adventures. She enjoys playing tennis, rock climbing, and tinkering."
   },
   {
-    "objectID": "panelists_judges_AI.html",
-    "href": "panelists_judges_AI.html",
-    "title": "Meet our Distinguished Guests",
+    "objectID": "panel_discussion.html",
+    "href": "panel_discussion.html",
+    "title": "DataFest 2027",
     "section": "",
-    "text": "Below are the keynote speaker(s), judges, and panelists confirmed for DataFest 2026. These distinguished guests will guide discussions, provide industry insights, and evaluate team presentations throughout the event.\nWe’ll keep updating this page as we finalize the guests for the event."
+    "text": "There will be a panel discussion on Careers in data science on Sunday, 6th April from 5 to 6:30 pm at Guild Lounge.\nWe are thrilled to introduce a diverse panel of six experts, each with a distinct career path, yet all united by their connection to data science. Their journeys will illuminate the vast opportunities in the field, providing valuable insights into its complexities, work-life balance, and real-world impact. Don’t miss this chance to learn from their experiences, ask questions, and grow your network!"
   },
   {
-    "objectID": "panelists_judges_AI.html#kaveh-safavi",
-    "href": "panelists_judges_AI.html#kaveh-safavi",
-    "title": "Meet our Distinguished Guests",
-    "section": "Kaveh Safavi",
-    "text": "Kaveh Safavi\nSenior Executive Advisor / Investor / Educator\n(Keynote speaker)\nKaveh Safavi is a healthcare strategist with extensive experience in digital health, growth strategy, and international expansion. He is a Partner at Guidon Partners, a firm that advises and co-invests in healthcare services companies, and a Health Senior Advisor at Accenture. He is also an Adjunct Lecturer in Health Enterprise Management at the Kellogg School of Management (Northwestern University).\nHe recently retired as a Senior Managing Director at Accenture for Global Health, where he helped providers, health insurers, and public health systems across the Americas, Europe, and Asia Pacific harness the promise of technology and human ingenuity. Prior to Accenture, he held leadership roles at Cisco, Thomson Reuters, UnitedHealthcare, and Alexian Brothers Health System.\nDr. Safavi brings more than three decades of leadership experience. Highlights include:\n\nEstablishing one of the Midwest’s first electronic-health-record-enabled primary care practices\nBeing named by The IT Services Report among the top 5 healthcare IT executives (2020 and 2025)\n\nDr. Safavi has published numerous papers and is frequently quoted on healthcare issues in major outlets, including The Wall Street Journal, the BBC, The New York Times, Consumer Reports, U.S. News & World Report, Harvard Business Review, and The Economist.\nDr. Safavi earned an M.D. from Loyola University Chicago Stritch School of Medicine and a J.D. from DePaul University College of Law. He is board-certified in internal medicine and pediatrics and completed his residency at the University of Michigan Medical Center. He also serves on the Weinberg College of Arts and Sciences Board of Visitors (Northwestern University) and is a member of the Easterseals National Board of Directors.\nDr. Safavi is a lifelong Chicagoan."
-  },
-  {
-    "objectID": "mentors_old_style.html",
-    "href": "mentors_old_style.html",
-    "title": "Meet Our Team Mentors",
+    "objectID": "panel_discussion.html#panel-discussion-session",
+    "href": "panel_discussion.html#panel-discussion-session",
+    "title": "DataFest 2027",
     "section": "",
-    "text": "Meet our talented team mentors! They will be mentoring the participant teams competing in the event."
+    "text": "There will be a panel discussion on Careers in data science on Sunday, 6th April from 5 to 6:30 pm at Guild Lounge.\nWe are thrilled to introduce a diverse panel of six experts, each with a distinct career path, yet all united by their connection to data science. Their journeys will illuminate the vast opportunities in the field, providing valuable insights into its complexities, work-life balance, and real-world impact. Don’t miss this chance to learn from their experiences, ask questions, and grow your network!"
   },
   {
-    "objectID": "mentors_old_style.html#super-mentors",
-    "href": "mentors_old_style.html#super-mentors",
-    "title": "Meet Our Team Mentors",
-    "section": "Super Mentors",
-    "text": "Super Mentors\n\nMoses Chan\n\n\n\n\n\nSuper Mentor\n\n\nMoses Chan\n\n\nAssistant Professor of Instruction, IEMS, Northwestern University\n\nMoses co-directs the Minor in Machine Learning & Data Science. His research focuses on developing efficient algorithms at the intersection of statistical theory, computer modeling, and the physical sciences, with particular emphasis on Bayesian computation and data science education in engineering.\n\n\nRead more\n\n\nHe holds a Ph.D. in Industrial Engineering and Management Sciences from Northwestern University. He is the recipient of the 2025/26 Searle Fellowship.\nChan is an active contributor to the NSF CSSI Framework for Bayesian Analysis of Nuclear Dynamics, developing and maintaining the open-source packages surmise and LCGP. In Summer 2025, he collaborated as a Visiting Researcher on projects quantifying parameter importance in numerical physics models at Chalmers University of Technology in Gothenburg, Sweden.\nMentorship Style: Chan believes progress matters more than perfection. He works closely with students to build a genuine understanding of their data problems — encouraging them to question assumptions, communicate findings clearly, and think critically at every step. His goal is to make sure students feel supported as they tackle real-world challenges together.\n\n\n\n\n\nShengbin Ye\n\n\n\n\n\nSuper Mentor\n\n\nShengbin Ye\n\n\nAssistant Professor of Instruction, Department of Statistics and Data Science, Northwestern University\n\nShengbin co-instructs the undergraduate data science curriculum and co-advises the MS program in Statistics and Data Science. He is passionate about making complex data easy to understand. His research focuses on symbolic regression—a way of teaching computers to find simple, human-readable math equations that explain patterns in data. By combining statistical theory with efficient algorithms, he helps turn “black box” models into transparent insights that anyone can interpret.\n\n\nRead more\n\n\nShengbin holds a Ph.D. in Statistics from Rice University. He joined the Department of Statistics and Data Science in September 2025. His research background includes work on high-dimensional regression and nonparametric variable selection. He is an advocate for open-source software and reproducible research, frequently working with R and Python to solve complex data challenges.\nMentorship Style: Shengbin believes in the iterative nature of data science. He encourages students to view model building as a process of continuous refinement rather than a single destination. He is an active listener who helps students think critically about their evidence, guiding them to bridge the gap between complex statistical results and persuasive, high-level narratives.\n\n\n\n\n\nShreeya Behera\n\n\n\n\n\nSuper Mentor\n\n\nShreeya Behera\n\n\nAssistant Professor of Instruction, Department of Statistics and Data Science, Northwestern University\n\nBefore joining Northwestern, Shreeya was a Data Scientist at Pandora Bio. She is also a passionate educator and deeply interested in using data science to improve education and student mental health.\n\n\nRead more\n\n\nShreeya received her PhD in Mathematics and a minor in Computer Science from The Ohio State University in 2024. Her research spans combinatorics, graph theory, and machine learning. At Pandora Bio, she built machine learning models for early detection of stress and anxiety triggers in college students, contributing to work at the intersection of data science, mental health, and education.\nMentorship Style: She is a careful listener who takes the time to understand exactly where a student is struggling before offering guidance. She focuses on strengthening fundamentals and explaining concepts in a way that is clear, approachable, and tailored to each student’s level of experience."
+    "objectID": "panel_discussion.html#networking-with-capital-one",
+    "href": "panel_discussion.html#networking-with-capital-one",
+    "title": "DataFest 2027",
+    "section": "Networking with Capital One",
+    "text": "Networking with Capital One\nInterested in connecting with Capital One? Capital one is the ninth largest bank in the United States by total assets as of 31st December 2024, the third largest issuer of Visa and Mastercard credit cards, and one of the largest car finance companies in the United States.\nCapital One associates, Tuan, Cathy, and David will be on campus Saturday, April 5th. During this time they will be holding a session titled Using Data to Drive Impact at Capital One. In this session, they will talk about the following, followed by Q&A:\n\nCapital One experience (Day in the Life of a Capital One associate)\nHow Capital One uses data, and\nCareer insights\n\nBe sure to attend to connect with Capital One and learn more about upcoming career opportunities!"
   },
   {
-    "objectID": "mentors_old_style.html#mentors",
-    "href": "mentors_old_style.html#mentors",
-    "title": "Meet Our Team Mentors",
-    "section": "Mentors",
-    "text": "Mentors\n\nKarthik Prabhu\n\n\n\n\n\nMentor\n\n\nKarthik Prabhu\n\n\nPhD graduate, UC Davis\n\nKarthik is a recent PhD graduate in Physics from UC Davis, where his work focused on cosmology, machine learning, and statistical modeling. He has experience applying machine learning techniques to real-world data, and currently works in fraud analytics, building models for detection and risk assessment.\n\n\nRead more\n\n\nKarthik is an AI enthusiast and enjoys keeping up with breakthroughs in foundational models. He has worked on topics ranging from Bayesian inference, image processing, time-series analysis, anomaly detection, and generative AI.\nMentorship Style: Karthik encourages curiosity-driven learning and is passionate about helping others grow in their data science and machine learning journey. He asks questions to help the mentees think through the problems and build confidence in their problem-solving skills.\n\n\n\n\n\nHarvey Wang\n\n\n\n\n\nMentor\n\n\nHarvey Wang\n\n\nCorporate Strategy and Development Analyst, Molex\n\nHarvey is a recent graduate of Northwestern with majors in Data Science and Economics and a minor in Comparative Literature. He builds internal data tools and designs go-to-market strategies for AI-driven data center infrastructure.\n\n\nRead more\n\n\nHe has also participated in a Northwestern ML research team where he trained neural networks to classify ocular cancer. Additionally, Harvey has worked with Chicagoland nonprofits to manage large-scale donor data and identify high-impact retention tactics. He is experienced in data structures, statistical modeling, and market sizing. Harvey is passionate about discussing ML concepts and helping teams bridge the gap between technical analysis and executive-level strategy.\nMentorship Style: Harvey is creative, communicative, and evidence-driven, focusing on impactful modeling and clear data storytelling. He is an active listener who enjoys helping teams translate complex outputs into persuasive, high-level narratives that drive decision-making.\n\n\n\n\n\nJeffrey Yuan\n\n\n\n\n\nMentor\n\n\nJeffrey Yuan\n\n\nFourth-year BS/MS Student in Statistics and Data Science, Northwestern University\n\nJeffrey is passionate about data science, machine learning, and AI, and currently works as a Data Scientist at CME Group. His work has explored topics such as graph neural networks, recommendation systems, LLM chain-of-thought reasoning, and agentic AI tools for complex data workflows.\n\n\nRead more\n\n\nOn campus, Jeffrey’s research focuses on applying statistical and machine learning methods to problems in drug discovery and medical AI, including improving reasoning and counterfactual analysis in large language models. He also enjoys teaching and mentoring students in statistics and data science and has served as a teaching assistant for Northwestern’s Data Science sequence and Advanced Machine Learning courses. Outside of data science, he enjoys playing basketball, swimming, and exploring new food spots around Chicago.\nMentorship Style: At DataFest, Jeffrey is excited to collaborate with different teams, dive into new datasets, and uncover the interesting stories hidden in data.\n\n\n\n\n\nJake Miller\n\n\n\n\n\nMentor\n\n\nJake Miller\n\n\nData Science Senior, Northwestern University\n\nThroughout his college career, Jake has taken many classes in the Statistics department and has especially enjoyed his coursework in machine learning techniques.\n\n\nRead more\n\n\nSome projects he has worked on include building and quantizing a CNN model to create a lightweight word detection model and building a dashboard to help break down call data for a non-profit law firm. Though he started full-time work in September, he is currently working on a personal project to build an NBA salary cap manager application.\nMentorship Style: As a mentor, Jake hopes to be a great sounding board for his mentees to bounce ideas off of. Jake also loves to talk more about his school and career path to give insights in any way and place that he can.\n\n\n\n\n\nKyle Williams\n\n\n\n\n\nMentor\n\n\nKyle Williams\n\n\nSoftware Engineer, Lakeview Investment Group\n\nKyle earned his BS in Computer Science with a Minor in Data Science in June 2023, followed by an MS in Computer Science in June 2024. While he took a majority of his courseload in the CS Department, it is the application of math, statistics, and science through code that is the most interesting to him.\n\n\nRead more\n\n\nKyle has always been drawn to Machine Learning and Data Analysis. Being able to understand and communicate about data makes him feel powerful and responsible.\nAs a part of his master’s, Kyle completed a Thesis on LLMs (Large Language Models), where he augmented the attention mechanism to use Euclidean distance instead of dot-product to improve the performance of small models on OpenBookQA by 14%. Currently, Kyle is helping build high-speed, real-time dashboards and trading systems to display important statistics and execute orders when certain triggers are reached.\nMentorship Style: Kyle’s greatest strength as a mentor is his patience. As a triplet, Kyle had to share everything – even a birthday – and it’s made him a great listener, effective mediator and strong communicator. Kyle loves talking about code, and he hopes to be a resource for any student who wants to learn more about what it means to be a Computer Scientist in industry. Outside of tech, Kyle’s also a big fan of wrestling and football—and always happy to connect over either!"
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "DataFest 2027",
+    "section": "",
+    "text": "Data wrangling with Python: https://nustat.github.io/DataScience_Intro_python/\nData wrangling with R: https://r4ds.had.co.nz/\nData visualization with R: https://ggplot2-book.org/"
+  },
+  {
+    "objectID": "resources.html#data-wrangling-and-visualization",
+    "href": "resources.html#data-wrangling-and-visualization",
+    "title": "DataFest 2027",
+    "section": "",
+    "text": "Data wrangling with Python: https://nustat.github.io/DataScience_Intro_python/\nData wrangling with R: https://r4ds.had.co.nz/\nData visualization with R: https://ggplot2-book.org/"
+  },
+  {
+    "objectID": "resources.html#interactive-dashboard",
+    "href": "resources.html#interactive-dashboard",
+    "title": "DataFest 2027",
+    "section": "Interactive dashboard:",
+    "text": "Interactive dashboard:\n\nShiny\n\nDeploy Shiny app on shinyapps.io: https://docs.rstudio.com/shinyapps.io/getting-started.html\nShiny tutorials: https://shiny.rstudio.com/tutorial/\n\nTableau:\n\nTableau Public: https://public.tableau.com/en-us/s\nTableau Desktop - free student license: https://www.tableau.com/academic"
+  },
+  {
+    "objectID": "resources.html#code-repository-version-control-and-collaboration",
+    "href": "resources.html#code-repository-version-control-and-collaboration",
+    "title": "DataFest 2027",
+    "section": "Code repository, version control, and collaboration",
+    "text": "Code repository, version control, and collaboration\n\nGitHub: https://www.github.com\nHappy Git with R: https://happygitwithr.com/"
+  },
+  {
+    "objectID": "judges.html",
+    "href": "judges.html",
+    "title": "DataFest 2027",
+    "section": "",
+    "text": "Below are the judges confirmed for DataFest 2026. These distinguished professionals and faculty bring expertise across AI, healthcare, statistics, and industry practice."
+  },
+  {
+    "objectID": "judges.html#daniel-kirsner",
+    "href": "judges.html#daniel-kirsner",
+    "title": "DataFest 2027",
+    "section": "Daniel Kirsner",
+    "text": "Daniel Kirsner\n\nAI/ML Lead at JPMorganChase\n\nDaniel Kirsner has a PhD in Bayesian Statistics from UC Santa Cruz. He specializes in synthesizing machine learning, optimization, and traditional statistical approaches to make better decisions at scale.\n\n\nRead more\n\n\nHis experience at JPMorganChase includes cobrand credit card acquisitions, the supply chain of physical currency, and ATM fleet optimization. Away from work, he can usually be found in Oak Park playing his tuba or tending to his garden."
+  },
+  {
+    "objectID": "judges.html#kumar-murukurthy",
+    "href": "judges.html#kumar-murukurthy",
+    "title": "DataFest 2027",
+    "section": "Kumar Murukurthy",
+    "text": "Kumar Murukurthy\n\nAI Executive, Chief Clinical Officer, Optimum Healthcare\n\nKumar Murukurthy is a distinguished leader in the healthcare sector with over 25 years of experience, known for his expertise in data governance and analytics.\n\n\nRead more\n\n\nHis roles as VP of IT/CIO at CommonSpirit, CIO at Walmart, CIO of Altais/Blue Shield, and Chief Clinical Officer of Optimum HIT highlight his ability to enhance patient care through effective data integration. Kumar excels in engaging stakeholders to create solutions that prioritize patient experience and satisfaction.\nHis skills in project management and strategic planning enable him to deliver sustainable, efficient solutions that align with organizational goals. Passionate about technology and continuous improvement, Kumar remains at the forefront of healthcare IT, driving positive change and shaping the future of the industry."
+  },
+  {
+    "objectID": "judges.html#monica-mittal",
+    "href": "judges.html#monica-mittal",
+    "title": "DataFest 2027",
+    "section": "Monica Mittal",
+    "text": "Monica Mittal\n\nSenior Data Scientist in Applied AI and ML, JPMorganChase\n\nDr. Monika Mittal has a PhD in Physics and over 15 years of experience working with large-scale scientific and enterprise data. She spent more than a decade as a Postdoctoral Researcher at CERN, where she contributed to advanced Particle Physics research associated with the Nobel Prize–winning discovery of the Higgs boson.\n\n\nRead more\n\n\nAt CERN, her work focused on extracting insights from massive experimental datasets using advanced statistical and computational techniques for the precise measurement of Vector Boson Fusion at CMS and ATLAS experiment. She also led development efforts at the detector edge.\nTransitioning from fundamental science to industry, Monika now applies her expertise in machine learning, predictive modeling, and data-driven decision systems to solve complex business problems. She specializes in working with regulatory and compliance-related data, leveraging large language models (LLMs), agentic AI, and RAG systems to automate analysis, extract knowledge from complex documents, and support intelligent decision-making. Monika is passionate about building scalable AI solutions that bridge scientific methodology with real-world business needs, transforming complex data into actionable insights and impactful applications."
+  },
+  {
+    "objectID": "judges.html#hui-zhang",
+    "href": "judges.html#hui-zhang",
+    "title": "DataFest 2027",
+    "section": "Hui Zhang",
+    "text": "Hui Zhang\n\nProfessor, Biostatistics and Informatics, Department of Preventive Medicine, Northwestern University\n\nDr. Hui Zhang is a Professor of Preventive Medicine (Biostatistics) in the Division of Biostatistics & Informatics, Department of Preventive Medicine, Northwestern University Feinberg School of Medicine.\n\n\nRead more\n\n\nHe is Director of Data Management and Statistics Core in the Mesulam Center for Cognitive Neurology and Alzheimer’s Disease, and Director of Biostatistics and Bioinformatics Core of Northwestern Brain Tumor SPORE. He obtained his Ph.D. in Statistics from the University of Rochester, and before joining Northwestern, he was an Associate Member at the Department of Biostatistics, St. Jude Children’s Research Hospital.\nHe has extensive experience in applying statistics in biomedical research and expertise in cancer research, neuroscience, and cell biology. He has designed and participated in more than one hundred Phase I, II and III clinical trial studies. His methodology research interests include categorical data, longitudinal data, missing data, and, recently, high-resolution microscope image data analysis.\nIn addition to regularly teaching statistical learning and mentoring Ph.D./master’s students, he has also mentored multiple junior faculty, postdocs, and master-level biostatisticians. He was the president of the West Tennessee Chapter of the American Statistical Association (WTASA)."
+  },
+  {
+    "objectID": "judges.html#beth-andrews",
+    "href": "judges.html#beth-andrews",
+    "title": "DataFest 2027",
+    "section": "Beth Andrews",
+    "text": "Beth Andrews\n\nAssociate Professor of Statistics and Data Science, Northwestern University\n\nBeth Andrews is an expert on modeling and forecasting dependent data processes, with applications in fields such as economics and finance, the medical sciences, and signal processing.\n\n\nRead more\n\n\nHer work has been supported by grants from the National Science Foundation, the National Institutes of Health, and the U.S. Department of Health and Human Services. At Northwestern, Professor Andrews teaches courses on general statistical methods, probability, and the analysis of dependent data. She is currently Chair of the Business and Economics Statistics Section of the American Statistical Association."
+  },
+  {
+    "objectID": "judges.html#aziz-pulatov",
+    "href": "judges.html#aziz-pulatov",
+    "title": "DataFest 2027",
+    "section": "Aziz Pulatov",
+    "text": "Aziz Pulatov\n\nSenior Software Engineer III at JPMorgan Chase\n\nAziz has driven key projects in the Navigator platform, achieving significant efficiency gains through AI automation. With over 25 years in software development and data science, he excels in full lifecycle delivery.\n\n\nRead more\n\n\nFrom end-to-end implementation to deployment and auditing, Aziz has developed end-to-end ML solutions, from data preparation to production deployment."
+  },
+  {
+    "objectID": "faqs.html",
+    "href": "faqs.html",
+    "title": "FAQs",
+    "section": "",
+    "text": "Register on the sign-up page."
+  },
+  {
+    "objectID": "faqs.html#how-do-i-sign-up",
+    "href": "faqs.html#how-do-i-sign-up",
+    "title": "FAQs",
+    "section": "",
+    "text": "Register on the sign-up page."
+  },
+  {
+    "objectID": "faqs.html#what-do-i-bring-to-datafest",
+    "href": "faqs.html#what-do-i-bring-to-datafest",
+    "title": "FAQs",
+    "section": "What do I bring to DataFest?",
+    "text": "What do I bring to DataFest?\nPlease bring a laptop, charger and refillable water bottle."
+  },
+  {
+    "objectID": "faqs.html#is-there-a-registration-fee",
+    "href": "faqs.html#is-there-a-registration-fee",
+    "title": "FAQs",
+    "section": "Is there a registration fee?",
+    "text": "Is there a registration fee?\nNo, there is no registration fee. However note that the event takes significant resources to run. So, if you sign up, we expect that you will show up! If your plans change, let us know as soon as possible so we can make your spot available to someone else."
+  },
+  {
+    "objectID": "faqs.html#who-is-eligible-to-compete",
+    "href": "faqs.html#who-is-eligible-to-compete",
+    "title": "FAQs",
+    "section": "Who is eligible to compete?",
+    "text": "Who is eligible to compete?\nAll undergraduate students at Northwestern University and University of Chicago are eligible."
+  },
+  {
+    "objectID": "faqs.html#what-about-phd-and-masters-students",
+    "href": "faqs.html#what-about-phd-and-masters-students",
+    "title": "FAQs",
+    "section": "What about PhD and Masters students?",
+    "text": "What about PhD and Masters students?\nWe would like to have Ph.D. and Masters students from both Northwestern and University of Chicago be involved as mentors during the event."
+  },
+  {
+    "objectID": "faqs.html#how-large-are-the-teams",
+    "href": "faqs.html#how-large-are-the-teams",
+    "title": "FAQs",
+    "section": "How large are the teams?",
+    "text": "How large are the teams?\nTeams can be made up of 2 - 5 students."
+  },
+  {
+    "objectID": "faqs.html#do-i-have-to-compete-in-a-team",
+    "href": "faqs.html#do-i-have-to-compete-in-a-team",
+    "title": "FAQs",
+    "section": "Do I have to compete in a team?",
+    "text": "Do I have to compete in a team?\nYes, but if you don’t have a team in mind, select the “Looking for team” registration on the Sign Up page and we’ll match you with others looking for teammates."
+  },
+  {
+    "objectID": "faqs.html#what-do-i-need-to-compete",
+    "href": "faqs.html#what-do-i-need-to-compete",
+    "title": "FAQs",
+    "section": "What do I need to compete?",
+    "text": "What do I need to compete?\nAll you need is a laptop with tools for data analysis (there is no limitation on which software you use) and enthusiasm for data."
+  },
+  {
+    "objectID": "faqs.html#what-are-the-rules-of-the-competition",
+    "href": "faqs.html#what-are-the-rules-of-the-competition",
+    "title": "FAQs",
+    "section": "What are the rules of the competition?",
+    "text": "What are the rules of the competition?\nCheck the rules tab."
+  },
+  {
+    "objectID": "faqs.html#how-do-i-submit-my-analysis",
+    "href": "faqs.html#how-do-i-submit-my-analysis",
+    "title": "FAQs",
+    "section": "How do I submit my analysis?",
+    "text": "How do I submit my analysis?\nOnce the registration window closes, participants will receive an email with a link to the project submission form."
+  },
+  {
+    "objectID": "faqs.html#where-can-i-get-help-during-the-competition",
+    "href": "faqs.html#where-can-i-get-help-during-the-competition",
+    "title": "FAQs",
+    "section": "Where can I get help during the competition?",
+    "text": "Where can I get help during the competition?\nMentors will be available in-person at venues of both Northwestern and University of Chicago on Saturday (at times to be announced) to answer questions."
+  },
+  {
+    "objectID": "faqs.html#what-can-i-win",
+    "href": "faqs.html#what-can-i-win",
+    "title": "FAQs",
+    "section": "What can I win?",
+    "text": "What can I win?\nWinning teams will be awarded the ASA Student Membership along with other prizes."
+  },
+  {
+    "objectID": "faqs.html#how-many-prizes-are-there",
+    "href": "faqs.html#how-many-prizes-are-there",
+    "title": "FAQs",
+    "section": "How many prizes are there?",
+    "text": "How many prizes are there?\nThere are four prizes - First, Second, Third, and People’s Choice Award!"
+  },
+  {
+    "objectID": "faqs.html#where-else-is-asa-datafest-happening",
+    "href": "faqs.html#where-else-is-asa-datafest-happening",
+    "title": "FAQs",
+    "section": "Where else is ASA DataFest happening?",
+    "text": "Where else is ASA DataFest happening?\nASA DataFest is happening in several top universities around the world! See the list of all participating institutions."
+  },
+  {
+    "objectID": "faqs.html#are-there-any-online-resources-that-could-be-useful",
+    "href": "faqs.html#are-there-any-online-resources-that-could-be-useful",
+    "title": "FAQs",
+    "section": "Are there any online resources that could be useful?",
+    "text": "Are there any online resources that could be useful?\nYes, you may find the following resources useful:\n\nData wrangling and visualization\n\nData wrangling with Python: https://nustat.github.io/DataScience_Intro_python/\nData wrangling with R: https://r4ds.had.co.nz/\nData visualization with R: https://ggplot2-book.org/\n\n\n\nInteractive dashboard:\n\nShiny\n\nDeploy Shiny app on shinyapps.io: https://docs.rstudio.com/shinyapps.io/getting-started.html\nShiny tutorials: https://shiny.rstudio.com/tutorial/\n\nTableau:\n\nTableau Public: https://public.tableau.com/en-us/s\nTableau Desktop - free student license: https://www.tableau.com/academic\n\n\n\n\nCode repository, version control, and collaboration\n\nGitHub: https://www.github.com\nHappy Git with R: https://happygitwithr.com/"
+  },
+  {
+    "objectID": "coc.html",
+    "href": "coc.html",
+    "title": "Rules & Code of Conduct",
+    "section": "",
+    "text": "Students compete in teams of 2 - 5 people.\nStudents from Northwestern and the University of Chicago may form teams together, i.e., a single team may have students of both universities.\nAny additional data used in the project must be publicly available or openly licensed.\nAll interactive dashboards must be deployed online.\nAll slide decks and write ups must be submitted as a PDF document.\nIt’s a friendly competition, so collaboration between teams is encouraged. However, teams will compete each other for prizes.\nYou can come and go as you please, but all work must be completed at the indicated venue for the day.\nBefore downloading the dataset you must sign the Non-Disclosure Agreement by agreeing to the terms of use and entering your name and email address. At the end of DataFest, delete all data from thumb drives, hard drives, etc. The data are sensitive.\nShould members of your team drop out at the last minute, you might be merged with another team who is also missing members.\nMentors will be present for guidance at certain times of the competition, which will be announced close to the event. They are likely to have different areas of expertise, so ask accordingly. Feel free to ask anything. This is not an exam, but a collaboratory competition. Do not expect the mentors to write code for you, or do data management, etc. They are there to help point you in the right direction, but you’re responsible for getting there on your own. Schedule of mentors will be made available at the beginning of the event."
+  },
+  {
+    "objectID": "coc.html#general-rules",
+    "href": "coc.html#general-rules",
+    "title": "Rules & Code of Conduct",
+    "section": "",
+    "text": "Students compete in teams of 2 - 5 people.\nStudents from Northwestern and the University of Chicago may form teams together, i.e., a single team may have students of both universities.\nAny additional data used in the project must be publicly available or openly licensed.\nAll interactive dashboards must be deployed online.\nAll slide decks and write ups must be submitted as a PDF document.\nIt’s a friendly competition, so collaboration between teams is encouraged. However, teams will compete each other for prizes.\nYou can come and go as you please, but all work must be completed at the indicated venue for the day.\nBefore downloading the dataset you must sign the Non-Disclosure Agreement by agreeing to the terms of use and entering your name and email address. At the end of DataFest, delete all data from thumb drives, hard drives, etc. The data are sensitive.\nShould members of your team drop out at the last minute, you might be merged with another team who is also missing members.\nMentors will be present for guidance at certain times of the competition, which will be announced close to the event. They are likely to have different areas of expertise, so ask accordingly. Feel free to ask anything. This is not an exam, but a collaboratory competition. Do not expect the mentors to write code for you, or do data management, etc. They are there to help point you in the right direction, but you’re responsible for getting there on your own. Schedule of mentors will be made available at the beginning of the event."
+  },
+  {
+    "objectID": "coc.html#presentation-rules",
+    "href": "coc.html#presentation-rules",
+    "title": "Rules & Code of Conduct",
+    "section": "Presentation rules",
+    "text": "Presentation rules\n\nThe maximum time / number of slides to present for each team will be announced at the beginning of the event.\nAll team members must be present for the presentation, but not all team members need to actually speak (given the time limitation).\nYour presentation must be uploaded in the link provided by 11:45 am on Sunday. If using a web-based tool like GoogleDocs or Prezi, please export to PDF and send the PDF as your submission, you will not have time to log on/off to your account during the presentations.\nAlong with your presentation you will also turn in a one-page write-up of your project. You can think about this as the text of your presentation. The judges will refer to these during deliberation.\nAwards will be given to four teams - first, second, third place, and people’s choice.\nWinners will be awarded the ASA Student membership, along with other prizes that will be announced later."
+  },
+  {
+    "objectID": "coc.html#guidelines-to-students",
+    "href": "coc.html#guidelines-to-students",
+    "title": "Rules & Code of Conduct",
+    "section": "Guidelines to students",
+    "text": "Guidelines to students\n\nWe recommend that every member of the team bring a laptop.You might find it helpful to have a mix of PCs and Macs, since they have different strengths.\nWe recommend that you make sure beforehand that the software you will be using throughout the weekend is properly installed and running on your computer. You will probably be working with a large dataset so make sure that you have the space for it on your drive.\nWe strongly recommend you create a small data set that you can use to test things on. Then, if it works out, you can apply your procedure to the large dataset. Some procedures can take a long time to run on large data sets, and so it will be comforting to know that your procedure works (because you tested it on a smaller data set) while you wait. We recommend taking a random sample of rows from the original data set, but there might be other approaches you find useful.\nThis is a collaborative event, and team work is required. We recommend creating an interdisciplinary team with a variety of skills. Find friends who are skilled in different software like Python, R, Tableau, AWS, SAS, or any other software package that you feel will be helpful. We encourage interdisciplinary educational backgrounds. For example, a team might consist of students studying Data Science, Mathematics, Computer Science, Business, and Art."
+  },
+  {
+    "objectID": "coc.html#code-of-conduct",
+    "href": "coc.html#code-of-conduct",
+    "title": "Rules & Code of Conduct",
+    "section": "Code of Conduct",
+    "text": "Code of Conduct\nEveryone must follow the ASA Code of Conduct during the entire duration of the event."
+  },
+  {
+    "objectID": "contactus.html",
+    "href": "contactus.html",
+    "title": "DataFest Organizing Committee",
+    "section": "",
+    "text": "Below are the organizing committee members for ASA DataFest 2027. Please feel free to reach out to us at nudatafest@gmail.com.\n\n\n\n  \n    Faculty Coordinators\n  \n\n  \n    \n      \n      \n        Krish (Arvind Krishna)\n      \n    \n\n    \n      \n      \n        Emre Besler\n      \n    \n  \n\n\n\n  \n    Student Coordinator\n  \n\n  \n    \n      \n      \n        Lily Wu\n      \n    \n  \n\n\n\n  Additional student organizers for DataFest 2027 will be added soon.\n\n\n Follow DataFest at NU on Instagram"
   },
   {
     "objectID": "pictures.html",
@@ -490,60 +595,25 @@
     "text": "Day 3: Sunday, 5th April 2025\n\nDay 3, 9:30 - 11:30 am: Wrapping up presentations\n\n\n\nDay 3, 9:30 - 11:30 am: Faculty advising students on their presentation\n\n\n\n\n\nDay 3, 9:30 - 11:30 am: Mentors walking around and providing feedback\n\n\n\n\nDay 3, 11:30 - 11:45 am: Presentation submisson\n\n\n\nDay 3, 11:30 - 11:45 am: Team making last-minute updates to their presentation before submission\n\n\n\n\n\nDay 3, 11:45 am: Team celebrating their hard work & learnings after submission\n\n\n\n\nDay 3, 1:00 - 4:30 pm: Presentations\n\n\n\nDay 3, 1:00 - 4:30 pm: Teams presenting their analysis\n\n\n\n\n\nDay 3, 1:00 - 4:30 pm: Teams answering judges’ questions post their presentation\n\n\n\n\nDay 3, 5:00 - 6:30 pm: Panel discussion\n\n\n\nDay 3, 5:00 - 6:00 pm: Panel discussion on Careers in Data Science\n\n\n\n\n\nDay 3, 6:00 - 6:30 pm: Panelists answering student questions\n\n\n\n\nDay 3, 6:30 - 7:30 pm: Felicitation & Awards\n\n\n\nDay 3, 6:30–7:15 pm: The Department Chair felicitates the panelists, mentors, judges, and organizers. At this moment, Lila Wells, Business Analyst at McKinsey & Company and panelist, is being felicitated.\n\n\n\n\n\nDay 3, 7:15 - 7:30 pm: DataFest winners!"
   },
   {
-    "objectID": "signup.html",
-    "href": "signup.html",
-    "title": "Sign Up!",
+    "objectID": "mentors_old_style.html",
+    "href": "mentors_old_style.html",
+    "title": "Meet Our Team Mentors",
     "section": "",
-    "text": "Each individual or team participating in the ASA DataFest at Northwestern University must submit a registration form. Everyone affiliated with Northwestern University and University of Chicago is invited to register with the relevant registration form."
+    "text": "Meet our talented team mentors! They will be mentoring the participant teams competing in the event."
   },
   {
-    "objectID": "signup.html#participants",
-    "href": "signup.html#participants",
-    "title": "Sign Up!",
-    "section": "Participants",
-    "text": "Participants\nWant to compete in a data analysis competition, talk to data science professionals, and network? Northwestern & University of Chicago undergraduate students are invited to register for the ASA DataFest 2027 at Northwestern University. If you form your own team, you will need to include information about each member of your team, including the team name. If you have not formed a team, you will have the chance on the registration form to request placement on a team."
+    "objectID": "mentors_old_style.html#super-mentors",
+    "href": "mentors_old_style.html#super-mentors",
+    "title": "Meet Our Team Mentors",
+    "section": "Super Mentors",
+    "text": "Super Mentors\n\nMoses Chan\n\n\n\n\n\nSuper Mentor\n\n\nMoses Chan\n\n\nAssistant Professor of Instruction, IEMS, Northwestern University\n\nMoses co-directs the Minor in Machine Learning & Data Science. His research focuses on developing efficient algorithms at the intersection of statistical theory, computer modeling, and the physical sciences, with particular emphasis on Bayesian computation and data science education in engineering.\n\n\nRead more\n\n\nHe holds a Ph.D. in Industrial Engineering and Management Sciences from Northwestern University. He is the recipient of the 2025/26 Searle Fellowship.\nChan is an active contributor to the NSF CSSI Framework for Bayesian Analysis of Nuclear Dynamics, developing and maintaining the open-source packages surmise and LCGP. In Summer 2025, he collaborated as a Visiting Researcher on projects quantifying parameter importance in numerical physics models at Chalmers University of Technology in Gothenburg, Sweden.\nMentorship Style: Chan believes progress matters more than perfection. He works closely with students to build a genuine understanding of their data problems — encouraging them to question assumptions, communicate findings clearly, and think critically at every step. His goal is to make sure students feel supported as they tackle real-world challenges together.\n\n\n\n\n\nShengbin Ye\n\n\n\n\n\nSuper Mentor\n\n\nShengbin Ye\n\n\nAssistant Professor of Instruction, Department of Statistics and Data Science, Northwestern University\n\nShengbin co-instructs the undergraduate data science curriculum and co-advises the MS program in Statistics and Data Science. He is passionate about making complex data easy to understand. His research focuses on symbolic regression—a way of teaching computers to find simple, human-readable math equations that explain patterns in data. By combining statistical theory with efficient algorithms, he helps turn “black box” models into transparent insights that anyone can interpret.\n\n\nRead more\n\n\nShengbin holds a Ph.D. in Statistics from Rice University. He joined the Department of Statistics and Data Science in September 2025. His research background includes work on high-dimensional regression and nonparametric variable selection. He is an advocate for open-source software and reproducible research, frequently working with R and Python to solve complex data challenges.\nMentorship Style: Shengbin believes in the iterative nature of data science. He encourages students to view model building as a process of continuous refinement rather than a single destination. He is an active listener who helps students think critically about their evidence, guiding them to bridge the gap between complex statistical results and persuasive, high-level narratives.\n\n\n\n\n\nShreeya Behera\n\n\n\n\n\nSuper Mentor\n\n\nShreeya Behera\n\n\nAssistant Professor of Instruction, Department of Statistics and Data Science, Northwestern University\n\nBefore joining Northwestern, Shreeya was a Data Scientist at Pandora Bio. She is also a passionate educator and deeply interested in using data science to improve education and student mental health.\n\n\nRead more\n\n\nShreeya received her PhD in Mathematics and a minor in Computer Science from The Ohio State University in 2024. Her research spans combinatorics, graph theory, and machine learning. At Pandora Bio, she built machine learning models for early detection of stress and anxiety triggers in college students, contributing to work at the intersection of data science, mental health, and education.\nMentorship Style: She is a careful listener who takes the time to understand exactly where a student is struggling before offering guidance. She focuses on strengthening fundamentals and explaining concepts in a way that is clear, approachable, and tailored to each student’s level of experience."
   },
   {
-    "objectID": "signup.html#mentors",
-    "href": "signup.html#mentors",
-    "title": "Sign Up!",
+    "objectID": "mentors_old_style.html#mentors",
+    "href": "mentors_old_style.html#mentors",
+    "title": "Meet Our Team Mentors",
     "section": "Mentors",
-    "text": "Mentors\nWant to mentor undergraduate student teams to help unleash their potential in the competition? While graduate students and faculty cannot compete in the ASA DataFest at Northwestern University, we strongly encourage them to advise undergraduate student teams as mentors during the event! Please complete the Mentor sign-up form below."
-  },
-  {
-    "objectID": "signup.html#organizing-team",
-    "href": "signup.html#organizing-team",
-    "title": "Sign Up!",
-    "section": "Organizing team",
-    "text": "Organizing team\nWant to be a part of important decision-making & execution, and help us organize the DataFest? Be an organizing committee member. You may join any of the following teams - (1) Publicity, (2) Logistics, (3) Communications, (4) Event coordination and planning. Please complete the organizing committee application below, and we’ll get back soon!"
-  },
-  {
-    "objectID": "signup.html#volunteers",
-    "href": "signup.html#volunteers",
-    "title": "Sign Up!",
-    "section": "Volunteers",
-    "text": "Volunteers\nWant to be part of the fun without having to compete? Be an event volunteer & help us run the event! There are several ways you can help - technical support, photography, social media, check-in desk, clean-up crew, etc. Join us during the event days (24th - 26th April 2026), hang out, meet people, and have food & fun! Please complete the volunteer sign-up form below.\n\n\n\n\n\n\nNote\n\n\n\nIf you have any questions about your registration, or about the DataFest, please contact us at nudatafest@gmail.com"
-  },
-  {
-    "objectID": "schedule.html",
-    "href": "schedule.html",
-    "title": "DataFest 2027",
-    "section": "",
-    "text": "Below is the tentative schedule for the event.\n\n\n\n\n  \n    Day 1 · Friday\n    April 2\n    4:00 – 9:00 pm · Kickoff & problem reveal\n  \n  \n    Day 2 · Saturday\n    April 3\n    10:00 am – 10:00 pm · Work day with mentors\n  \n  \n    Day 3 · Sunday\n    April 4\n    10:00 am – 7:30 pm · Presentations, panel & awards\n  \n\n\n\n   Key session\n   Team work time\n   Food\n\n\n\n  🥡 Tip: Bring a to-go box! If there is extra food, you are welcome to take some home.\n\n\n\n\n  \n    \n      Day 1\n      Friday, April 2\n    \n    📍 Guild Lounge (Evanston) / UChicago*\n  \n  \n    4:00 – 4:30 pmCheck-in & snacks\n    4:30 – 4:45 pmOpening remarksHongmei Jiang, Department Chair\n    4:45 – 5:30 pmCompetition problem statement announced\n    5:30 – 6:30 pmQ&A with the stakeholder & judges\n    6:30 – 7:30 pmTeams decide their strategy\n    7:30 – 8:30 pmTeams discuss their strategy with mentors\n    8:30 – 9:00 pmTeam pictures 📸\n  \n\n\n\n\n  \n    \n      Day 2\n      Saturday, April 3\n    \n    📍 Guild Lounge (Evanston) / UChicago*\n  \n  \n    10:00 – 10:30 amCheck-in\n    10:30 am – 12:30 pmTeams meet mentors & work on their solution\n    12:30 – 2:00 pmLunch\n    2:00 – 6:00 pmTeams work on their solution\n    6:00 – 7:00 pmDinner\n    7:00 – 8:00 pmEvening check-in with mentors\n    8:00 – 10:00 pmTeams work on their solution\n  \n\n\n\n\n  \n    \n      Day 3\n      Sunday, April 4\n    \n    📍 Guild Lounge (Evanston)**\n  \n  \n    10:00 – 11:45 amCheck-in & wrap up presentations\n    11:45 am – 12:45 pmStop work & lunchAll analysis must stop at 11:45 am\n    12:45 – 1:00 pmPresentation preparation\n    1:00 – 4:30 pmStudent presentations to judges\n    4:30 – 5:00 pmSnack break & panel setup\n    5:00 – 6:30 pmPanel discussion: Careers in Data Science\n    6:30 – 7:00 pmAwards 🏆\n    7:00 – 7:30 pmBuffer timeExtra time in case the schedule runs late\n  \n\n\n\n\n  * Friday & Saturday (April 2–3): University of Chicago students can attend in person either at UChicago (location to be announced) or at Northwestern. Northwestern students attend in Evanston.\n  ** Sunday (April 4): Students from both Northwestern and the University of Chicago attend in person at Guild Lounge in Evanston.\n  Mentors will be available to advise teams at both universities at set times on Saturday, April 3."
-  },
-  {
-    "objectID": "schedule.html#schedule",
-    "href": "schedule.html#schedule",
-    "title": "DataFest 2027",
-    "section": "",
-    "text": "Below is the tentative schedule for the event.\n\n\n\n\n  \n    Day 1 · Friday\n    April 2\n    4:00 – 9:00 pm · Kickoff & problem reveal\n  \n  \n    Day 2 · Saturday\n    April 3\n    10:00 am – 10:00 pm · Work day with mentors\n  \n  \n    Day 3 · Sunday\n    April 4\n    10:00 am – 7:30 pm · Presentations, panel & awards\n  \n\n\n\n   Key session\n   Team work time\n   Food\n\n\n\n  🥡 Tip: Bring a to-go box! If there is extra food, you are welcome to take some home.\n\n\n\n\n  \n    \n      Day 1\n      Friday, April 2\n    \n    📍 Guild Lounge (Evanston) / UChicago*\n  \n  \n    4:00 – 4:30 pmCheck-in & snacks\n    4:30 – 4:45 pmOpening remarksHongmei Jiang, Department Chair\n    4:45 – 5:30 pmCompetition problem statement announced\n    5:30 – 6:30 pmQ&A with the stakeholder & judges\n    6:30 – 7:30 pmTeams decide their strategy\n    7:30 – 8:30 pmTeams discuss their strategy with mentors\n    8:30 – 9:00 pmTeam pictures 📸\n  \n\n\n\n\n  \n    \n      Day 2\n      Saturday, April 3\n    \n    📍 Guild Lounge (Evanston) / UChicago*\n  \n  \n    10:00 – 10:30 amCheck-in\n    10:30 am – 12:30 pmTeams meet mentors & work on their solution\n    12:30 – 2:00 pmLunch\n    2:00 – 6:00 pmTeams work on their solution\n    6:00 – 7:00 pmDinner\n    7:00 – 8:00 pmEvening check-in with mentors\n    8:00 – 10:00 pmTeams work on their solution\n  \n\n\n\n\n  \n    \n      Day 3\n      Sunday, April 4\n    \n    📍 Guild Lounge (Evanston)**\n  \n  \n    10:00 – 11:45 amCheck-in & wrap up presentations\n    11:45 am – 12:45 pmStop work & lunchAll analysis must stop at 11:45 am\n    12:45 – 1:00 pmPresentation preparation\n    1:00 – 4:30 pmStudent presentations to judges\n    4:30 – 5:00 pmSnack break & panel setup\n    5:00 – 6:30 pmPanel discussion: Careers in Data Science\n    6:30 – 7:00 pmAwards 🏆\n    7:00 – 7:30 pmBuffer timeExtra time in case the schedule runs late\n  \n\n\n\n\n  * Friday & Saturday (April 2–3): University of Chicago students can attend in person either at UChicago (location to be announced) or at Northwestern. Northwestern students attend in Evanston.\n  ** Sunday (April 4): Students from both Northwestern and the University of Chicago attend in person at Guild Lounge in Evanston.\n  Mentors will be available to advise teams at both universities at set times on Saturday, April 3."
-  },
-  {
-    "objectID": "schedule.html#locations",
-    "href": "schedule.html#locations",
-    "title": "DataFest 2027",
-    "section": "Locations",
-    "text": "Locations\n\n  \n    \n    Guild Lounge, Scott HallAll three days (Friday – Sunday) · 601 University Pl, Evanston\n  \n\n\n📍 The UChicago location for April 2 & 3 is to be announced.\n\n\n  \n     Follow us on Instagram for updates about the event"
+    "text": "Mentors\n\nKarthik Prabhu\n\n\n\n\n\nMentor\n\n\nKarthik Prabhu\n\n\nPhD graduate, UC Davis\n\nKarthik is a recent PhD graduate in Physics from UC Davis, where his work focused on cosmology, machine learning, and statistical modeling. He has experience applying machine learning techniques to real-world data, and currently works in fraud analytics, building models for detection and risk assessment.\n\n\nRead more\n\n\nKarthik is an AI enthusiast and enjoys keeping up with breakthroughs in foundational models. He has worked on topics ranging from Bayesian inference, image processing, time-series analysis, anomaly detection, and generative AI.\nMentorship Style: Karthik encourages curiosity-driven learning and is passionate about helping others grow in their data science and machine learning journey. He asks questions to help the mentees think through the problems and build confidence in their problem-solving skills.\n\n\n\n\n\nHarvey Wang\n\n\n\n\n\nMentor\n\n\nHarvey Wang\n\n\nCorporate Strategy and Development Analyst, Molex\n\nHarvey is a recent graduate of Northwestern with majors in Data Science and Economics and a minor in Comparative Literature. He builds internal data tools and designs go-to-market strategies for AI-driven data center infrastructure.\n\n\nRead more\n\n\nHe has also participated in a Northwestern ML research team where he trained neural networks to classify ocular cancer. Additionally, Harvey has worked with Chicagoland nonprofits to manage large-scale donor data and identify high-impact retention tactics. He is experienced in data structures, statistical modeling, and market sizing. Harvey is passionate about discussing ML concepts and helping teams bridge the gap between technical analysis and executive-level strategy.\nMentorship Style: Harvey is creative, communicative, and evidence-driven, focusing on impactful modeling and clear data storytelling. He is an active listener who enjoys helping teams translate complex outputs into persuasive, high-level narratives that drive decision-making.\n\n\n\n\n\nJeffrey Yuan\n\n\n\n\n\nMentor\n\n\nJeffrey Yuan\n\n\nFourth-year BS/MS Student in Statistics and Data Science, Northwestern University\n\nJeffrey is passionate about data science, machine learning, and AI, and currently works as a Data Scientist at CME Group. His work has explored topics such as graph neural networks, recommendation systems, LLM chain-of-thought reasoning, and agentic AI tools for complex data workflows.\n\n\nRead more\n\n\nOn campus, Jeffrey’s research focuses on applying statistical and machine learning methods to problems in drug discovery and medical AI, including improving reasoning and counterfactual analysis in large language models. He also enjoys teaching and mentoring students in statistics and data science and has served as a teaching assistant for Northwestern’s Data Science sequence and Advanced Machine Learning courses. Outside of data science, he enjoys playing basketball, swimming, and exploring new food spots around Chicago.\nMentorship Style: At DataFest, Jeffrey is excited to collaborate with different teams, dive into new datasets, and uncover the interesting stories hidden in data.\n\n\n\n\n\nJake Miller\n\n\n\n\n\nMentor\n\n\nJake Miller\n\n\nData Science Senior, Northwestern University\n\nThroughout his college career, Jake has taken many classes in the Statistics department and has especially enjoyed his coursework in machine learning techniques.\n\n\nRead more\n\n\nSome projects he has worked on include building and quantizing a CNN model to create a lightweight word detection model and building a dashboard to help break down call data for a non-profit law firm. Though he started full-time work in September, he is currently working on a personal project to build an NBA salary cap manager application.\nMentorship Style: As a mentor, Jake hopes to be a great sounding board for his mentees to bounce ideas off of. Jake also loves to talk more about his school and career path to give insights in any way and place that he can.\n\n\n\n\n\nKyle Williams\n\n\n\n\n\nMentor\n\n\nKyle Williams\n\n\nSoftware Engineer, Lakeview Investment Group\n\nKyle earned his BS in Computer Science with a Minor in Data Science in June 2023, followed by an MS in Computer Science in June 2024. While he took a majority of his courseload in the CS Department, it is the application of math, statistics, and science through code that is the most interesting to him.\n\n\nRead more\n\n\nKyle has always been drawn to Machine Learning and Data Analysis. Being able to understand and communicate about data makes him feel powerful and responsible.\nAs a part of his master’s, Kyle completed a Thesis on LLMs (Large Language Models), where he augmented the attention mechanism to use Euclidean distance instead of dot-product to improve the performance of small models on OpenBookQA by 14%. Currently, Kyle is helping build high-speed, real-time dashboards and trading systems to display important statistics and execute orders when certain triggers are reached.\nMentorship Style: Kyle’s greatest strength as a mentor is his patience. As a triplet, Kyle had to share everything – even a birthday – and it’s made him a great listener, effective mediator and strong communicator. Kyle loves talking about code, and he hopes to be a resource for any student who wants to learn more about what it means to be a Computer Scientist in industry. Outside of tech, Kyle’s also a big fan of wrestling and football—and always happy to connect over either!"
   },
   {
     "objectID": "index.html",
@@ -581,109 +651,81 @@
     "text": "Previous ASA DataFests around the world\n\n  \n    2011First ASA DataFest\n    60+Host universities worldwide\n  \n  Universities around the world have partnered with the ASA to host DataFest since 2011; Northwestern joined in 2025.\n  See the list of participating universities\n  and the problem statements from previous DataFests.\n\n\nFollow us on Instagram for updates about the event"
   },
   {
-    "objectID": "participants.html",
-    "href": "participants.html",
-    "title": "Participant Teams",
+    "objectID": "sponsors.html",
+    "href": "sponsors.html",
+    "title": "Sponsors",
     "section": "",
-    "text": "14 teams, 50 brilliant minds competed in the ultimate data-analytics showdown"
+    "text": "The event will not be possible without the support of our generous sponsors:\n\n\n\n\n\nSponsorship opportunities mainly include:\n\nFinancial contribution to support the event.\nFood, prizes, t-shirts, and freebies distributed during the event.\nContributing as a judge of the data analysis competition / panel discussion member on Careers in Data Science / mentor to advise student teams during the 48-hour event.\n\nPlease contact the DataFest Organizing Committee Chair, Krish (Arvind Krishna) at krish [AT] northwestern.edu if you are interested or have questions on ways to contribute to the event!"
   },
   {
-    "objectID": "participants.html#byte-me",
-    "href": "participants.html#byte-me",
-    "title": "Participant Teams",
-    "section": "1. Byte me",
-    "text": "1. Byte me\n(Fiona, Ashley, Zara, Samuel, & Benjamin)\nWe have our own T-shirts\nMentor: Isabel Knight & Karthik Prabhu"
+    "objectID": "winners.html",
+    "href": "winners.html",
+    "title": "Winners 🔥",
+    "section": "",
+    "text": "After 3.5 hours of team presentations and nearly an hour of thoughtful deliberation by the judges, 4 standout teams (out of 14) emerged as the winners of DataFest 2026. Teams were evaluated on the quality of their recommendations, soundness of analysis, clarity of presentation, data visualization, use of external data, and overall creativity."
   },
   {
-    "objectID": "participants.html#data-hunters",
-    "href": "participants.html#data-hunters",
-    "title": "Participant Teams",
-    "section": "2. Data Hunters",
-    "text": "2. Data Hunters\n(MinJun, Jonathan, Martin & Tendai)\nHunting for stories hidden in data\nMentor: David Gormley & Shreeya Behera"
+    "objectID": "winners.html#first-place-award---lakeside-data-center",
+    "href": "winners.html#first-place-award---lakeside-data-center",
+    "title": "Winners 🔥",
+    "section": "1. First Place Award - Lakeside Data Center",
+    "text": "1. First Place Award - Lakeside Data Center\n(Emmanuel)\nPresentation title: Patient Treatment Adherence Analysis\nMentors: Jeffrey Yuan & Moses Chan\n\n\nEmmanuel identified a very specific, consequential problem inspired from his own life: fracture patients who make an initial visit but do not return for needed follow-up care. He made the clinical and financial stakes immediately clear.\nHe moved from descriptive analysis to a practical decision tool: a patient-classification and outreach-prioritization system that tells staff whom to contact, when to contact them, and why.\nThe analysis connected actionable drivers—especially geographic variation and MyChart activation—to a concrete intervention: targeted reminders, calls, and care coordination.\nEmmanuel showed strong analytical maturity by emphasizing interpretability, patient-level prediction, class imbalance, regularization, and limitations in the available data, and answered judges questions convincingly\nWhy it won: It was the most complete end-to-end solution: a compelling problem, credible analysis, a usable prototype, solid answers to judges’ questions, and a clear path from prediction to intervention and savings."
   },
   {
-    "objectID": "participants.html#lakeside-data-center",
-    "href": "participants.html#lakeside-data-center",
-    "title": "Participant Teams",
-    "section": "3. Lakeside Data Center",
-    "text": "3. Lakeside Data Center\n(Emmanuel)\nSeeking truth in the mess\nMentor: Jeffrey Yuan & Moses Chan"
+    "objectID": "winners.html#second-place-award---the-perfect-fit",
+    "href": "winners.html#second-place-award---the-perfect-fit",
+    "title": "Winners 🔥",
+    "section": "2. Second Place Award - The Perfect Fit",
+    "text": "2. Second Place Award - The Perfect Fit\n(Sophia, Hannah, Kay, Takeshi & Selina)\nPresentation title: Understanding the Patient Journey for SVH\nMentors: Isabel Knight & Shengbin Ye\n\n\nThe team identified a specific problem - geographic inequity gave the analysis a memorable human frame through Emre’s story  making geographic inequity and long travel burdens feel tangible rather than abstract.\nTheir recommendations were practically actionable and data driven: new clinics or partnerships, improved digital scheduling, community access hubs, and a real-time journey dashboard.\nThe deck was especially polished visually, using maps, care-journey diagrams, and a clear narrative arc from patient problem to solution.\nWhy it won: It combined a strong equity-centered story with visually effective analysis and thoughtful, practically implementable recommendations that could improve access in both rural and underserved areas."
   },
   {
-    "objectID": "participants.html#livin-la-vida-loca",
-    "href": "participants.html#livin-la-vida-loca",
-    "title": "Participant Teams",
-    "section": "4. Livin la vida loca",
-    "text": "4. Livin la vida loca\n(Sofie, Ethan, Edwin & Edwin)\nLife is data—messy, imperfect, and full of value\nMentor: Kyle Williams & Moses Chan"
+    "objectID": "winners.html#third-place-award---the-monsters",
+    "href": "winners.html#third-place-award---the-monsters",
+    "title": "Winners 🔥",
+    "section": "3. Third Place Award - The Monsters",
+    "text": "3. Third Place Award - The Monsters\n(Joonsung, Colin, Jet & Dylan)\nPresentation title: Predicting Patient Journeys to Optimize Hospital Resources\nMentors: Sutter Augur & Karthik Prabhu\n\n\nThe team introduced a distinctive and technically strong idea: a two-step Markov-chain model that forecasts what is likely to happen next in a patient’s care pathway.\nThey translated the model into concrete operational findings—for example, predicting ED-return risk, anticipating imaging bottlenecks, and forecasting rehab and skilled-nursing demand several days ahead.\nThey connected care-path fragmentation to hospital finances, using external payment benchmarks to show how avoidable repeat encounters can create excess costs.\nTheir recommendations were highly implementable: better advance staffing, earlier bed planning, targeted care coordination, and a phased rollout using existing EHR data.\nWhy it won: It stood out for combining an original, interpretable modeling approach with highly specific operational decisions that hospital managers could act on quickly.\n\nWhat made the three winning teams stand out was their ability to: (1) identify a focused and meaningful problem, (2) develop technically sound, interpretable analyses that led to practical, actionable recommendations, and (3) defend their methods, findings, and choices thoughtfully in response to the judges’ questions."
   },
   {
-    "objectID": "participants.html#lunar-knights",
-    "href": "participants.html#lunar-knights",
-    "title": "Participant Teams",
-    "section": "5. Lunar Knights",
-    "text": "5. Lunar Knights\n(Vincent & John)\nEven in darkness, there is light when we shine like the moon\nMentor: Harvey Wang & Karthik Prabhu"
+    "objectID": "winners.html#peoples-choice-award---byte-me",
+    "href": "winners.html#peoples-choice-award---byte-me",
+    "title": "Winners 🔥",
+    "section": "4, People’s Choice Award - Byte Me",
+    "text": "4, People’s Choice Award - Byte Me\n(Fiona, Ashley, Zara, Samuel, & Benjamin)\nMentor: Cara Chang & Karthik Prabhu\n\nByte Me stood out as the most enthusiastic team at DataFest. They even printed and wore their own team T-shirts, and introduced themselves with a musical backgdrop. Their energy, positivity, and sense of fun resonated strongly with the audience. Their award reflected not only the quality of their work, but also the memorable and engaging way they brought the DataFest spirit to life."
   },
   {
-    "objectID": "participants.html#new-team-1",
-    "href": "participants.html#new-team-1",
-    "title": "Participant Teams",
-    "section": "6. New Team 1",
-    "text": "6. New Team 1\n(Saafya & Adonai)\nTagline 1\nMentor: Aryaman Chawla & Shengbin Ye"
+    "objectID": "signup.html",
+    "href": "signup.html",
+    "title": "Sign Up!",
+    "section": "",
+    "text": "Anyone taking part in ASA DataFest 2027 at Northwestern University needs to register.\n  Everyone affiliated with Northwestern University and the University of Chicago\n  is invited to sign up, and industry professionals are welcome as mentors and organizers.\n  Pick the role that fits you below."
   },
   {
-    "objectID": "participants.html#human",
-    "href": "participants.html#human",
-    "title": "Participant Teams",
-    "section": "7. Human",
-    "text": "7. Human\n(Sara, Caesar, Aidan & Dayo)\nVery fleshy\nMentor: UChicago mentor"
+    "objectID": "signup.html#participants",
+    "href": "signup.html#participants",
+    "title": "Sign Up!",
+    "section": "Participants",
+    "text": "Participants\n\n  🎓 Northwestern & UChicago undergraduates\n  Want to compete in a data analysis competition, talk to data science professionals, and network?\n  Register to compete in ASA DataFest 2027 at Northwestern University. Teams have 3–5 members.\n  \n    Already have a team?Include your team name and details for each team member on the form.\n    Don't have a team yet?No problem! You can request placement on a team on the registration form.\n  \n  \n  Participant form · coming soon"
   },
   {
-    "objectID": "participants.html#northbestern",
-    "href": "participants.html#northbestern",
-    "title": "Participant Teams",
-    "section": "8. NorthBestern",
-    "text": "8. NorthBestern\n(Owen & Emmett)\nBest it\nMentor: Harvey Wang & Shengbin Ye"
+    "objectID": "signup.html#mentors",
+    "href": "signup.html#mentors",
+    "title": "Sign Up!",
+    "section": "Mentors",
+    "text": "Mentors\n\n  🧑‍🏫 Graduate students, faculty & industry professionals\n  Want to help undergraduate teams unleash their potential?\n  Graduate students and faculty can't compete in DataFest, but we strongly encourage you to advise undergraduate teams as a mentor during the event.\n  Mentor form · coming soon"
   },
   {
-    "objectID": "participants.html#penguin",
-    "href": "participants.html#penguin",
-    "title": "Participant Teams",
-    "section": "9. Penguin",
-    "text": "9. Penguin\n(Oliver, Alan, Dawson & Jeremy)\nOn our feet\nMentor: Jake Miller & Karthik Prabhu"
+    "objectID": "signup.html#organizing-team",
+    "href": "signup.html#organizing-team",
+    "title": "Sign Up!",
+    "section": "Organizing team",
+    "text": "Organizing team\n\n  🗂️ Open to everyone\n  Want to be part of the decision-making and help make DataFest happen?\n  Join the organizing committee on one of these teams. Apply below and we'll get back to you soon!\n  Teams\n  \n    📣 Publicity\n    📦 Logistics\n    ✉️ Communications\n    📋 Event coordination & planning\n  \n  Organizing committee application · coming soon"
   },
   {
-    "objectID": "participants.html#standard-deviants",
-    "href": "participants.html#standard-deviants",
-    "title": "Participant Teams",
-    "section": "10. Standard Deviants",
-    "text": "10. Standard Deviants\n(Will, Ryan, Matias & Adithya)\n100% confidence interval\nMentor: David Gormley & Shreeya Behera"
-  },
-  {
-    "objectID": "participants.html#stay-saavy",
-    "href": "participants.html#stay-saavy",
-    "title": "Participant Teams",
-    "section": "11. Stay Saavy",
-    "text": "11. Stay Saavy\n(Diane, Eva, Vivian & Inaaya)\nStay savvy, at least it looks good!\nMentor: Jake Miller & Shreeya Behera"
-  },
-  {
-    "objectID": "participants.html#the-monsters",
-    "href": "participants.html#the-monsters",
-    "title": "Participant Teams",
-    "section": "12. The Monsters",
-    "text": "12. The Monsters\n(Joonsung, Colin, Jet & Dylan)\n3 Beasts, 1 Monster\nMentor: Sutter Augur & Karthik Prabhu"
-  },
-  {
-    "objectID": "participants.html#the-perfect-fit",
-    "href": "participants.html#the-perfect-fit",
-    "title": "Participant Teams",
-    "section": "13. The Perfect Fit",
-    "text": "13. The Perfect Fit\n(Sophia, Hannah, Kay, Takeshi & Selina)\nOur imperfection is irreducible\nMentor: Isabel Knight & Shengbin Ye"
-  },
-  {
-    "objectID": "participants.html#the-winning-team",
-    "href": "participants.html#the-winning-team",
-    "title": "Participant Teams",
-    "section": "14. The Winning Team",
-    "text": "14. The Winning Team\n(Vikas, Marina, Julie, Johnny, & Belinda)\nConfidence is key\nMentor: Harrison Gillespie & Shengbin Ye"
+    "objectID": "signup.html#volunteers",
+    "href": "signup.html#volunteers",
+    "title": "Sign Up!",
+    "section": "Volunteers",
+    "text": "Volunteers\n\n  🙌 Undergraduates\n  Want to be part of the fun without competing?\n  Help us run the event! Join us during the event days (April 2–4, 2027), hang out, meet people, and enjoy food & fun.\n  Ways to help\n  \n    💻 Technical support\n    📸 Photography\n    📱 Social media\n    🪪 Check-in desk\n    🧹 Clean-up crew\n    …and more\n  \n  Volunteer form · coming soon\n\n\n\n  ✉️\n  Questions about registration or DataFest? Email us at\n    nudatafest@gmail.com."
   },
   {
     "objectID": "panelists_judges - Copy.html",
@@ -698,47 +740,5 @@
     "title": "Meet our Distinguished Guests",
     "section": "Keynote Speaker",
     "text": "Keynote Speaker\n\n\n\n\n\nKaveh Safavi\nSenior Executive Advisor / Investor / Educator\n(Keynote speaker)\nKaveh Safavi is a healthcare strategist with extensive experience in digital health, growth strategy, and international expansion. He is a Partner at Guidon Partners, a firm that advises and co-invests in healthcare services companies, and a Health Senior Advisor at Accenture. He is also an Adjunct Lecturer in Health Enterprise Management at the Kellogg School of Management (Northwestern University).\nHe recently retired as a Senior Managing Director at Accenture for Global Health, where he helped providers, health insurers, and public health systems across the Americas, Europe, and Asia Pacific harness the promise of technology and human ingenuity. Prior to Accenture, he held leadership roles at Cisco, Thomson Reuters, UnitedHealthcare, and Alexian Brothers Health System.\nDr. Safavi has published numerous papers and is frequently quoted on healthcare issues in major outlets, including The Wall Street Journal, the BBC, The New York Times, Consumer Reports, U.S. News & World Report, Harvard Business Review, and The Economist.\n\n\nQuick facts\n\nCurrent roles: Partner, Guidon Partners; Health Senior Advisor, Accenture\n\nAcademic: Adjunct Lecturer, Kellogg School of Management (Northwestern)\n\nNotable: Established one of the Midwest’s first EHR-enabled primary care practices\n\nRecognition: The IT Services Report — Top 5 Healthcare IT Executives (2020, 2025)\n\nEducation: M.D. (Loyola), J.D. (DePaul)\n\nBoards: Weinberg College Board of Visitors; Easterseals National Board\n\nHometown: Chicago"
-  },
-  {
-    "objectID": "contactus.html",
-    "href": "contactus.html",
-    "title": "DataFest Organizing Committee",
-    "section": "",
-    "text": "Below are the organizing committee members for ASA DataFest 2027. Please feel free to reach out to us at nudatafest@gmail.com.\n\n\n\n  \n    Faculty Coordinators\n  \n\n  \n    \n      \n      \n        Krish (Arvind Krishna)\n      \n    \n\n    \n      \n      \n        Emre Besler\n      \n    \n  \n\n\n\n  \n    Student Coordinator\n  \n\n  \n    \n      \n      \n        Lily Wu\n      \n    \n  \n\n\n\n  Additional student organizers for DataFest 2027 will be added soon.\n\n\n Follow DataFest at NU on Instagram"
-  },
-  {
-    "objectID": "pre_datafest.html",
-    "href": "pre_datafest.html",
-    "title": "Pre-DataFest Event",
-    "section": "",
-    "text": "We are excited to host the following sessions on Friday, April 17 in the Louis Room at Norris (1999 Campus Dr, Evanston, IL 60208), as part of the pre-DataFest event:"
-  },
-  {
-    "objectID": "pre_datafest.html#data-analytics-competition-strategy-200-pm-300-pm",
-    "href": "pre_datafest.html#data-analytics-competition-strategy-200-pm-300-pm",
-    "title": "Pre-DataFest Event",
-    "section": "1. Data Analytics Competition Strategy (2:00 PM – 3:00 PM)",
-    "text": "1. Data Analytics Competition Strategy (2:00 PM – 3:00 PM)\n\nHow to approach a 48-hour competition effectively\nQuick data quality checks before deep-dive\nStructuring teamwork and task delegation\n\nBalancing:\n\nExploration vs. execution\n\nModeling vs. storytelling\n\n\nTips from prior DataFest experience\n\nSnacks and beverages will be served during the event"
-  },
-  {
-    "objectID": "pre_datafest.html#ai-seminar-300-pm-430-pm",
-    "href": "pre_datafest.html#ai-seminar-300-pm-430-pm",
-    "title": "Pre-DataFest Event",
-    "section": "2. AI Seminar (3:00 PM – 4:30 PM)",
-    "text": "2. AI Seminar (3:00 PM – 4:30 PM)\nTopic: First Ever Sovereign Livelihood AI Model in the World\n\nSpeakers\n\n\n\n\nAshwin Srivastava is a Forbes Asia 30 Under 30 honouree with experience in global investments and impact-focused serial entrepreneurship. He has also been recognized among the top 1% of growth-stage entrepreneurs in the world by Webit, and his innovations have been featured in Paradigm Shift by Microsoft India.\n\nMode of participation: Ashwin will join virtually\nAffiliation: Ashwin represents the Government of Maharashtra, India, particularly the Office of District Collector, Mumbai Suburban\n\n\n\n\nRick Rummler is the Performance Architect at CodecaX, a partner supporting the Saksham Skill Census, an initiative by the Government of Maharashtra (India) and Sapio Analytics. Rick and CodecaX are working with Sapio Analytics on developing the complex livelihood and skilling frameworks that define Livelihood Intelligence. Rick has led process and performance design and improvement initiatives at leading global organisations, while working with consulting groups worldwide on public health, microfinance and international development needs.\nIn-person presentation: Rick will join in-person.\n\n\n\n\n\nAbstract\nWe’ve all heard of Legal AI, Health AI, and other sector-specific AI models. But what if AI could help solve unemployment at scale?\nIndia is leading this effort through a Sovereign Livelihood AI Model—an innovative, AI-driven framework designed to transform employment, skilling, and livelihoods in developing economies by reshaping how governments make decisions.\n\n\nRead more\n\n\nStarting with the Mumbai Suburban District, through Shri Saurabh Kariyar, Honorable District Collector, and visionary guidance of Honorable Guardian Minister of the district, Shri Ashish Shelar, India is pioneering an AI-powered Skill Census to address some of the most complex societal challenges.\nThis AI model is designed to understand the hyper-diverse, rapidly changing socio-economic landscape of a city like Mumbai, where neighborhoods can change drastically within just a few hundred meters.\nSome of the challenges include:\n\nAreas and bylanes not covered by Google Maps\n\nCultural nuances that even today’s major foundation models (GPT, Claude or Gemini) can’t capture\n\nCommunities not adequately understood by government systems\n\nYouth whose voices are often unheard by institutions that influence livelihoods, including businesses, governments, and academia\n\nThis seminar will offer a glimpse into how Mumbai is addressing these challenges by conducting a complex census with foundational AI at its center.\nIt will also introduce a broader way of thinking about AI—one grounded in data, human realities, and public decision-making—while showing its real impact on the ground.\n\n\nWhat to Expect (Takeaways)\n\nAI Reinvented\n\nLearn about foundational AI models that go beyond familiar approaches\nUnderstand how humans are at the center of building AI for humans\nThink more broadly about how foundational models can be designed\n\nReal-World Impact\n\nSee how AI is helping guide decisions related to:\n\nSkilling\nEmployment\nSelf-employment\n\n\nBroaden Your Perspective\n\nExplore how the developing world is solving complex societal challenges\nGain ideas that could reshape how you think about AI, your career, and the future of the field\n\n\n\n\n\nWhy Attend?\n\nUnlock New Ideas\n\nThis seminar is not just about theory; it focuses on real impact on the ground\n\nAccess a Government Perspective\n\nMost courses focus on academic or business settings, but governments will play a major role in shaping the future of AI\n\nGet Inspired\n\nBe part of a conversation about how AI can redefine livelihoods across the globe\n\n\n\n\n\n\n\n3. How to Use AI Efficiently and Responsibly + Menolearn (4:30 PM – 5:00 PM)\n\nSetting up AI tools and building an efficient data analysis workflow\nRules for appropriate AI usage during the DataFest\nUnderstanding:\n\nWhen to use AI vs. when not to\n\nRisks of over-reliance\n\n\nEthical and responsible AI usage in data science workflows\n\n\n\n4. Socials (5:00 PM – 7:00 PM)\n\nMeet your teammates and connect with other participants\nInteract with the organizers\nBuild connections ahead of the competition\nTeam photo session\nWe are finalizing the logistics and will share updates about snacks during the socials soon\n\nSnacks will be served during the event"
-  },
-  {
-    "objectID": "pre_datafest.html#how-to-use-ai-efficiently-and-responsibly-menolearn-430-pm-500-pm",
-    "href": "pre_datafest.html#how-to-use-ai-efficiently-and-responsibly-menolearn-430-pm-500-pm",
-    "title": "Pre-DataFest Event",
-    "section": "3. How to Use AI Efficiently and Responsibly + Menolearn (4:30 PM – 5:00 PM)",
-    "text": "3. How to Use AI Efficiently and Responsibly + Menolearn (4:30 PM – 5:00 PM)\n\nSetting up AI tools and building an efficient data analysis workflow\nRules for appropriate AI usage during the DataFest\nUnderstanding:\n\nWhen to use AI vs. when not to\n\nRisks of over-reliance\n\n\nEthical and responsible AI usage in data science workflows"
-  },
-  {
-    "objectID": "pre_datafest.html#socials-500-pm-700-pm",
-    "href": "pre_datafest.html#socials-500-pm-700-pm",
-    "title": "Pre-DataFest Event",
-    "section": "4. Socials (5:00 PM – 7:00 PM)",
-    "text": "4. Socials (5:00 PM – 7:00 PM)\n\nMeet your teammates and connect with other participants\nInteract with the organizers\nBuild connections ahead of the competition\nTeam photo session\nWe are finalizing the logistics and will share updates about snacks during the socials soon\n\nSnacks will be served during the event"
   }
 ]
