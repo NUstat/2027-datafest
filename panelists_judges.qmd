@@ -262,6 +262,7 @@ format: html
 }
 </style>
 
+```{=html}
 <div class="soon-card">
   <div class="soon-badge">DataFest 2027</div>
   <div class="soon-title">Our 2027 distinguished guests will be announced soon!</div>
@@ -273,11 +274,13 @@ format: html
   </div>
   <a class="soon-btn" href="https://www.instagram.com/nudatafest/" target="_blank">Follow us on Instagram for updates →</a>
 </div>
+```
 
 ## DataFest 2026 Guests
 
 <p class="year-intro">A look back at the distinguished guests who joined us in 2026. Click a card to read their full profile.</p>
 
+```{=html}
 <div class="guest-grid">
 
 <a class="guest-tile" href="#kaveh-safavi">
@@ -338,6 +341,7 @@ format: html
 </a>
 
 </div>
+```
 
 ## 2026 Guest Profiles
 
