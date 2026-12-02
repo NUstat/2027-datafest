@@ -357,6 +357,7 @@ format:
 .mentor-cta:hover { background: var(--df-purple-dark); }
 </style>
 
+```{=html}
 <div class="mentor-hero">
   <div class="icon">🧭</div>
   <div>
@@ -364,6 +365,7 @@ format:
     <div class="sub">Our mentors (faculty, graduate students, and industry professionals) advise the competing teams throughout DataFest, from shaping a strategy on Friday to polishing presentations on Sunday.</div>
   </div>
 </div>
+```
 
 ## Super Mentors
 
@@ -406,6 +408,7 @@ format:
 
 ## Mentors
 
+```{=html}
 <div class="coming-soon-card">
   <div class="placeholder-row">
     <div class="placeholder-avatar">?</div>
@@ -417,6 +420,8 @@ format:
   <div class="coming-soon-text">We're putting together a team of graduate students and industry professionals to mentor DataFest 2027 teams. Check back here for updates.</div>
   <a class="mentor-cta" href="signup.html#mentors">Interested in mentoring? Sign up →</a>
 </div>
+```
+
 
 ## Super Mentor Profiles {.section-gap}
 
