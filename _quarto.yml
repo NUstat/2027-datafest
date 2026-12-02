@@ -11,7 +11,7 @@ format:
       raw: true
 
 website:
-  title: "DataFest 2026"
+  title: "DataFest 2027"
   sidebar:
     search: true
     logo: 'images/NU_Stat_logo.png'        
@@ -22,8 +22,6 @@ website:
         text: Sign Up
       - href: schedule.qmd
         text: Schedule
-      - href: pre_datafest.qmd
-        text: Pre-DataFest  
       - href: panelists_judges.qmd
         text: Distinguished Guests
       - href: judges.qmd
