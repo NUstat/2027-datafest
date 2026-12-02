@@ -17,15 +17,11 @@ Students, operating in teams of 3-5, benefit from working alongside graduate stu
 
 **Venue:** 
 
-* 2 Apr 2027: [Guild Lounge (Evanaton)](https://www.google.com/maps/place/Scott+Hall/@42.0515594,-87.6801948,17z/data=!3m1!4b1!4m6!3m5!1s0x880fd074ca661347:0xb3d0721c09135496!8m2!3d42.0515594!4d-87.6776199!16s%2Fg%2F1tdwfjbm?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D) / UChicago location
+* 2-3 Apr 2027: [Guild Lounge (Evanaton)](https://www.google.com/maps/place/Scott+Hall/@42.0515594,-87.6801948,17z/data=!3m1!4b1!4m6!3m5!1s0x880fd074ca661347:0xb3d0721c09135496!8m2!3d42.0515594!4d-87.6776199!16s%2Fg%2F1tdwfjbm?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D) / UChicago location
 
 University of Chicago students are welcome to join us at Guild Lounge at Northwestern University. However, they may also join the event at UChicago (location to be announced).
 
-* 3 Apr 2026: [Guild lounge (Evanston)](https://www.google.com/maps/place/Scott+Hall/@42.0515594,-87.6801948,17z/data=!3m1!4b1!4m6!3m5!1s0x880fd074ca661347:0xb3d0721c09135496!8m2!3d42.0515594!4d-87.6776199!16s%2Fg%2F1tdwfjbm?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D) / UChicago location
-
-University of Chicago students are welcome to join us at Guild lounge at Northwestern University. However, they may also join the event at UChicago (location to be announced).
-
-* 26 Apr 2026: [Guild lounge (Evanston)](https://www.google.com/maps/place/Scott+Hall/@42.0515594,-87.6801948,17z/data=!3m1!4b1!4m6!3m5!1s0x880fd074ca661347:0xb3d0721c09135496!8m2!3d42.0515594!4d-87.6776199!16s%2Fg%2F1tdwfjbm?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D) 
+* 4 Apr 2026: [Guild lounge (Evanston)](https://www.google.com/maps/place/Scott+Hall/@42.0515594,-87.6801948,17z/data=!3m1!4b1!4m6!3m5!1s0x880fd074ca661347:0xb3d0721c09135496!8m2!3d42.0515594!4d-87.6776199!16s%2Fg%2F1tdwfjbm?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D) 
 
 All competitors will need to be at the venue in-person. 
 
@@ -52,12 +48,12 @@ The event also includes a keynote speech from a leading industry expert, and a p
 ## Previous ASA DataFests at Northwestern
 
 
-*2026*: Check the pictures on our Instagram channel - https://www.instagram.com/nudatafest/
+*2026*: Check the pictures on our [Instagram channel](https://www.instagram.com/nudatafest/)
 
 *2025*:
 Northwestern University hosted its first ever DataFest in April 2025. Check out the [gallery](https://nustat.github.io/2025-datafest/pictures.html).
 
-Over 60 universities around the world hosted the ASA DataFest in 2025. Checkout the list of universities [here](https://ww2.amstat.org/education/datafest/participants.cfm))
+Over 60 universities around the world host the ASA DataFest. Checkout the list of universities [here](https://ww2.amstat.org/education/datafest/participants.cfm))
 
 ## Previous ASA DataFests around the world
 
