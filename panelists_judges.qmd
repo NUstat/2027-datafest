@@ -3,8 +3,6 @@ title: "Meet Our Distinguished Guests"
 format: html
 ---
 
-Below are the keynote speakers, judges, and panelists confirmed for DataFest 2026. These distinguished guests will share industry insights and guide discussions on *Careers in Data Science*.
-
 <style>
 :root {
   --df-purple: #4E2A84;
@@ -74,7 +72,7 @@ Below are the keynote speakers, judges, and panelists confirmed for DataFest 202
   margin-bottom: 0.6rem;
 }
 
-.guest-card h2 {
+.guest-card h3 {
   margin-top: 0;
   margin-bottom: 0.25rem;
   font-size: 1.7rem;
@@ -149,20 +147,208 @@ Below are the keynote speakers, judges, and panelists confirmed for DataFest 202
     width: 200px;
   }
 
-  .guest-card h2 {
+  .guest-card h3 {
     font-size: 1.45rem;
   }
 }
+
+/* ---------- 2027 coming soon ---------- */
+.soon-card {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 20px;
+  padding: 1.6rem 1.6rem 1.5rem;
+  margin: 1rem 0 2.2rem;
+  box-shadow: var(--df-shadow);
+  text-align: center;
+}
+.soon-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  margin-bottom: 0.7rem;
+}
+.soon-title { font-size: 1.6rem; font-weight: 800; line-height: 1.2; margin-bottom: 0.4rem; }
+.soon-sub { opacity: 0.9; max-width: 600px; margin: 0 auto 1.2rem; line-height: 1.55; }
+.soon-roles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+.soon-role {
+  background: rgba(255,255,255,0.10);
+  border: 1px dashed rgba(255,255,255,0.40);
+  border-radius: 14px;
+  padding: 0.9rem 0.6rem;
+}
+.soon-role .icon { font-size: 1.8rem; line-height: 1; }
+.soon-role .name { font-weight: 800; margin-top: 0.35rem; }
+.soon-role .tbd { font-size: 0.85rem; opacity: 0.8; }
+.soon-btn {
+  display: inline-block;
+  background: #fff;
+  color: var(--df-purple) !important;
+  font-weight: 800;
+  padding: 0.55rem 1.3rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+}
+
+/* ---------- 2026 recap ---------- */
+.year-intro { color: var(--df-muted); margin-top: -0.3rem; }
+.guest-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.1rem;
+  margin: 1rem 0 2.2rem;
+}
+.guest-tile {
+  display: block;
+  text-decoration: none !important;
+  color: inherit !important;
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 16px;
+  box-shadow: var(--df-shadow);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.guest-tile:hover { transform: translateY(-4px); box-shadow: var(--df-shadow-hover); }
+.guest-tile img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+.guest-tile-body { display: block; padding: 0.75rem 0.85rem 0.9rem; }
+.tile-label {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--df-purple);
+  background: rgba(78, 42, 132, 0.08);
+  border-radius: 999px;
+  padding: 0.2rem 0.55rem;
+  margin-bottom: 0.4rem;
+}
+.tile-label.fireside { color: #7a5a00; background: rgba(184, 134, 11, 0.14); }
+.tile-name { display: block; font-weight: 800; font-size: 1rem; color: var(--df-text); line-height: 1.25; }
+.tile-role { display: block; font-size: 0.85rem; color: var(--df-muted); line-height: 1.4; margin-top: 0.2rem; }
+
+.guest-label.fireside { color: #7a5a00; background: rgba(184, 134, 11, 0.12); border-color: rgba(184, 134, 11, 0.22); }
+.year-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--df-muted);
+  margin-left: 0.4rem;
+}
+
+@media (max-width: 900px) {
+  .guest-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .soon-roles { grid-template-columns: 1fr; }
+}
 </style>
+
+<div class="soon-card">
+  <div class="soon-badge">DataFest 2027</div>
+  <div class="soon-title">Our 2027 distinguished guests will be announced soon!</div>
+  <div class="soon-sub">Each year, leaders from industry and academia join DataFest to deliver the keynote, judge team presentations, and share career insights on our <em>Careers in Data Science</em> panel.</div>
+  <div class="soon-roles">
+    <div class="soon-role"><div class="icon">🎤</div><div class="name">Keynote</div><div class="tbd">To be announced</div></div>
+    <div class="soon-role"><div class="icon">⚖️</div><div class="name">Judges</div><div class="tbd">To be announced</div></div>
+    <div class="soon-role"><div class="icon">💬</div><div class="name">Panelists</div><div class="tbd">To be announced</div></div>
+  </div>
+  <a class="soon-btn" href="https://www.instagram.com/nudatafest/" target="_blank">Follow us on Instagram for updates →</a>
+</div>
+
+## DataFest 2026 Guests
+
+<p class="year-intro">A look back at the distinguished guests who joined us in 2026. Click a card to read their full profile.</p>
+
+<div class="guest-grid">
+
+<a class="guest-tile" href="#kaveh-safavi">
+  <img src="images/kaveh.jpg" alt="Kaveh Safavi">
+  <span class="guest-tile-body">
+    <span class="tile-label fireside">Fireside Chat</span>
+    <span class="tile-name">Kaveh Safavi</span>
+    <span class="tile-role">Senior Executive Advisor, Investor, and Educator</span>
+  </span>
+</a>
+<a class="guest-tile" href="#nishant-nayar">
+  <img src="images/nishant.png" alt="Nishant Nayar">
+  <span class="guest-tile-body">
+    <span class="tile-label">Panelist</span>
+    <span class="tile-name">Nishant Nayar</span>
+    <span class="tile-role">Lead Solutions Analyst and Technical Program Manager, JPMorganChase</span>
+  </span>
+</a>
+<a class="guest-tile" href="#igor-uzilevskiy">
+  <img src="images/igor.jpg" alt="Igor Uzilevskiy">
+  <span class="guest-tile-body">
+    <span class="tile-label">Panelist</span>
+    <span class="tile-name">Igor Uzilevskiy</span>
+    <span class="tile-role">Principal Data Scientist at VideoAmp</span>
+  </span>
+</a>
+<a class="guest-tile" href="#nirav-shah">
+  <img src="images/nirav.jpg" alt="Nirav Shah">
+  <span class="guest-tile-body">
+    <span class="tile-label">Panelist</span>
+    <span class="tile-name">Nirav Shah</span>
+    <span class="tile-role">Associate Chief Medical Informatics Officer, AI and Innovation; Director of Investigational Innovation, Endeavor Health</span>
+  </span>
+</a>
+<a class="guest-tile" href="#monica-mittal">
+  <img src="images/monica.png" alt="Monica Mittal">
+  <span class="guest-tile-body">
+    <span class="tile-label">Panelist</span>
+    <span class="tile-name">Monica Mittal</span>
+    <span class="tile-role">Senior Data Scientist in Applied AI and ML, JPMorganChase</span>
+  </span>
+</a>
+<a class="guest-tile" href="#zachary-fox">
+  <img src="images/zach.jpg" alt="Zachary Fox">
+  <span class="guest-tile-body">
+    <span class="tile-label">Panelist</span>
+    <span class="tile-name">Zachary Fox</span>
+    <span class="tile-role">Senior Analyst at Analysis Group</span>
+  </span>
+</a>
+<a class="guest-tile" href="#phil-cooper">
+  <img src="images/phil.jpg" alt="Philip Cooper">
+  <span class="guest-tile-body">
+    <span class="tile-label">Panelist</span>
+    <span class="tile-name">Phil Cooper</span>
+    <span class="tile-role">Senior Analytics Engineer, Alchemyca Biotech</span>
+  </span>
+</a>
+
+</div>
+
+## 2026 Guest Profiles
 
 ::: {.guest-card}
 ::: {.guest-photo}
 ![](images/kaveh.jpg){alt="Kaveh Safavi"}
 :::
 
-<div class="guest-label">Fireside Chat</div>
+<div class="guest-label fireside">Fireside Chat</div><span class="year-tag">DataFest 2026</span>
 
-## Kaveh Safavi
+### Kaveh Safavi {#kaveh-safavi}
 
 <div class="guest-role">Senior Executive Advisor, Investor, and Educator</div>
 
@@ -195,9 +381,9 @@ Dr. Safavi is a lifelong Chicagoan.
 ![](images/nishant.png){alt="Nishant Nayar"}
 :::
 
-<div class="guest-label">Panelist</div>
+<div class="guest-label">Panelist</div><span class="year-tag">DataFest 2026</span>
 
-## Nishant Nayar
+### Nishant Nayar {#nishant-nayar}
 
 <div class="guest-role">Lead Solutions Analyst and Technical Program Manager, JPMorganChase</div>
 
@@ -219,9 +405,9 @@ His expertise spans data science, analytics, explainable AI, and generative AI. 
 ![](images/igor.jpg){alt="Igor Uzilevskiy"}
 :::
 
-<div class="guest-label">Panelist</div>
+<div class="guest-label">Panelist</div><span class="year-tag">DataFest 2026</span>
 
-## Igor Uzilevskiy
+### Igor Uzilevskiy {#igor-uzilevskiy}
 
 <div class="guest-role">Principal Data Scientist at VideoAmp</div>
 
@@ -246,9 +432,9 @@ Igor holds a BA in Economics and a MS in Machine Learning and Data Science from 
 ![](images/nirav.jpg){alt="Nirav Shah"}
 :::
 
-<div class="guest-label">Panelist</div>
+<div class="guest-label">Panelist</div><span class="year-tag">DataFest 2026</span>
 
-## Nirav Shah
+### Nirav Shah {#nirav-shah}
 
 <div class="guest-role">Associate Chief Medical Informatics Officer, AI and Innovation; Director of Investigational Innovation, Endeavor Health</div>
 
@@ -272,9 +458,9 @@ He is an experienced speaker at national conferences and has published widely in
 ![](images/monica.png){alt="Monica Mittal"}
 :::
 
-<div class="guest-label">Panelist</div>
+<div class="guest-label">Panelist</div><span class="year-tag">DataFest 2026</span>
 
-## Monica Mittal
+### Monica Mittal {#monica-mittal}
 
 <div class="guest-role">Senior Data Scientist in Applied AI and ML, JPMorganChase</div>
 
@@ -298,9 +484,9 @@ Transitioning from fundamental science to industry, Monika now applies her exper
 ![](images/zach.jpg){alt="Zachary Fox"}
 :::
 
-<div class="guest-label">Panelist</div>
+<div class="guest-label">Panelist</div><span class="year-tag">DataFest 2026</span>
 
-## Zachary Fox
+### Zachary Fox {#zachary-fox}
 
 <div class="guest-role">Senior Analyst at Analysis Group</div>
 
@@ -323,9 +509,9 @@ Zach has worked on cases spanning finance, technology, tax, commercial disputes,
 ![](images/phil.jpg){alt="Philip Cooper"}
 :::
 
-<div class="guest-label">Panelist</div>
+<div class="guest-label">Panelist</div><span class="year-tag">DataFest 2026</span>
 
-## Phil Cooper
+### Phil Cooper {#phil-cooper}
 
 <div class="guest-role">Senior Analytics Engineer, Alchemyca Biotech</div>
 
