@@ -1,0 +1,132 @@
+---
+title: "Participant Teams"
+---
+
+**14 teams, 50 brilliant minds** competed in the ultimate data-analytics showdown
+
+
+## 1. Byte me{style="color:#4E2A84;"}
+*(Fiona, Ashley, Zara, Samuel, & Benjamin)*
+
+*We have our own T-shirts*
+
+**Mentor:** Isabel Knight & Karthik Prabhu
+
+![](images/byteme2.JPG){width=80%}
+
+## 2. Data Hunters{style="color:#4E2A84;"}
+*(MinJun, Jonathan, Martin & Tendai)*
+
+*Hunting for stories hidden in data*
+
+**Mentor:** David Gormley & Shreeya Behera
+
+![](images/hunters.JPG){width=80%}
+
+## 3. Lakeside Data Center{style="color:#4E2A84;"}
+*(Emmanuel)*
+
+*Seeking truth in the mess*
+
+**Mentor:** Jeffrey Yuan & Moses Chan
+
+![](images/lakeside.JPG){width=80%}
+
+## 4. Livin la vida loca{style="color:#4E2A84;"}
+*(Sofie, Ethan, Edwin & Edwin)*
+
+*Life is data—messy, imperfect, and full of value*
+
+**Mentor:** Kyle Williams & Moses Chan
+
+![](images/livin.JPG){width=80%}
+
+## 5. Lunar Knights{style="color:#4E2A84;"}
+*(Vincent & John)*
+
+*Even in darkness, there is light when we shine like the moon*
+
+**Mentor:** Harvey Wang & Karthik Prabhu
+
+![](images/lunar.JPG){width=80%}
+
+## 6. New Team 1{style="color:#4E2A84;"}
+*(Saafya & Adonai)*
+
+*Tagline 1*
+
+**Mentor:** Aryaman Chawla & Shengbin Ye
+
+![](images/nt.JPG){width=80%}
+
+## 7. Human{style="color:#4E2A84;"}
+*(Sara, Caesar, Aidan & Dayo)*
+
+*Very fleshy*
+
+**Mentor:** UChicago mentor
+
+![](images/human.jpg){width=80%}
+
+## 8. NorthBestern{style="color:#4E2A84;"}
+*(Owen & Emmett)*
+
+*Best it*
+
+**Mentor:** Harvey Wang & Shengbin Ye
+
+![](images/NB.jpeg){width=80%}
+
+## 9. Penguin{style="color:#4E2A84;"}
+*(Oliver, Alan, Dawson & Jeremy)*
+
+*On our feet*
+
+**Mentor:** Jake Miller & Karthik Prabhu
+
+![](images/peng.JPG){width=80%}
+
+## 10. Standard Deviants{style="color:#4E2A84;"}
+*(Will, Ryan, Matias & Adithya)*
+
+*100% confidence interval*
+
+**Mentor:** David Gormley & Shreeya Behera
+
+![](images/std_dev.JPG){width=80%}
+
+## 11. Stay Saavy{style="color:#4E2A84;"}
+*(Diane, Eva, Vivian & Inaaya)*
+
+*Stay savvy, at least it looks good!*
+
+**Mentor:** Jake Miller & Shreeya Behera
+
+![](images/ss.JPG){width=80%}
+
+## 12. The Monsters{style="color:#4E2A84;"}
+*(Joonsung, Colin, Jet & Dylan)*
+
+*3 Beasts, 1 Monster*
+
+**Mentor:** Sutter Augur & Karthik Prabhu
+
+![](images/monsters.JPG){width=80%}
+
+## 13. The Perfect Fit{style="color:#4E2A84;"}
+*(Sophia, Hannah, Kay, Takeshi & Selina)*
+
+*Our imperfection is irreducible*
+
+**Mentor:** Isabel Knight & Shengbin Ye
+
+![](images/perf.JPG){width=80%}
+
+## 14. The Winning Team{style="color:#4E2A84;"}
+*(Vikas, Marina, Julie, Johnny, & Belinda)*
+
+*Confidence is key*
+
+**Mentor:** Harrison Gillespie & Shengbin Ye
+
+![](images/winning.JPG){width=80%}

@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: docs
+
+format:
+  html:
+    theme: pulse
+    css: styles.css
+    toc: true
+    html:
+      raw: true
+
+website:
+  title: "DataFest 2026"
+  sidebar:
+    search: true
+    logo: 'images/NU_Stat_logo.png'        
+  navbar:
+    collapse: true
+    left:
+      - href: signup.qmd
+        text: Sign Up
+      - href: schedule.qmd
+        text: Schedule
+      - href: pre_datafest.qmd
+        text: Pre-DataFest  
+      - href: panelists_judges.qmd
+        text: Distinguished Guests
+      - href: judges.qmd
+        text: Judges
+      - href: mentors.qmd
+        text: Mentors
+      - href: participants.qmd
+        text: Participants
+      - href: winners.qmd
+        text: Winners
+      - href: coc.qmd
+        text: Rules & CoC
+      - href: faqs.qmd
+        text: FAQs
+      - href: sponsors.qmd
+        text: Sponsors
+      - href: contactus.qmd
+        text: Contact us
+    
+execute:
+  freeze: auto
+
+editor: source
+
