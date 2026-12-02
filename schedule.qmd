@@ -244,9 +244,10 @@ Below is the tentative schedule for the event.
   </div>
   <ul class="timeline">
     <li><span class="t-time">10:00 – 10:30 am</span><span class="t-marker"><i class="dot key"></i></span><span class="t-activity">Check-in</span></li>
-    <li><span class="t-time">10:30 am – 12:30 pm</span><span class="t-marker"><i class="dot work"></i></span><span class="t-activity">Teams meet mentors &amp; work on their solution</span></li>
+    <li><span class="t-time">10:30 am – 12:30 pm</span><span class="t-marker"><i class="dot work"></i></span><span class="t-activity">Teams work on implementing their strategy</span></li>
     <li class="food"><span class="t-time">12:30 – 2:00 pm</span><span class="t-marker"><i class="dot food"></i></span><span class="t-activity">Lunch</span></li>
-    <li><span class="t-time">2:00 – 6:00 pm</span><span class="t-marker"><i class="dot work"></i></span><span class="t-activity">Teams work on their solution</span></li>
+    <li class="highlight"><span class="t-time">2:00 – 3:00 pm</span><span class="t-marker"><i class="dot key"></i></span><span class="t-activity">Discuss work in progress with mentors</span></li>
+    <li><span class="t-time">3:00 – 6:00 pm</span><span class="t-marker"><i class="dot work"></i></span><span class="t-activity">Teams work on their solution</span></li>
     <li class="food"><span class="t-time">6:00 – 7:00 pm</span><span class="t-marker"><i class="dot food"></i></span><span class="t-activity">Dinner</span></li>
     <li><span class="t-time">7:00 – 8:00 pm</span><span class="t-marker"><i class="dot work"></i></span><span class="t-activity">Evening check-in with mentors</span></li>
     <li><span class="t-time">8:00 – 10:00 pm</span><span class="t-marker"><i class="dot work"></i></span><span class="t-activity">Teams work on their solution</span></li>
