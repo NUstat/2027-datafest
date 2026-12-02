@@ -1,8 +1,7 @@
 ---
+title: "Meet Our Judges"
 format: html
 ---
-
-Below are the judges confirmed for DataFest 2026. These distinguished professionals and faculty bring expertise across AI, healthcare, statistics, and industry practice.
 
 <style>
 :root {
@@ -71,7 +70,7 @@ Below are the judges confirmed for DataFest 2026. These distinguished profession
   margin-bottom: 0.6rem;
 }
 
-.guest-card h2 {
+.guest-card h3 {
   margin-top: 0;
   margin-bottom: 0.25rem;
   font-size: 1.7rem;
@@ -146,20 +145,229 @@ Below are the judges confirmed for DataFest 2026. These distinguished profession
     width: 200px;
   }
 
-  .guest-card h2 {
+  .guest-card h3 {
     font-size: 1.45rem;
   }
 }
+/* ---------- 2027 coming soon ---------- */
+.soon-card {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 20px;
+  padding: 1.6rem 1.6rem 1.5rem;
+  margin: 1rem 0 2.2rem;
+  box-shadow: var(--df-shadow);
+  text-align: center;
+}
+.soon-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  margin-bottom: 0.7rem;
+}
+.soon-title { font-size: 1.6rem; font-weight: 800; line-height: 1.2; margin-bottom: 0.4rem; }
+.soon-sub { opacity: 0.9; max-width: 600px; margin: 0 auto 1.2rem; line-height: 1.55; }
+.soon-roles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+.soon-role {
+  background: rgba(255,255,255,0.10);
+  border: 1px dashed rgba(255,255,255,0.40);
+  border-radius: 14px;
+  padding: 0.9rem 0.6rem;
+}
+.soon-role .icon { font-size: 1.8rem; line-height: 1; }
+.soon-role .name { font-weight: 800; margin-top: 0.35rem; }
+.soon-role .tbd { font-size: 0.85rem; opacity: 0.8; }
+.soon-btn {
+  display: inline-block;
+  background: #fff;
+  color: var(--df-purple) !important;
+  font-weight: 800;
+  padding: 0.55rem 1.3rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+}
+
+/* ---------- 2026 recap ---------- */
+.year-intro { color: var(--df-muted); margin-top: -0.3rem; }
+.guest-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.1rem;
+  margin: 1rem 0 2.2rem;
+}
+.guest-tile {
+  display: block;
+  text-decoration: none !important;
+  color: inherit !important;
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 16px;
+  box-shadow: var(--df-shadow);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.guest-tile:hover { transform: translateY(-4px); box-shadow: var(--df-shadow-hover); }
+.guest-tile img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+.guest-tile-body { display: block; padding: 0.75rem 0.85rem 0.9rem; }
+.tile-label {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--df-purple);
+  background: rgba(78, 42, 132, 0.08);
+  border-radius: 999px;
+  padding: 0.2rem 0.55rem;
+  margin-bottom: 0.4rem;
+}
+.tile-label.fireside { color: #7a5a00; background: rgba(184, 134, 11, 0.14); }
+.tile-name { display: block; font-weight: 800; font-size: 1rem; color: var(--df-text); line-height: 1.25; }
+.tile-role { display: block; font-size: 0.85rem; color: var(--df-muted); line-height: 1.4; margin-top: 0.2rem; }
+
+.guest-label.fireside { color: #7a5a00; background: rgba(184, 134, 11, 0.12); border-color: rgba(184, 134, 11, 0.22); }
+.year-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--df-muted);
+  margin-left: 0.4rem;
+}
+
+@media (max-width: 900px) {
+  .guest-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .soon-roles { grid-template-columns: 1fr; }
+}
+
+/* 6 judges: 3 per row */
+.guest-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .guest-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .guest-grid { grid-template-columns: 1fr; } }
+
+.criteria {
+  background: rgba(255,255,255,0.10);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1.2rem;
+}
+.criteria-title { font-weight: 800; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.85; margin-bottom: 0.55rem; }
+.criteria-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.45rem; }
+.criteria-chips span {
+  background: #fff;
+  color: var(--df-purple);
+  font-weight: 700;
+  font-size: 0.86rem;
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+}
 </style>
+
+```{=html}
+<div class="soon-card">
+  <div class="soon-badge">DataFest 2027</div>
+  <div class="soon-title">Our 2027 judges will be announced soon!</div>
+  <div class="soon-sub">On Sunday, teams present their findings to a panel of faculty and industry experts, who score each solution and select the winners.</div>
+  <div class="criteria">
+    <div class="criteria-title">What judges look for</div>
+    <div class="criteria-chips">
+      <span>Quality of recommendations</span>
+      <span>Soundness of analysis</span>
+      <span>Clarity of presentation</span>
+      <span>Data visualization</span>
+      <span>Use of external data</span>
+      <span>Creativity</span>
+    </div>
+  </div>
+  <a class="soon-btn" href="https://www.instagram.com/nudatafest/" target="_blank">Follow us on Instagram for updates →</a>
+</div>
+```
+
+## Looking back: DataFest 2026 Judges
+
+<p class="year-intro">Thank you to the faculty and industry experts who judged DataFest 2026! Click a card to read their full profile.</p>
+
+```{=html}
+<div class="guest-grid">
+<a class="guest-tile" href="#daniel-kirsner">
+<img src="images/Daniel.png" alt="Daniel Kirsner">
+<span class="guest-tile-body">
+<span class="tile-label">Judge</span>
+<span class="tile-name">Daniel Kirsner</span>
+<span class="tile-role">AI/ML Lead at JPMorganChase</span>
+</span>
+</a>
+<a class="guest-tile" href="#kumar-murukurthy">
+<img src="images/kumar.jpg" alt="Kumar Murukurthy">
+<span class="guest-tile-body">
+<span class="tile-label">Judge</span>
+<span class="tile-name">Kumar Murukurthy</span>
+<span class="tile-role">AI Executive, Chief Clinical Officer, Optimum Healthcare</span>
+</span>
+</a>
+<a class="guest-tile" href="#monica-mittal">
+<img src="images/monica.png" alt="Monica Mittal">
+<span class="guest-tile-body">
+<span class="tile-label">Judge</span>
+<span class="tile-name">Monica Mittal</span>
+<span class="tile-role">Senior Data Scientist in Applied AI and ML, JPMorganChase</span>
+</span>
+</a>
+<a class="guest-tile" href="#hui-zhang">
+<img src="images/Hui.png" alt="Hui Zhang">
+<span class="guest-tile-body">
+<span class="tile-label">Judge</span>
+<span class="tile-name">Hui Zhang</span>
+<span class="tile-role">Professor, Biostatistics and Informatics, Department of Preventive Medicine, Northwestern University</span>
+</span>
+</a>
+<a class="guest-tile" href="#beth-andrews">
+<img src="images/beth-andrews.png" alt="Beth Andrews">
+<span class="guest-tile-body">
+<span class="tile-label">Judge</span>
+<span class="tile-name">Beth Andrews</span>
+<span class="tile-role">Associate Professor of Statistics and Data Science, Northwestern University</span>
+</span>
+</a>
+<a class="guest-tile" href="#aziz-pulatov">
+<img src="images/aziz.png" alt="Aziz Pulatov">
+<span class="guest-tile-body">
+<span class="tile-label">Judge</span>
+<span class="tile-name">Aziz Pulatov</span>
+<span class="tile-role">Senior Software Engineer III at JPMorgan Chase</span>
+</span>
+</a>
+</div>
+```
+
+## 2026 Judge Profiles
 
 ::: {.guest-card}
 ::: {.guest-photo}
 ![](images/Daniel.png){alt="Daniel Kirsner"}
 :::
 
-<div class="guest-label">Judge</div>
+<div class="guest-label">Judge</div><span class="year-tag">DataFest 2026</span>
 
-## Daniel Kirsner
+### Daniel Kirsner {#daniel-kirsner}
 
 <div class="guest-role">AI/ML Lead at JPMorganChase</div>
 
@@ -181,9 +389,9 @@ His experience at JPMorganChase includes cobrand credit card acquisitions, the s
 ![](images/kumar.jpg){alt="Kumar Murukurthy"}
 :::
 
-<div class="guest-label">Judge</div>
+<div class="guest-label">Judge</div><span class="year-tag">DataFest 2026</span>
 
-## Kumar Murukurthy
+### Kumar Murukurthy {#kumar-murukurthy}
 
 <div class="guest-role">AI Executive, Chief Clinical Officer, Optimum Healthcare</div>
 
@@ -207,9 +415,9 @@ His skills in project management and strategic planning enable him to deliver su
 ![](images/monica.png){alt="Monica Mittal"}
 :::
 
-<div class="guest-label">Judge</div>
+<div class="guest-label">Judge</div><span class="year-tag">DataFest 2026</span>
 
-## Monica Mittal
+### Monica Mittal {#monica-mittal}
 
 <div class="guest-role">Senior Data Scientist in Applied AI and ML, JPMorganChase</div>
 
@@ -233,9 +441,9 @@ Transitioning from fundamental science to industry, Monika now applies her exper
 ![](images/Hui.png){alt="Hui Zhang"}
 :::
 
-<div class="guest-label">Judge</div>
+<div class="guest-label">Judge</div><span class="year-tag">DataFest 2026</span>
 
-## Hui Zhang
+### Hui Zhang {#hui-zhang}
 
 <div class="guest-role">Professor, Biostatistics and Informatics, Department of Preventive Medicine, Northwestern University</div>
 
@@ -261,9 +469,9 @@ In addition to regularly teaching statistical learning and mentoring Ph.D./maste
 ![](images/beth-andrews.png){alt="Beth Andrews"}
 :::
 
-<div class="guest-label">Judge</div>
+<div class="guest-label">Judge</div><span class="year-tag">DataFest 2026</span>
 
-## Beth Andrews
+### Beth Andrews {#beth-andrews}
 
 <div class="guest-role">Associate Professor of Statistics and Data Science, Northwestern University</div>
 
@@ -285,9 +493,9 @@ Her work has been supported by grants from the National Science Foundation, the 
 ![](images/aziz.png){alt="Aziz Pulatov"}
 :::
 
-<div class="guest-label">Judge</div>
+<div class="guest-label">Judge</div><span class="year-tag">DataFest 2026</span>
 
-## Aziz Pulatov
+### Aziz Pulatov {#aziz-pulatov}
 
 <div class="guest-role">Senior Software Engineer III at JPMorgan Chase</div>
 
