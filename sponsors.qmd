@@ -3,21 +3,205 @@ title: "Sponsors"
 format: html
 ---
 
-The event will not be possible without the support of our generous sponsors:
+```{=html}
+<style>
+:root {
+  --df-purple: #4E2A84;
+  --df-purple-dark: #3b1f63;
+  --df-purple-soft: rgba(78, 42, 132, 0.07);
+  --df-text: #2f2f35;
+  --df-muted: #6b7280;
+  --df-border: rgba(78, 42, 132, 0.14);
+  --df-shadow: 0 10px 24px rgba(46, 16, 84, 0.08);
+  --df-shadow-hover: 0 16px 36px rgba(46, 16, 84, 0.16);
+}
 
-1. ![](images/StatisticsDataScience-Logo-HorizPurple.png)
+.lead { font-size: 1.1rem; line-height: 1.65; color: var(--df-text); }
 
-2. ![](images/ASA.jpg){width=40%}
+/* ---------- Logo wall ---------- */
+.logo-wall {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+  margin: 1rem 0 2rem;
+}
+.logo-card {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 18px;
+  box-shadow: var(--df-shadow);
+  padding: 1.3rem 1.1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.logo-card:hover { transform: translateY(-4px); box-shadow: var(--df-shadow-hover); }
+.logo-box {
+  height: 110px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.8rem;
+}
+.logo-box img { max-height: 100%; max-width: 100%; object-fit: contain; }
+.logo-name {
+  border-top: 1px solid var(--df-border);
+  padding-top: 0.7rem;
+  width: 100%;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--df-text);
+  line-height: 1.35;
+}
 
-3. ![](images/uchicago.png){width=50%}
+/* ---------- Impact strip ---------- */
+.impact {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 20px;
+  padding: 1.4rem 1.5rem;
+  margin: 0.8rem 0 1.6rem;
+  box-shadow: var(--df-shadow);
+}
+.impact .title { font-weight: 800; font-size: 1.2rem; margin-bottom: 0.9rem; text-align: center; }
+.impact-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; text-align: center; }
+.impact-stats strong { display: block; font-size: 2rem; line-height: 1.1; font-weight: 800; }
+.impact-stats span { font-size: 0.86rem; opacity: 0.85; }
 
-**Sponsorship opportunities** mainly include:
+/* ---------- Opportunities ---------- */
+.opps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 0.8rem 0 1.8rem;
+}
+.opp {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-top: 5px solid var(--df-purple);
+  border-radius: 16px;
+  padding: 1.1rem 1.15rem;
+  box-shadow: var(--df-shadow);
+}
+.opp .icon {
+  width: 50px; height: 50px; border-radius: 14px;
+  background: var(--df-purple-soft);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 0.6rem;
+}
+.opp .head { font-weight: 800; font-size: 1.08rem; color: var(--df-text); margin-bottom: 0.3rem; }
+.opp .text { color: var(--df-muted); line-height: 1.55; font-size: 0.94rem; }
+.opp ul { margin: 0.3rem 0 0; padding-left: 1.1rem; color: var(--df-muted); font-size: 0.94rem; }
+.opp li { line-height: 1.5; margin-bottom: 0.2rem; }
 
-1. Financial contribution to support the event.
+/* ---------- Contact CTA ---------- */
+.cta {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  border: 2px solid var(--df-purple);
+  border-radius: 20px;
+  padding: 1.3rem 1.5rem;
+  background: var(--df-purple-soft);
+}
+.cta .icon { font-size: 2.6rem; line-height: 1; }
+.cta .body { flex: 1; min-width: 240px; line-height: 1.55; color: var(--df-text); }
+.cta .body b { display: block; font-size: 1.2rem; color: var(--df-purple); margin-bottom: 0.15rem; }
+.cta .email { font-family: monospace; font-size: 0.95rem; color: var(--df-muted); }
+.cta-btn {
+  display: inline-block;
+  background: var(--df-purple);
+  color: #fff !important;
+  font-weight: 800;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.cta-btn:hover { background: var(--df-purple-dark); }
 
-2. Food, prizes, t-shirts, and freebies distributed during the event.
+@media (max-width: 800px) {
+  .logo-wall, .opps { grid-template-columns: 1fr; }
+  .impact-stats { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
 
-3. Contributing as a judge of the data analysis competition / panel discussion member on *Careers in Data Science* / mentor to advise student teams during the 48-hour event.
+<p class="lead">
+  DataFest wouldn't be possible without the support of our generous sponsors. <strong>Thank you!</strong> 💜
+</p>
 
-**Please contact the DataFest Organizing Committee Chair, Krish (Arvind Krishna) at krish [AT] northwestern.edu if you are interested or have questions on ways to contribute to the event!**
+<div class="logo-wall">
+  <div class="logo-card">
+    <div class="logo-box"><img src="images/StatisticsDataScience-Logo-HorizPurple.png" alt="Northwestern Department of Statistics and Data Science"></div>
+    <div class="logo-name">Department of Statistics and Data Science, Northwestern University</div>
+  </div>
+  <div class="logo-card">
+    <div class="logo-box"><img src="images/ASA.jpg" alt="American Statistical Association"></div>
+    <div class="logo-name">American Statistical Association</div>
+  </div>
+  <div class="logo-card">
+    <div class="logo-box"><img src="images/uchicago.png" alt="University of Chicago"></div>
+    <div class="logo-name">University of Chicago</div>
+  </div>
+</div>
+```
 
+## Become a sponsor
+
+```{=html}
+<div class="impact">
+  <div class="title">Support the next generation of data scientists</div>
+  <div class="impact-stats">
+    <div><strong>50</strong><span>students in 2026</span></div>
+    <div><strong>14</strong><span>competing teams</span></div>
+    <div><strong>2</strong><span>universities</span></div>
+    <div><strong>48</strong><span>hours of analysis</span></div>
+  </div>
+</div>
+
+<p>Sponsorship opportunities mainly include:</p>
+
+<div class="opps">
+  <div class="opp">
+    <div class="icon">💰</div>
+    <div class="head">Financial support</div>
+    <div class="text">Make a financial contribution to help run the event, including food and prizes.</div>
+  </div>
+  <div class="opp">
+    <div class="icon">🎁</div>
+    <div class="head">In-kind support</div>
+    <div class="text">Provide items for participants during the event:</div>
+    <ul><li>Food</li><li>Prizes</li><li>T-shirts &amp; freebies</li></ul>
+  </div>
+  <div class="opp">
+    <div class="icon">🎤</div>
+    <div class="head">Share your expertise</div>
+    <div class="text">Get involved during the 48-hour event as a:</div>
+    <ul><li>Judge of the competition</li><li>Panelist on <em>Careers in Data Science</em></li><li>Mentor to student teams</li></ul>
+  </div>
+</div>
+
+<div class="cta">
+  <div class="icon">🤝</div>
+  <div class="body">
+    <b>Interested in sponsoring or contributing?</b>
+    Contact the DataFest Organizing Committee Chair, <strong>Krish (Arvind Krishna)</strong>, with any questions about ways to get involved.
+    <div class="email">krish [AT] northwestern.edu</div>
+  </div>
+  <a class="cta-btn" id="sponsorEmail" role="button">Email Krish →</a>
+</div>
+
+<script>
+  // Builds the email address on click so it isn't exposed to spam bots in the page source
+  document.getElementById('sponsorEmail').addEventListener('click', function () {
+    window.location.href = 'mailto:' + 'krish' + '@' + 'northwestern.edu' + '?subject=DataFest%202027%20sponsorship';
+  });
+</script>
+```
