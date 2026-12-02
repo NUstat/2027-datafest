@@ -3,7 +3,7 @@ title: "Welcome to DataFest 2027!"
 format: html
 ---
 
-![Participants, judges, and mentors at DataFest 2026](images\index.JPG)
+![Participants, judges, and mentors at DataFest 2026](images/index.JPG)
 
 Welcome to the official website of the annual **ASA DataFest** at Northwestern University! The event is hosted by the Department of Statistics and Data Science in collaborating with the ASA (American Statistical Association)
 
