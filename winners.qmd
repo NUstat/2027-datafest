@@ -1,62 +1,342 @@
 ---
 title: "Winners 🔥"
+format: html
 ---
 
-After 3.5 hours of team presentations and nearly an hour of thoughtful deliberation by the judges, **4 standout teams (out of 14) emerged as the winners** of DataFest 2026. Teams were evaluated on the quality of their recommendations, soundness of analysis, clarity of presentation, data visualization, use of external data, and overall creativity.
+```{=html}
+<style>
+:root {
+  --df-purple: #4E2A84;
+  --df-purple-dark: #3b1f63;
+  --df-purple-soft: rgba(78, 42, 132, 0.07);
+  --df-text: #2f2f35;
+  --df-muted: #6b7280;
+  --df-border: rgba(78, 42, 132, 0.14);
+  --df-shadow: 0 10px 24px rgba(46, 16, 84, 0.08);
+  --gold: #c99a06;     --gold-soft: #fff8e1;
+  --silver: #8a94a6;   --silver-soft: #f3f5f8;
+  --bronze: #b0672f;   --bronze-soft: #fbf1e9;
+  --pink: #d6336c;     --pink-soft: #fdeef4;
+}
 
-## 1. **First Place Award - Lakeside Data Center**{style="color:#4E2A84;"}
-*(Emmanuel)*
+/* ---------- Hero ---------- */
+.win-hero {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 85% 20%, rgba(255, 215, 0, 0.28), transparent 45%),
+              linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 22px;
+  padding: 2rem 1.8rem;
+  margin: 0.5rem 0 1.6rem;
+  box-shadow: var(--df-shadow);
+  text-align: center;
+}
+.win-hero .trophy { font-size: 3.4rem; line-height: 1; margin-bottom: 0.4rem; }
+.win-hero .kicker {
+  display: inline-block;
+  font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  margin-bottom: 0.7rem;
+}
+.win-hero .title { font-size: 2rem; font-weight: 800; line-height: 1.15; margin-bottom: 0.5rem; }
+.win-hero .sub { opacity: 0.92; max-width: 640px; margin: 0 auto 1.2rem; line-height: 1.6; font-size: 1.05rem; }
+.hero-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; }
+.hero-btn {
+  display: inline-block;
+  background: #ffd54a;
+  color: #3b1f63 !important;
+  font-weight: 800;
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+  transition: transform 0.15s ease;
+}
+.hero-btn:hover { transform: translateY(-2px); }
+.hero-btn.ghost { background: transparent; color: #fff !important; border: 1px solid rgba(255,255,255,0.6); }
+.confetti { position: absolute; font-size: 1.4rem; opacity: 0.55; }
 
-**Presentation title:** Patient Treatment Adherence Analysis
+/* ---------- Lessons ---------- */
+.lessons-intro { color: var(--df-text); line-height: 1.65; }
+.lessons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1rem 0 1.8rem;
+}
+.lesson {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-top: 5px solid var(--df-purple);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  box-shadow: var(--df-shadow);
+}
+.lesson .num {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--df-purple); color: #fff;
+  font-weight: 800; display: flex; align-items: center; justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.lesson .head { font-weight: 800; color: var(--df-text); margin-bottom: 0.25rem; }
+.lesson .text { font-size: 0.92rem; color: var(--df-muted); line-height: 1.5; }
 
-**Mentors:** Jeffrey Yuan & Moses Chan
+/* ---------- Podium ---------- */
+.podium {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  align-items: end;
+  gap: 0.8rem;
+  margin: 1.2rem 0 0.8rem;
+}
+.podium a { text-decoration: none !important; color: inherit !important; }
+.pod {
+  border-radius: 16px 16px 6px 6px;
+  text-align: center;
+  padding: 1rem 0.6rem;
+  color: #fff;
+  box-shadow: var(--df-shadow);
+  transition: transform 0.15s ease;
+}
+.pod:hover { transform: translateY(-3px); }
+.pod .medal { font-size: 2.4rem; line-height: 1; }
+.pod .place { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.9; margin-top: 0.3rem; }
+.pod .team { font-weight: 800; font-size: 1.1rem; line-height: 1.2; margin-top: 0.15rem; }
+.pod .rank { font-size: 3.2rem; font-weight: 900; line-height: 1; opacity: 0.28; margin-top: 0.5rem; }
+.pod.first  { background: linear-gradient(180deg, #e0b417, #b8860b); min-height: 190px; }
+.pod.second { background: linear-gradient(180deg, #a9b2c0, #7d8797); min-height: 150px; }
+.pod.third  { background: linear-gradient(180deg, #c98550, #9b5a2a); min-height: 125px; }
+.pod-pc {
+  display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+  background: var(--pink-soft);
+  border: 1px solid rgba(214, 51, 108, 0.25);
+  border-radius: 14px;
+  padding: 0.7rem 1rem;
+  margin-bottom: 1.8rem;
+  font-weight: 700;
+  color: var(--pink) !important;
+  text-decoration: none !important;
+}
 
-![](images/first.JPG){width=80%}
+/* ---------- Winner cards ---------- */
+.winner {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 20px;
+  box-shadow: var(--df-shadow);
+  overflow: hidden;
+  margin: 0.8rem 0 2rem;
+  scroll-margin-top: 90px;
+}
+.winner-head {
+  display: flex; align-items: center; gap: 0.9rem;
+  padding: 1rem 1.3rem;
+}
+.winner-head .medal { font-size: 2.6rem; line-height: 1; }
+.winner-head .award { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
+.winner-head .team { font-size: 1.55rem; font-weight: 800; color: var(--df-text); line-height: 1.15; }
+.winner.gold   .winner-head { background: var(--gold-soft); }
+.winner.gold   .award { color: var(--gold); }
+.winner.silver .winner-head { background: var(--silver-soft); }
+.winner.silver .award { color: var(--silver); }
+.winner.bronze .winner-head { background: var(--bronze-soft); }
+.winner.bronze .award { color: var(--bronze); }
+.winner.pc     .winner-head { background: var(--pink-soft); }
+.winner.pc     .award { color: var(--pink); }
 
+.winner-body { padding: 1.1rem 1.3rem 1.3rem; }
+.meta { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 0.8rem; font-size: 0.95rem; margin-bottom: 0.9rem; }
+.meta dt { font-weight: 800; color: var(--df-purple); }
+.meta dd { margin: 0; color: var(--df-text); }
+.members { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.members span {
+  background: var(--df-purple-soft);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.85rem; font-weight: 600;
+}
+.winner-photo { width: 100%; border-radius: 14px; display: block; margin: 0.3rem 0 1rem; }
+.highlights { margin: 0 0 1rem; padding-left: 1.2rem; }
+.highlights li { line-height: 1.6; margin-bottom: 0.45rem; }
+.why {
+  display: flex; gap: 0.7rem; align-items: flex-start;
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  line-height: 1.55;
+}
+.why .icon { font-size: 1.4rem; line-height: 1.2; }
+.why b { display: block; margin-bottom: 0.1rem; }
+.winner.gold   .why { background: var(--gold-soft);   border-left: 4px solid var(--gold); }
+.winner.silver .why { background: var(--silver-soft); border-left: 4px solid var(--silver); }
+.winner.bronze .why { background: var(--bronze-soft); border-left: 4px solid var(--bronze); }
+.winner.pc     .why { background: var(--pink-soft);   border-left: 4px solid var(--pink); }
 
-- Emmanuel **identified a very specific, consequential problem** inspired from his own life: fracture patients who make an initial visit but do not return for needed follow-up care. He made the clinical and financial stakes immediately clear.
-- He **moved from descriptive analysis to a practical decision tool**: a patient-classification and outreach-prioritization system that tells staff whom to contact, when to contact them, and why.
-- The analysis **connected actionable drivers**—especially geographic variation and MyChart activation—**to a concrete intervention**: targeted reminders, calls, and care coordination.
-- Emmanuel showed strong analytical maturity by **emphasizing interpretability**, patient-level prediction, class imbalance, regularization, and limitations in the available data, and answered judges questions convincingly
-- **Why it won:** It was the most **complete end-to-end solution**: a compelling problem, credible analysis, a usable prototype, solid answers to judges' questions, and a clear path from prediction to intervention and savings.
+/* ---------- Closing CTA ---------- */
+.closing {
+  text-align: center;
+  background: var(--df-purple-soft);
+  border-radius: 20px;
+  padding: 1.6rem 1.4rem;
+  margin: 1rem 0 0.5rem;
+}
+.closing .big { font-size: 1.5rem; font-weight: 800; color: var(--df-purple); margin-bottom: 0.35rem; }
+.closing .text { color: var(--df-muted); margin-bottom: 1rem; }
+.closing .hero-btn { background: var(--df-purple); color: #fff !important; }
 
+@media (max-width: 760px) {
+  .lessons { grid-template-columns: 1fr; }
+  .podium { grid-template-columns: 1fr; }
+  .pod.first, .pod.second, .pod.third { min-height: auto; }
+  .pod .rank { display: none; }
+  .win-hero .title { font-size: 1.6rem; }
+}
+</style>
 
-## 2. **Second Place Award - The Perfect Fit**{style="color:#4E2A84;"}
-*(Sophia, Hannah, Kay, Takeshi & Selina)*
+<div class="win-hero">
+  <span class="confetti" style="top:12%; left:6%;">🎉</span>
+  <span class="confetti" style="top:65%; left:10%;">✨</span>
+  <span class="confetti" style="top:18%; right:8%;">🎊</span>
+  <span class="confetti" style="bottom:12%; right:12%;">⭐</span>
+  <div class="trophy">🏆</div>
+  <div class="kicker">DataFest 2027</div>
+  <div class="title">Your team could be here next!</div>
+  <div class="sub">The DataFest 2027 winners will be crowned on Sunday, April 4. Until then, meet the champions of DataFest 2026, and learn how they approached the competition and what made their solutions stand out.</div>
+  <div class="hero-btns">
+    <a class="hero-btn" href="signup.html#participants">Register to compete →</a>
+    <a class="hero-btn ghost" href="#learn-from-the-2026-winners">See what it takes ↓</a>
+  </div>
+</div>
+```
 
-**Presentation title:** Understanding the Patient Journey for SVH
+## Learn from the 2026 winners
 
-**Mentors:** Isabel Knight & Shengbin Ye
+```{=html}
+<p class="lessons-intro">
+  After 3.5 hours of team presentations and nearly an hour of deliberation, the judges selected
+  <strong>4 winning teams out of 14</strong>. Teams were evaluated on the quality of their recommendations,
+  soundness of analysis, clarity of presentation, data visualization, use of external data, and overall creativity.
+  Here's what set the winners apart. Use it as inspiration for your own approach!
+</p>
 
-![](images/second.JPG){width=80%}
+<div class="lessons">
+  <div class="lesson">
+    <div class="num">1</div>
+    <div class="head">Pick a focused, meaningful problem</div>
+    <div class="text">Every winner zeroed in on one specific, consequential question rather than trying to analyze everything.</div>
+  </div>
+  <div class="lesson">
+    <div class="num">2</div>
+    <div class="head">Make it sound, interpretable &amp; actionable</div>
+    <div class="text">Their analyses were technically solid and easy to explain, and they led to concrete recommendations someone could act on.</div>
+  </div>
+  <div class="lesson">
+    <div class="num">3</div>
+    <div class="head">Defend your choices</div>
+    <div class="text">They explained their methods, findings, and limitations clearly and answered the judges' questions with confidence.</div>
+  </div>
+</div>
+```
 
-- The team identified a specific problem - geographic inequity **gave the analysis a memorable human frame through Emre's story ** making geographic inequity and long travel burdens feel tangible rather than abstract.
-- Their **recommendations were practically actionable** and data driven: new clinics or partnerships, improved digital scheduling, community access hubs, and a real-time journey dashboard.
-- The **deck was especially polished visually**, using maps, care-journey diagrams, and a clear narrative arc from patient problem to solution.
-- **Why it won:** It combined a **strong equity-centered story** with visually effective analysis and thoughtful, **practically implementable recommendations** that could improve access in both rural and underserved areas.
+## DataFest 2026 Winners
 
-## 3. **Third Place Award - The Monsters**{style="color:#4E2A84;"}
-*(Joonsung, Colin, Jet & Dylan)*
+```{=html}
+<div class="podium">
+  <a href="#second-place"><div class="pod second"><div class="medal">🥈</div><div class="place">2nd Place</div><div class="team">The Perfect Fit</div><div class="rank">2</div></div></a>
+  <a href="#first-place"><div class="pod first"><div class="medal">🥇</div><div class="place">1st Place</div><div class="team">Lakeside Data Center</div><div class="rank">1</div></div></a>
+  <a href="#third-place"><div class="pod third"><div class="medal">🥉</div><div class="place">3rd Place</div><div class="team">The Monsters</div><div class="rank">3</div></div></a>
+</div>
+<a class="pod-pc" href="#peoples-choice">⭐ People's Choice Award: <span style="color:var(--df-text)">Byte Me</span></a>
 
-**Presentation title:** Predicting Patient Journeys to Optimize Hospital Resources
+<!-- ===== 1st ===== -->
+<div class="winner gold" id="first-place">
+  <div class="winner-head">
+    <div class="medal">🥇</div>
+    <div><div class="award">First Place</div><div class="team">Lakeside Data Center</div></div>
+  </div>
+  <div class="winner-body">
+    <dl class="meta">
+      <dt>Project</dt><dd>Patient Treatment Adherence Analysis</dd>
+      <dt>Team</dt><dd><div class="members"><span>Emmanuel</span></div></dd>
+      <dt>Mentors</dt><dd>Jeffrey Yuan &amp; Moses Chan</dd>
+    </dl>
+    <img class="winner-photo" src="images/first.JPG" alt="Lakeside Data Center, first place">
+    <ul class="highlights">
+      <li>Emmanuel <strong>identified a very specific, consequential problem</strong> inspired by his own life: fracture patients who make an initial visit but don't return for needed follow-up care. He made the clinical and financial stakes immediately clear.</li>
+      <li>He <strong>moved from descriptive analysis to a practical decision tool</strong>: a patient-classification and outreach-prioritization system that tells staff whom to contact, when, and why.</li>
+      <li>The analysis <strong>connected actionable drivers</strong>, especially geographic variation and MyChart activation, <strong>to a concrete intervention</strong>: targeted reminders, calls, and care coordination.</li>
+      <li>He showed strong analytical maturity by <strong>emphasizing interpretability</strong>, patient-level prediction, class imbalance, regularization, and the limitations of the available data, and answered the judges' questions convincingly.</li>
+    </ul>
+    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>It was the most <strong>complete end-to-end solution</strong>: a compelling problem, credible analysis, a usable prototype, solid answers to the judges' questions, and a clear path from prediction to intervention and savings.</div></div>
+  </div>
+</div>
 
-**Mentors:** Sutter Augur & Karthik Prabhu
+<!-- ===== 2nd ===== -->
+<div class="winner silver" id="second-place">
+  <div class="winner-head">
+    <div class="medal">🥈</div>
+    <div><div class="award">Second Place</div><div class="team">The Perfect Fit</div></div>
+  </div>
+  <div class="winner-body">
+    <dl class="meta">
+      <dt>Project</dt><dd>Understanding the Patient Journey for SVH</dd>
+      <dt>Team</dt><dd><div class="members"><span>Sophia</span><span>Hannah</span><span>Kay</span><span>Takeshi</span><span>Selina</span></div></dd>
+      <dt>Mentors</dt><dd>Isabel Knight &amp; Shengbin Ye</dd>
+    </dl>
+    <img class="winner-photo" src="images/second.JPG" alt="The Perfect Fit, second place">
+    <ul class="highlights">
+      <li>The team focused on a specific problem, geographic inequity, and <strong>gave it a memorable human frame through Emre's story</strong>, making long travel burdens feel tangible rather than abstract.</li>
+      <li>Their <strong>recommendations were practical and data-driven</strong>: new clinics or partnerships, improved digital scheduling, community access hubs, and a real-time journey dashboard.</li>
+      <li>The <strong>deck was especially polished visually</strong>, using maps, care-journey diagrams, and a clear narrative arc from patient problem to solution.</li>
+    </ul>
+    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>It combined a <strong>strong equity-centered story</strong> with visually effective analysis and thoughtful, <strong>practically implementable recommendations</strong> that could improve access in rural and underserved areas.</div></div>
+  </div>
+</div>
 
-![](images/third.JPG){width=80%}
+<!-- ===== 3rd ===== -->
+<div class="winner bronze" id="third-place">
+  <div class="winner-head">
+    <div class="medal">🥉</div>
+    <div><div class="award">Third Place</div><div class="team">The Monsters</div></div>
+  </div>
+  <div class="winner-body">
+    <dl class="meta">
+      <dt>Project</dt><dd>Predicting Patient Journeys to Optimize Hospital Resources</dd>
+      <dt>Team</dt><dd><div class="members"><span>Joonsung</span><span>Colin</span><span>Jet</span><span>Dylan</span></div></dd>
+      <dt>Mentors</dt><dd>Sutter Augur &amp; Karthik Prabhu</dd>
+    </dl>
+    <img class="winner-photo" src="images/third.JPG" alt="The Monsters, third place">
+    <ul class="highlights">
+      <li>The team introduced a distinctive and <strong>technically strong idea</strong>: a two-step Markov-chain model that forecasts what is likely to happen next in a patient's care pathway.</li>
+      <li>They <strong>translated the model into concrete operational findings</strong>, such as predicting ED-return risk, anticipating imaging bottlenecks, and forecasting rehab and skilled-nursing demand several days ahead.</li>
+      <li>They connected care-path fragmentation to hospital finances, using <strong>external payment benchmarks</strong> to show how avoidable repeat encounters create excess costs.</li>
+      <li>Their <strong>recommendations were highly implementable</strong>: better advance staffing, earlier bed planning, targeted care coordination, and a phased rollout using existing EHR data.</li>
+    </ul>
+    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>It stood out for combining an original, <strong>interpretable modeling approach with highly specific operational decisions</strong> that hospital managers could act on quickly.</div></div>
+  </div>
+</div>
 
-- The team introduced a distinctive and **technically strong idea**: a two-step Markov-chain model that forecasts what is likely to happen next in a patient’s care pathway.
-- They **translated the model into concrete operational findings**—for example, predicting ED-return risk, anticipating imaging bottlenecks, and forecasting rehab and skilled-nursing demand several days ahead.
-- They connected care-path fragmentation to hospital finances, using external payment benchmarks to show how avoidable repeat encounters can create excess costs.
-- Their **recommendations were highly implementable**: better advance staffing, earlier bed planning, targeted care coordination, and a phased rollout using existing EHR data.
-- **Why it won:** It stood out for combining an original, **interpretable modeling approach with highly specific operational decisions** that hospital managers could act on quickly.
+<!-- ===== People's choice ===== -->
+<div class="winner pc" id="peoples-choice">
+  <div class="winner-head">
+    <div class="medal">⭐</div>
+    <div><div class="award">People's Choice Award</div><div class="team">Byte Me</div></div>
+  </div>
+  <div class="winner-body">
+    <dl class="meta">
+      <dt>Team</dt><dd><div class="members"><span>Fiona</span><span>Ashley</span><span>Zara</span><span>Samuel</span><span>Benjamin</span></div></dd>
+      <dt>Mentors</dt><dd>Cara Chang &amp; Karthik Prabhu</dd>
+    </dl>
+    <img class="winner-photo" src="images/ppl2.JPG" alt="Byte Me, People's Choice Award">
+    <div class="why"><div class="icon">🎶</div><div><b>Why the crowd loved them</b>Byte Me was the most enthusiastic team at DataFest. They <strong>printed and wore their own team T-shirts</strong> and introduced themselves with a musical backdrop. Their energy, positivity, and sense of fun resonated with the audience, and the award recognized both the quality of their work and the memorable way they brought the DataFest spirit to life.</div></div>
+  </div>
+</div>
 
-**What made the three winning teams stand out** was their ability to: (1) identify a focused and meaningful problem, (2) develop technically sound, interpretable analyses that led to practical, actionable recommendations, and (3) defend their methods, findings, and choices thoughtfully in response to the judges’ questions.
-
-## 4, **People's Choice Award - Byte Me**{style="color:#4E2A84;"}
-*(Fiona, Ashley, Zara, Samuel, & Benjamin)*
-
-**Mentor:** Cara Chang & Karthik Prabhu
-
-![](images/ppl2.JPG){width=80%}
-
-Byte Me stood out as the most enthusiastic team at DataFest. They even **printed and wore their own team T-shirts**, and introduced themselves with a musical backgdrop. Their energy, positivity, and sense of fun resonated strongly with the audience. Their award reflected not only the quality of their work, but also the memorable and engaging way they brought the DataFest spirit to life.
+<div class="closing">
+  <div class="big">Will your team be on this page in 2027? 🚀</div>
+  <div class="text">Grab your teammates, pick a focused problem, and bring your best ideas to DataFest 2027.</div>
+  <a class="hero-btn" href="signup.html#participants">Register to compete →</a>
+</div>
+```
