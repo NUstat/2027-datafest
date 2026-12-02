@@ -3,85 +3,312 @@ title: "FAQs"
 format: html
 ---
 
-## How do I sign up?
+```{=html}
+<style>
+:root {
+  --df-purple: #4E2A84;
+  --df-purple-dark: #3b1f63;
+  --df-purple-soft: rgba(78, 42, 132, 0.07);
+  --df-text: #2f2f35;
+  --df-muted: #6b7280;
+  --df-border: rgba(78, 42, 132, 0.14);
+  --df-shadow: 0 10px 24px rgba(46, 16, 84, 0.08);
+}
 
-Register on the [sign-up](https://nustat.github.io/2026-datafest/signup.html) page.
+/* ---------- Search ---------- */
+.faq-search-wrap {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  border-radius: 18px;
+  padding: 1.3rem 1.4rem;
+  margin: 0.5rem 0 1rem;
+  box-shadow: var(--df-shadow);
+  color: #fff;
+}
+.faq-search-wrap .title { font-size: 1.25rem; font-weight: 800; margin-bottom: 0.6rem; }
+.faq-search {
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.1rem 0.7rem 2.6rem;
+  font-size: 1rem;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 0.95rem center;
+  color: var(--df-text);
+  outline: none;
+}
+.faq-search:focus { box-shadow: 0 0 0 3px rgba(255, 213, 74, 0.7); }
+.no-results { display: none; color: var(--df-muted); font-style: italic; margin: 1rem 0; }
 
-## What do I bring to DataFest?
+/* ---------- Quick links ---------- */
+.quick-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  margin: 0 0 1.6rem;
+}
+.quick-links a {
+  display: flex; align-items: center; gap: 0.6rem;
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 14px;
+  padding: 0.75rem 0.95rem;
+  box-shadow: var(--df-shadow);
+  text-decoration: none !important;
+  color: var(--df-text) !important;
+  font-weight: 700;
+  transition: transform 0.15s ease;
+}
+.quick-links a:hover { transform: translateY(-2px); }
+.quick-links .icon { font-size: 1.4rem; }
 
-Please bring a laptop, charger and refillable water bottle.
+/* ---------- Accordion ---------- */
+.faq-group { margin: 0.6rem 0 1.6rem; display: grid; gap: 0.6rem; }
+.faq {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(46, 16, 84, 0.05);
+  overflow: hidden;
+}
+.faq summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.9rem 1.1rem;
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--df-text);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary .q {
+  flex: 0 0 auto;
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--df-purple-soft);
+  color: var(--df-purple);
+  font-weight: 800; font-size: 0.85rem;
+  display: flex; align-items: center; justify-content: center;
+}
+.faq summary::after {
+  content: "+";
+  margin-left: auto;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--df-purple);
+  transition: transform 0.2s ease;
+}
+.faq[open] summary::after { transform: rotate(45deg); }
+.faq[open] { border-color: rgba(78, 42, 132, 0.3); }
+.faq[open] summary { background: var(--df-purple-soft); }
+.faq .a {
+  padding: 0.85rem 1.1rem 1rem 3.35rem;
+  line-height: 1.65;
+  color: var(--df-text);
+}
+.faq .a a { color: var(--df-purple); font-weight: 600; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+.pill {
+  background: var(--df-purple-soft);
+  color: var(--df-purple);
+  font-weight: 700;
+  font-size: 0.86rem;
+  border-radius: 999px;
+  padding: 0.22rem 0.7rem;
+}
 
-## Is there a registration fee?
+/* ---------- Resources ---------- */
+.res-intro { color: var(--df-muted); margin-top: -0.3rem; }
+.res-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 0.8rem 0 1.5rem;
+}
+.res-card {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-top: 5px solid var(--df-purple);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  box-shadow: var(--df-shadow);
+}
+.res-card .icon { font-size: 1.7rem; line-height: 1; }
+.res-card .head { font-weight: 800; font-size: 1.05rem; color: var(--df-text); margin: 0.45rem 0 0.6rem; }
+.res-card .sub { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--df-muted); margin: 0.6rem 0 0.3rem; }
+.res-link {
+  display: block;
+  padding: 0.45rem 0.65rem;
+  margin-bottom: 0.35rem;
+  border-radius: 10px;
+  background: var(--df-purple-soft);
+  color: var(--df-purple) !important;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none !important;
+  transition: background 0.15s ease;
+}
+.res-link:hover { background: rgba(78, 42, 132, 0.14); }
+.res-link::after { content: " ↗"; font-size: 0.8rem; opacity: 0.7; }
 
-No, there is no registration fee. However note that the event takes significant resources to run. So, if you sign up, we expect that you will show up! If your plans change, let us know as soon as possible so we can make your spot available to someone else.
+.contact-box {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--df-purple-soft);
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  margin-top: 0.5rem;
+}
+.contact-box .icon { font-size: 1.8rem; }
+.contact-box a { color: var(--df-purple); font-weight: 700; }
 
-## Who is eligible to compete?
+@media (max-width: 800px) {
+  .quick-links, .res-grid { grid-template-columns: 1fr; }
+  .faq .a { padding-left: 1.1rem; }
+}
+</style>
 
-All undergraduate students at Northwestern University and University of Chicago are eligible.
+<div class="faq-search-wrap">
+  <div class="title">❓ Got a question? We've got answers.</div>
+  <input class="faq-search" id="faqSearch" type="search" placeholder="Search the FAQs, e.g. team size, prizes, laptop…" aria-label="Search FAQs">
+</div>
 
-## What about PhD and Masters students?
+<div class="quick-links">
+  <a href="signup.html"><span class="icon">📝</span> Sign up</a>
+  <a href="schedule.html"><span class="icon">📅</span> Schedule</a>
+  <a href="coc.html"><span class="icon">📜</span> Rules &amp; Code of Conduct</a>
+</div>
 
-We would like to have Ph.D. and Masters students from both Northwestern and University of Chicago be involved as mentors during the event.
+<p class="no-results" id="noResults">No questions match your search. Try another word, or email us at nudatafest@gmail.com.</p>
+```
 
-## How large are the teams?
+## Getting started
 
-Teams can be made up of 2 - 5 students.
+```{=html}
+<div class="faq-group">
+  <details class="faq"><summary><span class="q">Q</span>How do I sign up?</summary>
+    <div class="a">Register on the <a href="signup.html">Sign Up</a> page.</div></details>
 
-## Do I have to compete in a team?
+  <details class="faq"><summary><span class="q">Q</span>Is there a registration fee?</summary>
+    <div class="a"><strong>No, registration is free!</strong> However, the event takes significant resources to run, so if you sign up, we expect you to show up. If your plans change, let us know as soon as possible so we can give your spot to someone else.</div></details>
 
-Yes, but if you don’t have a team in mind, select the “Looking for team” registration on the [Sign Up](https://nustat.github.io/2026-datafest/signup.html) page and we’ll match you with others looking for teammates.
+  <details class="faq"><summary><span class="q">Q</span>Who is eligible to compete?</summary>
+    <div class="a">All <strong>undergraduate students</strong> at Northwestern University and the University of Chicago are eligible.</div></details>
 
-## What do I need to compete?
+  <details class="faq"><summary><span class="q">Q</span>What about PhD and Master's students?</summary>
+    <div class="a">We'd love for PhD and Master's students from Northwestern and the University of Chicago to get involved as <strong>mentors</strong> during the event. Sign up on the <a href="signup.html#mentors">Sign Up</a> page.</div></details>
 
-All you need is a laptop with tools for data analysis *(there is no limitation on which software you use)* and enthusiasm for data.
+  <details class="faq"><summary><span class="q">Q</span>What do I bring to DataFest?</summary>
+    <div class="a">
+      <div class="pill-row"><span class="pill">💻 Laptop</span><span class="pill">🔌 Charger</span><span class="pill">💧 Refillable water bottle</span></div>
+    </div></details>
+</div>
+```
 
-## What are the rules of the competition?
+## Teams
 
-Check the [rules](https://nustat.github.io/2026-datafest/coc.html) tab.
+```{=html}
+<div class="faq-group">
+  <details class="faq"><summary><span class="q">Q</span>How large are the teams?</summary>
+    <div class="a">Teams can be made up of <strong>2–5 students</strong>.</div></details>
 
-## How do I submit my analysis?
+  <details class="faq"><summary><span class="q">Q</span>Do I have to compete in a team?</summary>
+    <div class="a">Yes. But if you don't have a team in mind, select the <strong>"Looking for team"</strong> option on the <a href="signup.html#participants">Sign Up</a> page and we'll match you with others looking for teammates.</div></details>
+</div>
+```
 
-Once the registration window closes, participants will receive an email with a link to the project submission form.
+## The competition
 
-## Where can I get help during the competition?
+```{=html}
+<div class="faq-group">
+  <details class="faq"><summary><span class="q">Q</span>What do I need to compete?</summary>
+    <div class="a">All you need is a laptop with tools for data analysis (<em>you can use any software you like</em>) and enthusiasm for data!</div></details>
 
-Mentors will be available in-person at venues of both Northwestern and University of Chicago on Saturday *(at times to be announced)* to answer questions.
+  <details class="faq"><summary><span class="q">Q</span>What are the rules of the competition?</summary>
+    <div class="a">See the <a href="coc.html">Rules &amp; Code of Conduct</a> page.</div></details>
 
-## What can I win?
+  <details class="faq"><summary><span class="q">Q</span>How do I submit my analysis?</summary>
+    <div class="a">Once the registration window closes, participants will receive an email with a link to the project submission form.</div></details>
 
-Winning teams will be awarded the ASA Student Membership along with other prizes.
+  <details class="faq"><summary><span class="q">Q</span>Where can I get help during the competition?</summary>
+    <div class="a">Mentors will be available in person at both the Northwestern and University of Chicago venues on <strong>Saturday</strong> (at times to be announced) to answer your questions.</div></details>
+</div>
+```
 
-## How many prizes are there?
+## Prizes
 
-There are four prizes - First, Second, Third, and People's Choice Award!
+```{=html}
+<div class="faq-group">
+  <details class="faq"><summary><span class="q">Q</span>How many prizes are there?</summary>
+    <div class="a">There are four prizes:
+      <div class="pill-row"><span class="pill">🥇 First</span><span class="pill">🥈 Second</span><span class="pill">🥉 Third</span><span class="pill">⭐ People's Choice</span></div>
+    </div></details>
 
-## Where else is ASA DataFest happening?
+  <details class="faq"><summary><span class="q">Q</span>What can I win?</summary>
+    <div class="a">Winning teams receive an <strong>ASA student membership</strong> along with other prizes.</div></details>
 
-ASA DataFest is happening in several top universities around the world! See the list of all [participating institutions](https://ww2.amstat.org/education/datafest/participants.cfm).
+  <details class="faq"><summary><span class="q">Q</span>Where else is ASA DataFest happening?</summary>
+    <div class="a">ASA DataFest is held at universities around the world! See the full list of <a href="https://ww2.amstat.org/education/datafest/participants.cfm" target="_blank">participating institutions</a>.</div></details>
+</div>
+```
 
-## Are there any online resources that could be useful?
+## Helpful resources
 
-Yes, you may find the following resources useful:
+```{=html}
+<p class="res-intro">Brush up on your skills before the event with these free resources.</p>
 
-### Data wrangling and visualization
+<div class="res-grid">
+  <div class="res-card">
+    <div class="icon">🧹</div>
+    <div class="head">Data wrangling &amp; visualization</div>
+    <a class="res-link" href="https://nustat.github.io/DataScience_Intro_python/" target="_blank">Data wrangling with Python</a>
+    <a class="res-link" href="https://r4ds.had.co.nz/" target="_blank">Data wrangling with R (R4DS)</a>
+    <a class="res-link" href="https://ggplot2-book.org/" target="_blank">Data visualization with R (ggplot2)</a>
+  </div>
 
-* Data wrangling with Python: [https://nustat.github.io/DataScience_Intro_python/](https://nustat.github.io/DataScience_Intro_python/)
+  <div class="res-card">
+    <div class="icon">📊</div>
+    <div class="head">Interactive dashboards</div>
+    <div class="sub">Shiny</div>
+    <a class="res-link" href="https://docs.rstudio.com/shinyapps.io/getting-started.html" target="_blank">Deploy on shinyapps.io</a>
+    <a class="res-link" href="https://shiny.rstudio.com/tutorial/" target="_blank">Shiny tutorials</a>
+    <div class="sub">Tableau</div>
+    <a class="res-link" href="https://public.tableau.com/en-us/s" target="_blank">Tableau Public</a>
+    <a class="res-link" href="https://www.tableau.com/academic" target="_blank">Free student license (Desktop)</a>
+  </div>
 
-* Data wrangling with R: [https://r4ds.had.co.nz/](https://r4ds.had.co.nz/)
+  <div class="res-card">
+    <div class="icon">🔀</div>
+    <div class="head">Version control &amp; collaboration</div>
+    <a class="res-link" href="https://www.github.com" target="_blank">GitHub</a>
+    <a class="res-link" href="https://happygitwithr.com/" target="_blank">Happy Git with R</a>
+  </div>
+</div>
 
-* Data visualization with R: [https://ggplot2-book.org/](https://ggplot2-book.org/)
+<div class="contact-box">
+  <div class="icon">✉️</div>
+  <div>Still have a question? Email us at <a href="mailto:nudatafest@gmail.com">nudatafest@gmail.com</a>.</div>
+</div>
 
-### Interactive dashboard:
-* Shiny
-  + Deploy Shiny app on shinyapps.io: [https://docs.rstudio.com/shinyapps.io/getting-started.html](https://docs.rstudio.com/shinyapps.io/getting-started.html)
-  + Shiny tutorials: [https://shiny.rstudio.com/tutorial/](https://shiny.rstudio.com/tutorial/)
-
-* Tableau:
-  + Tableau Public: [https://public.tableau.com/en-us/s](https://public.tableau.com/en-us/s)
-  + Tableau Desktop - free student license: [https://www.tableau.com/academic](https://www.tableau.com/academic)
-  
-### Code repository, version control, and collaboration
-
-* GitHub: [https://www.github.com](https://www.github.com)
-
-* Happy Git with R: [https://happygitwithr.com/](https://happygitwithr.com/)
+<script>
+(function () {
+  const input = document.getElementById('faqSearch');
+  if (!input) return;
+  input.addEventListener('input', function () {
+    const q = this.value.trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll('.faq-group').forEach(function (group) {
+      let groupShown = 0;
+      group.querySelectorAll('.faq').forEach(function (item) {
+        const match = !q || item.textContent.toLowerCase().includes(q);
+        item.style.display = match ? '' : 'none';
+        if (q) item.open = match;
+        if (match) { groupShown++; shown++; }
+      });
+      // hide the section heading above an empty group
+      const heading = group.closest('section') ? group.closest('section').querySelector('h2') : null;
+      if (heading) heading.style.display = groupShown ? '' : 'none';
+      group.style.display = groupShown ? '' : 'none';
+    });
+    if (!q) document.querySelectorAll('.faq').forEach(function (i) { i.open = false; });
+    document.getElementById('noResults').style.display = shown ? 'none' : 'block';
+  });
+})();
+</script>
+```
