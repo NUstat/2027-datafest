@@ -206,7 +206,7 @@ format: html
 ```{=html}
 <div class="faq-group">
   <details class="faq"><summary><span class="q">Q</span>How large are the teams?</summary>
-    <div class="a">Teams can be made up of <strong>2–5 students</strong>.</div></details>
+    <div class="a">Teams can be made up of <strong>3–5 students</strong>.</div></details>
 
   <details class="faq"><summary><span class="q">Q</span>Do I have to compete in a team?</summary>
     <div class="a">Yes. But if you don't have a team in mind, select the <strong>"Looking for team"</strong> option on the <a href="signup.html#participants">Sign Up</a> page and we'll match you with others looking for teammates.</div></details>
@@ -227,7 +227,7 @@ format: html
     <div class="a">Once the registration window closes, participants will receive an email with a link to the project submission form.</div></details>
 
   <details class="faq"><summary><span class="q">Q</span>Where can I get help during the competition?</summary>
-    <div class="a">Mentors will be available in person at both the Northwestern and University of Chicago venues on <strong>Saturday</strong> (at times to be announced) to answer your questions.</div></details>
+    <div class="a">Mentors will be available in person on the <strong>Northwestern campus on all three days</strong> of the event to answer your questions.</div></details>
 </div>
 ```
 
@@ -236,12 +236,12 @@ format: html
 ```{=html}
 <div class="faq-group">
   <details class="faq"><summary><span class="q">Q</span>How many prizes are there?</summary>
-    <div class="a">There are four prizes:
+    <div class="a">There are four cash prizes:
       <div class="pill-row"><span class="pill">🥇 First</span><span class="pill">🥈 Second</span><span class="pill">🥉 Third</span><span class="pill">⭐ People's Choice</span></div>
     </div></details>
 
   <details class="faq"><summary><span class="q">Q</span>What can I win?</summary>
-    <div class="a">Winning teams receive an <strong>ASA student membership</strong> along with other prizes.</div></details>
+    <div class="a">Winning teams receive <strong>💰 cash prizes</strong> and an <strong>ASA student membership</strong>. Prize amounts will be announced closer to the event.</div></details>
 
   <details class="faq"><summary><span class="q">Q</span>Where else is ASA DataFest happening?</summary>
     <div class="a">ASA DataFest is held at universities around the world! See the full list of <a href="https://ww2.amstat.org/education/datafest/participants.cfm" target="_blank">participating institutions</a>.</div></details>
