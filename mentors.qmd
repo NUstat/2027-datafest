@@ -1,4 +1,5 @@
 ---
+title: "Meet Our Mentors"
 format:
   html:
     toc: true
@@ -7,8 +8,6 @@ format:
 ---
 
 <div id="top"></div>
-
-Meet our talented team mentors! They will be mentoring the competing teams.
 
 <style>
 :root {
@@ -297,10 +296,78 @@ Meet our talented team mentors! They will be mentoring the competing teams.
     font-size: 1.45rem;
   }
 }
+/* ---------- Intro banner ---------- */
+.mentor-hero {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 18px;
+  padding: 1.3rem 1.5rem;
+  margin: 0.5rem 0 1.5rem;
+  box-shadow: var(--df-shadow);
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+.mentor-hero .icon { font-size: 2.2rem; line-height: 1; }
+.mentor-hero .title { font-size: 1.25rem; font-weight: 800; margin-bottom: 0.2rem; }
+.mentor-hero .sub { opacity: 0.9; line-height: 1.5; }
+
+.section-kicker {
+  font-size: 0.95rem;
+  color: var(--df-muted);
+  margin-top: -0.3rem;
+}
+
+/* ---------- Coming soon ---------- */
+.coming-soon-card {
+  border: 2px dashed rgba(78, 42, 132, 0.28);
+  border-radius: 18px;
+  background: rgba(78, 42, 132, 0.03);
+  padding: 1.4rem 1.5rem 1.5rem;
+  margin: 1rem 0 2rem;
+  text-align: center;
+}
+.placeholder-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+.placeholder-avatar {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: rgba(78, 42, 132, 0.10);
+  color: var(--df-purple);
+  font-size: 1.6rem;
+  font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+.coming-soon-title { font-size: 1.3rem; font-weight: 800; color: var(--df-text); margin-bottom: 0.35rem; }
+.coming-soon-text { color: var(--df-muted); line-height: 1.6; max-width: 560px; margin: 0 auto 1rem; }
+.mentor-cta {
+  display: inline-block;
+  background: var(--df-purple);
+  color: #fff !important;
+  font-weight: 800;
+  padding: 0.6rem 1.35rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+  transition: background 0.15s ease;
+}
+.mentor-cta:hover { background: var(--df-purple-dark); }
 </style>
+
+<div class="mentor-hero">
+  <div class="icon">🧭</div>
+  <div>
+    <div class="title">Expert guidance, all weekend long</div>
+    <div class="sub">Our mentors (faculty, graduate students, and industry professionals) advise the competing teams throughout DataFest, from shaping a strategy on Friday to polishing presentations on Sunday.</div>
+  </div>
+</div>
 
 ## Super Mentors
 
+<p class="section-kicker">Click a card to read the full profile.</p>
 <div class="mentor-grid">
 
 <a class="mentor-tile super" href="#moses-chan-profile">
@@ -339,91 +406,19 @@ Meet our talented team mentors! They will be mentoring the competing teams.
 
 ## Mentors
 
-<div class="mentor-grid">
-
-<a class="mentor-tile" href="#harvey-wang-profile">
-  <img src="images/harvey.png" alt="Harvey Wang">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Harvey Wang</span>
-    <span class="mentor-tile-title">Corporate Strategy and Development Analyst, Molex</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#jeffrey-yuan-profile">
-  <img src="images/jeffrey.jpg" alt="Jeffrey Yuan">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Jeffrey Yuan</span>
-    <span class="mentor-tile-title">Fourth-year BS/MS Student, Statistics and Data Science, Northwestern University</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#jake-miller-profile">
-  <img src="images/jake.jpg" alt="Jake Miller">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Jake Miller</span>
-    <span class="mentor-tile-title">Data Science Senior, Northwestern University</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#kyle-williams-profile">
-  <img src="images/kyle.jpg" alt="Kyle Williams">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Kyle Williams</span>
-    <span class="mentor-tile-title">Software Engineer, Lakeview Investment Group</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#harrison-gillespie-profile">
-  <img src="images/harrison.jpg" alt="Harrison Gillespie">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Harrison Gillespie</span>
-    <span class="mentor-tile-title">MS student, CS, Northwestern University</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#isabel-knight-profile">
-  <img src="images/isabel.jpg" alt="Isabel Knight">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Isabel Knight</span>
-    <span class="mentor-tile-title">Associate, Forensic Data and Analytics at Ankura</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#aryaman-chawla-profile">
-  <img src="images/aryaman.jpeg" alt="Aryaman Chawla">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Aryaman Chawla</span>
-    <span class="mentor-tile-title">MS student, CS, Northwestern University</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#raman-khurana-profile">
-  <img src="images/raman.jpg" alt="Raman Khurana">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Raman Khurana</span>
-    <span class="mentor-tile-title">LLM/ML researcher, NU</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#david-gormley-profile">
-  <img src="images/david.jpg" alt="David Gormley">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">David Gormley</span>
-    <span class="mentor-tile-title">NLP research student, Stanford</span>
-  </span>
-</a>
-
-<a class="mentor-tile" href="#sutter-augur-profile">
-  <img src="images/sutter.jpg" alt="Sutter Augur">
-  <span class="mentor-tile-body">
-    <span class="mentor-tile-name">Sutter Augur</span>
-    <span class="mentor-tile-title">BS-MS student, DS & Stats, Northwestern</span>
-  </span>
-</a>
-
+<div class="coming-soon-card">
+  <div class="placeholder-row">
+    <div class="placeholder-avatar">?</div>
+    <div class="placeholder-avatar">?</div>
+    <div class="placeholder-avatar">?</div>
+    <div class="placeholder-avatar">?</div>
+  </div>
+  <div class="coming-soon-title">Mentors will be announced soon!</div>
+  <div class="coming-soon-text">We're putting together a team of graduate students and industry professionals to mentor DataFest 2027 teams. Check back here for updates.</div>
+  <a class="mentor-cta" href="signup.html#mentors">Interested in mentoring? Sign up →</a>
 </div>
 
-## Full Profiles {.section-gap}
+## Super Mentor Profiles {.section-gap}
 
 ### {#moses-chan-profile .toc-super}
 
@@ -586,421 +581,6 @@ Karthik currently works as an Associate in fraud analytics at Avant where he is 
 Karthik is an AI enthusiast and enjoys keeping up with breakthroughs in foundational models. He has worked on topics ranging from Bayesian inference, image processing, time-series analysis, anomaly detection, and generative AI.
 
 **Mentorship Style:** Karthik encourages curiosity-driven learning and is passionate about helping others grow in their data science and machine learning journey. He asks questions to help the mentees think through the problems and build confidence in their problem-solving skills.
-
-</div>
-</details>
-:::
-
-### {#harvey-wang-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Harvey Wang
-:::
-
-::: {.profile-photo .right}
-![](images/harvey.png){alt="Harvey Wang"}
-:::
-
-::: {.profile-role}
-Corporate Strategy and Development Analyst, Molex
-:::
-
-Harvey is a recent graduate of Northwestern with majors in Data Science and Economics and a minor in Comparative Literature. He builds internal data tools and designs go-to-market strategies for AI-driven data center infrastructure.
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-He has also participated in a Northwestern ML research team where he trained neural networks to classify ocular cancer. Additionally, Harvey has worked with Chicagoland nonprofits to manage large-scale donor data and identify high-impact retention tactics. He is experienced in data structures, statistical modeling, and market sizing. Harvey is passionate about discussing ML concepts and helping teams bridge the gap between technical analysis and executive-level strategy.
-
-**Mentorship Style:** Harvey is creative, communicative, and evidence-driven, focusing on impactful modeling and clear data storytelling. He is an active listener who enjoys helping teams translate complex outputs into persuasive, high-level narratives that drive decision-making.
-
-</div>
-</details>
-:::
-
-### {#jeffrey-yuan-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Jeffrey Yuan
-:::
-
-::: {.profile-photo .left}
-![](images/jeffrey.jpg){alt="Jeffrey Yuan"}
-:::
-
-::: {.profile-role}
-Fourth-year BS/MS Student in Statistics and Data Science, Northwestern University
-:::
-
-Jeffrey is passionate about data science, machine learning, and AI, and currently works as a Data Scientist at CME Group. His work has explored topics such as graph neural networks, recommendation systems, LLM chain-of-thought reasoning, and agentic AI tools for complex data workflows.
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-On campus, Jeffrey’s research focuses on applying statistical and machine learning methods to problems in drug discovery and medical AI, including improving reasoning and counterfactual analysis in large language models. He also enjoys teaching and mentoring students in statistics and data science and has served as a teaching assistant for Northwestern’s Data Science sequence and Advanced Machine Learning courses. Outside of data science, he enjoys playing basketball, swimming, and exploring new food spots around Chicago.
-
-**Mentorship Style:** At DataFest, Jeffrey is excited to collaborate with different teams, dive into new datasets, and uncover the interesting stories hidden in data.
-
-</div>
-</details>
-:::
-
-### {#jake-miller-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Jake Miller
-:::
-
-::: {.profile-photo .right}
-![](images/jake.jpg){alt="Jake Miller"}
-:::
-
-::: {.profile-role}
-Data Science Senior, Northwestern University
-:::
-
-Throughout his college career, Jake has taken many classes in the Statistics department and has especially enjoyed his coursework in machine learning techniques.
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-Some projects he has worked on include building and quantizing a CNN model to create a lightweight word detection model and building a dashboard to help break down call data for a non-profit law firm. Though he started full-time work in September, he is currently working on a personal project to build an NBA salary cap manager application.
-
-**Mentorship Style:** As a mentor, Jake hopes to be a great sounding board for his mentees to bounce ideas off of. Jake also loves to talk more about his school and career path to give insights in any way and place that he can.
-
-</div>
-</details>
-:::
-
-### {#kyle-williams-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Kyle Williams
-:::
-
-::: {.profile-photo .left}
-![](images/kyle.jpg){alt="Kyle Williams"}
-:::
-
-::: {.profile-role}
-Software Engineer, Lakeview Investment Group
-:::
-
-Kyle earned his BS in Computer Science with a Minor in Data Science in June 2023, followed by an MS in Computer Science in June 2024. While he took a majority of his courseload in the CS Department, it is the application of math, statistics, and science through code that is the most interesting to him.
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-Kyle has always been drawn to Machine Learning and Data Analysis. Being able to understand and communicate about data makes him feel powerful and responsible.
-
-As a part of his master’s, Kyle completed a Thesis on LLMs (Large Language Models), where he augmented the attention mechanism to use Euclidean distance instead of dot-product to improve the performance of small models on OpenBookQA by 14%. Currently, Kyle is helping build high-speed, real-time dashboards and trading systems to display important statistics and execute orders when certain triggers are reached.
-
-**Mentorship Style:** Kyle’s greatest strength as a mentor is his patience. As a triplet, Kyle had to share everything – even a birthday – and it’s made him a great listener, effective mediator and strong communicator. Kyle loves talking about code, and he hopes to be a resource for any student who wants to learn more about what it means to be a Computer Scientist in industry. Outside of tech, Kyle’s also a big fan of wrestling and football—and always happy to connect over either!
-
-</div>
-</details>
-:::
-
-
-### {#harrison-gillespie-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Harrison Gillespie
-:::
-
-::: {.profile-photo .right}
-![](images/harrison.jpg){alt="Harrison Gillespie"}
-:::
-
-::: {.profile-role}
-Master's student, Computer Science, Northwestern University
-:::
-
-Harrison is a Master’s student in Computer Science at Northwestern University, where he also earned his B.S. in Computer Science with minors in Data Science & Engineering and Business Institutions. His academic and professional interests center on applied AI and data driven decision making.
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-During his time at Northwestern, Harrison has gained industry experience through multiple data science and analytics internships. He previously worked as a Technology Analyst at a private equity firm which included a project analyzing ESG data across 10,000+ residential properties to uncover cost inefficiencies and resource usage patterns, ultimately informing a proposal for more sustainable and cost effective management strategies. He also served as an Analytics Intern at Caterpillar, where his work included projects that leveraged agentic AI to collect, synthesize, and identify trends in machine health metrics and other customer data. Following graduation, Harrison will join Caterpillar full-time as a Data Scientist within their Data & AI group. In addition to his professional work, he was part of the team that earned the People’s Choice Award and Honorable Mention at last year’s DataFest.
-
-**Mentorship Style:** Harrison approaches mentorship with a strong emphasis on adaptability, learning, and team centered support. He focuses on meeting teams where they are, whether that means helping clarify problem direction or providing structure during the high intensity moments. He aims to be a calm, steady presence when teams feel stuck, helping them regain momentum through thoughtful guidance rather than prescriptive solutions. Harrison is also happy to share insights on his experience with recruiting and working in the data science field.
-
-</div>
-</details>
-:::
-
-### {#isabel-knight-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Isabel Knight
-:::
-
-::: {.profile-photo .left}
-![](images/isabel.jpg){alt="Isabel Knight"}
-:::
-
-::: {.profile-role}
-Associate, Forensic Data and Analytics at Ankura 
-:::
-
-Isabel is a recent graduate of Northwestern University, where she earned a degree in Data Science with minors in Spanish and Legal Studies. She is interested in the intersection of technology and law. At Ankura, her work focuses on data-driven investigations, including investment fraud, as well as supporting litigation and trial strategy through data analysis.
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-During her time at Northwestern, Isabel served as a teaching assistant for two years in the Department of Statistics and Data Science, primarily supporting coursework in the STAT 303 sequence and STAT 302. Isabel also gained industry experience through two summers interning at Toyota within the HR People Analytics team. There, she applied her data science skill set to a variety of impactful projects, including developing an attrition model in Python to predict employee turnover. Currently, Isabel applies her experience to clean, analyze, and visualize large, complex datasets in support of client-facing investigations and litigation matters. Her work often involves transforming unstructured or messy data into clear, actionable insights. Outside of work, Isabel enjoys spending time with her family and keeping up with reality TV, especially Survivor and The Traitors!
-
-
-**Mentorship Style:** Isabel approaches mentorship with a strong emphasis on collaboration, curiosity, and inclusivity. The best ideas come from open dialogue and values creating an environment where every team member feels comfortable sharing their thoughts, regardless of experience level. Drawing from her background as both a teaching assistant and young professional, she enjoys helping others connect foundational concepts to real-world applications, making complex problems feel more approachable. As a mentor, she aims to foster a team dynamic where individuals feel empowered to contribute meaningfully and support one another.
-
-</div>
-</details>
-:::
-
-### {#aryaman-chawla-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Aryaman Chawla
-:::
-
-::: {.profile-photo .right}
-![](images/aryaman.jpeg){alt="Aryaman Chawla"}
-:::
-
-::: {.profile-role}
-Masters student, CS, Northwestern University
-:::
-
-Aryaman has a background across a variety of domains such as quantum computing, cryptography, symbolic AI and ML/DL. 
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-He was the first runner-up in Datafest 2025, and is excited to share his experience.
-
-**Mentorship Style:** His focus is on helping teams break down complex problems to build practical solutions, and communicate results clearly.
-
-</div>
-</details>
-:::
-
-### {#raman-khurana-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Raman Khurana
-:::
-
-::: {.profile-photo .left}
-![](images/raman.jpg){alt="Raman Khurana"}
-:::
-
-::: {.profile-role}
-LLM/ML Researcher and Lecturer, Northwestern University
-:::
-
-Raman is a Postdoctoral Researcher at the Center for Deep Learning and a Lecturer in the MS in Machine Learning & Data Science program at Northwestern University.
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-With a PhD in Physics and over 15 years of experience working with large-scale data, he brings a unique blend of scientific rigor and AI innovation to his work. At CERN, he contributed to the Nobel Prize-winning discovery of the Higgs boson. His current research focuses on time series forecasting, automated feature engineering for streaming data, and generative AI
-
-Raman builds agentic AI systems using open-source small- and medium-sized models and explores methods to apply them to real-world business problems. Drawing on his physics background, he developed a physics-inspired feature generator that models time series data as a flowing river. He finds joy in exploring numbers and algorithms but finds it even more rewarding to share those experiences with fellow data scientists in industry and the next generation of data professionals in the MS in Machine Learning & Data Science program. For Raman, the true excitement lies not just in solving complex problems, but in making those insights accessible, collaborative, and impactful.
-
-</div>
-</details>
-:::
-
-### {#david-gormley-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-David Gormley
-:::
-
-::: {.profile-photo .right}
-![](images/david.jpg){alt="David Gormley"}
-:::
-
-::: {.profile-role}
-NLP research associate, Stanford
-:::
-
-David is an education-NLP research associate under Professors Loeb and Demszky at Stanford GSE. H
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-He is interested in co-designing NLP-based education tools with students, educators, and researchers to support young learners. As a data scientist, David specializes in scaled NLP, though he also has experience with computer vision and exploring novel ML modeling approaches.
-
-**Mentorship Style:** His mentorship style is rooted in pedagogy: he aims to create a student-centered environment where students feel empowered to use data science to tackle problems they care about.
-
-</div>
-</details>
-:::
-
-
-### {#sutter-augur-profile .toc-super}
-
-::: {.profile-card}
-
-::: {.profile-topbar}
-::: {.profile-topbar-left}
-::: {.guest-label}
-Mentor
-:::
-:::
-
-[Go back to top ↑](#top){.back-to-top}
-:::
-
-::: {.profile-name}
-Sutter Augur
-:::
-
-::: {.profile-photo .left}
-![](images/sutter.jpg){alt="Sutter Augur"}
-:::
-
-::: {.profile-role}
-BS-MS student in Data Science & Statistics, Northwestern University
-:::
-
-Sutter's academic and professional interests center on machine learning, regression analysis, and statistical inference.
-
-<details class="profile-details">
-<summary>Read full profile</summary>
-
-<div class="details-content">
-
-His experience includes developing RAG models related to energy policy, building interactive maps in R, visualizing neural networks, and working with traditional machine learning methods such as ensembling, boosting, and random forests. He is currently an Incoming Data Science Intern at Strata Decision Technologies, where he will be working with RAG systems and custom GPT models.
-
-**Mentorship Style:** As a mentor, Sutter aims to be positive, approachable, and supportive so that mentees feel comfortable asking him for advice. He hopes to share practical insights from his DataFest experience last year, including what worked well, what did not, and what set the winning teams apart!
 
 </div>
 </details>
