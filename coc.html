@@ -184,8 +184,8 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#general-rules" id="toc-general-rules" class="nav-link active" data-scroll-target="#general-rules">General Rules</a></li>
-  <li><a href="#presentation-rules" id="toc-presentation-rules" class="nav-link" data-scroll-target="#presentation-rules">Presentation rules</a></li>
-  <li><a href="#guidelines-to-students" id="toc-guidelines-to-students" class="nav-link" data-scroll-target="#guidelines-to-students">Guidelines to students</a></li>
+  <li><a href="#presentation-rules" id="toc-presentation-rules" class="nav-link" data-scroll-target="#presentation-rules">Presentation Rules</a></li>
+  <li><a href="#tips-for-students" id="toc-tips-for-students" class="nav-link" data-scroll-target="#tips-for-students">Tips for Students</a></li>
   <li><a href="#code-of-conduct" id="toc-code-of-conduct" class="nav-link" data-scroll-target="#code-of-conduct">Code of Conduct</a></li>
   </ul>
 </nav>
@@ -212,44 +212,294 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<style>
+:root {
+  --df-purple: #4E2A84;
+  --df-purple-dark: #3b1f63;
+  --df-purple-soft: rgba(78, 42, 132, 0.07);
+  --df-text: #2f2f35;
+  --df-muted: #6b7280;
+  --df-border: rgba(78, 42, 132, 0.14);
+  --df-shadow: 0 10px 24px rgba(46, 16, 84, 0.08);
+  --warn: #b45309;  --warn-soft: #fff7ed;
+  --ok: #0f766e;    --ok-soft: #ecfdf5;
+  --no: #b91c1c;    --no-soft: #fef2f2;
+}
+
+/* ---------- Key facts ---------- */
+.key-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+  margin: 0.5rem 0 1.8rem;
+}
+.kf {
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 16px;
+  padding: 1rem 0.8rem;
+  text-align: center;
+  box-shadow: var(--df-shadow);
+}
+.kf .icon { font-size: 1.7rem; line-height: 1; }
+.kf .big { font-size: 1.35rem; font-weight: 800; margin-top: 0.35rem; line-height: 1.15; }
+.kf .small { font-size: 0.84rem; opacity: 0.85; margin-top: 0.15rem; }
+
+/* ---------- Rule lists ---------- */
+.rule-list { display: grid; gap: 0.75rem; margin: 0.8rem 0 1.8rem; }
+.rule {
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  gap: 0.9rem;
+  align-items: start;
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  box-shadow: var(--df-shadow);
+}
+.rule .icon {
+  width: 46px; height: 46px; border-radius: 12px;
+  background: var(--df-purple-soft);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.35rem;
+}
+.rule .head { font-weight: 800; color: var(--df-text); margin-bottom: 0.15rem; }
+.rule .text { color: var(--df-text); line-height: 1.55; font-size: 0.96rem; }
+.rule .text strong { color: var(--df-purple); }
+
+.rule.warn { background: var(--warn-soft); border-color: rgba(180, 83, 9, 0.28); }
+.rule.warn .icon { background: rgba(180, 83, 9, 0.12); }
+.rule.warn .head { color: var(--warn); }
+
+/* ---------- Mentor do / don't ---------- */
+.mentor-box {
+  background: var(--df-purple-soft);
+  border-radius: 16px;
+  padding: 1.1rem 1.2rem;
+  margin: 0.2rem 0 1.8rem;
+}
+.mentor-box .title { font-weight: 800; font-size: 1.1rem; color: var(--df-purple); margin-bottom: 0.3rem; }
+.mentor-box .intro { color: var(--df-text); line-height: 1.55; margin-bottom: 0.8rem; }
+.dodont { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+.dodont > div { border-radius: 12px; padding: 0.8rem 1rem; background: #fff; }
+.dodont .do   { border-left: 4px solid var(--ok); }
+.dodont .dont { border-left: 4px solid var(--no); }
+.dodont .label { font-weight: 800; margin-bottom: 0.35rem; }
+.dodont .do .label { color: var(--ok); }
+.dodont .dont .label { color: var(--no); }
+.dodont ul { margin: 0; padding-left: 1.1rem; }
+.dodont li { line-height: 1.5; margin-bottom: 0.25rem; font-size: 0.94rem; }
+
+/* ---------- Deadline banner ---------- */
+.deadline {
+  display: flex; align-items: center; gap: 1rem;
+  background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
+  color: #fff;
+  border-radius: 16px;
+  padding: 1rem 1.3rem;
+  margin: 0.8rem 0 0.9rem;
+  box-shadow: var(--df-shadow);
+}
+.deadline .icon { font-size: 2.2rem; line-height: 1; }
+.deadline .big { font-size: 1.2rem; font-weight: 800; }
+.deadline .small { opacity: 0.88; font-size: 0.93rem; line-height: 1.45; }
+
+/* ---------- Tips ---------- */
+.tips {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 0.8rem 0 1.8rem;
+}
+.tip {
+  background: #fff;
+  border: 1px solid var(--df-border);
+  border-top: 5px solid var(--df-purple);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  box-shadow: var(--df-shadow);
+}
+.tip .icon { font-size: 1.8rem; line-height: 1; }
+.tip .head { font-weight: 800; font-size: 1.05rem; color: var(--df-text); margin: 0.4rem 0 0.25rem; }
+.tip .text { color: var(--df-muted); line-height: 1.55; font-size: 0.94rem; }
+.tool-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.55rem; }
+.tool-chips span {
+  background: var(--df-purple-soft);
+  color: var(--df-purple);
+  font-weight: 700;
+  font-size: 0.8rem;
+  border-radius: 999px;
+  padding: 0.18rem 0.6rem;
+}
+
+/* ---------- Code of conduct ---------- */
+.coc {
+  display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap;
+  border: 2px solid var(--df-purple);
+  border-radius: 18px;
+  padding: 1.1rem 1.3rem;
+  margin: 0.8rem 0 1rem;
+}
+.coc .icon { font-size: 2.4rem; line-height: 1; }
+.coc .body { flex: 1; min-width: 220px; line-height: 1.55; }
+.coc .body b { color: var(--df-purple); display: block; font-size: 1.1rem; }
+.coc-btn {
+  display: inline-block;
+  background: var(--df-purple);
+  color: #fff !important;
+  font-weight: 800;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+@media (max-width: 800px) {
+  .key-facts { grid-template-columns: repeat(2, 1fr); }
+  .dodont, .tips { grid-template-columns: 1fr; }
+}
+</style>
+
+<div class="key-facts">
+  <div class="kf"><div class="icon">👥</div><div class="big">3–5</div><div class="small">students per team</div></div>
+  <div class="kf"><div class="icon">⏰</div><div class="big">11:45 am</div><div class="small">Sunday submission deadline</div></div>
+  <div class="kf"><div class="icon">📄</div><div class="big">PDF</div><div class="small">slides + 1-page write-up</div></div>
+  <div class="kf"><div class="icon">🏆</div><div class="big">4 awards</div><div class="small">1st, 2nd, 3rd &amp; people's choice</div></div>
+</div>
 <section id="general-rules" class="level2">
 <h2 class="anchored" data-anchor-id="general-rules">General Rules</h2>
-<ul>
-<li><p>Students compete in teams of 2 - 5 people.</p></li>
-<li><p>Students from Northwestern and the University of Chicago may form teams together, i.e., a single team may have students of both universities.</p></li>
-<li><p>Any additional data used in the project must be publicly available or openly licensed.</p></li>
-<li><p>All interactive dashboards must be deployed online.</p></li>
-<li><p>All slide decks and write ups must be submitted as a PDF document.</p></li>
-<li><p>It’s a friendly competition, so collaboration between teams is encouraged. However, teams will compete each other for prizes.</p></li>
-<li><p>You can come and go as you please, but all work must be completed at the indicated venue for the day.</p></li>
-<li><p>Before downloading the dataset you must sign the Non-Disclosure Agreement by agreeing to the terms of use and entering your name and email address. At the end of DataFest, delete all data from thumb drives, hard drives, etc. The data are sensitive.</p></li>
-<li><p>Should members of your team drop out at the last minute, you might be merged with another team who is also missing members.</p></li>
-<li><p>Mentors will be present for guidance at certain times of the competition, which will be announced close to the event. They are likely to have different areas of expertise, so ask accordingly. Feel free to ask anything. This is not an exam, but a collaboratory competition. Do not expect the mentors to write code for you, or do data management, etc. They are there to help point you in the right direction, but you’re responsible for getting there on your own. Schedule of mentors will be made available at the beginning of the event.</p></li>
-</ul>
+<div class="rule-list">
+  <div class="rule"><div class="icon">👥</div><div>
+    <div class="head">Teams</div>
+    <div class="text">Students compete in <strong>teams of 3–5</strong>. Teams can mix students from Northwestern and the University of Chicago.</div>
+  </div></div>
+
+  <div class="rule"><div class="icon">🔄</div><div>
+    <div class="head">If teammates drop out</div>
+    <div class="text">If members of your team drop out at the last minute, you may be merged with another team that is also missing members.</div>
+  </div></div>
+
+  <div class="rule"><div class="icon">🌐</div><div>
+    <div class="head">External data</div>
+    <div class="text">Any additional data you use must be <strong>publicly available or openly licensed</strong>.</div>
+  </div></div>
+
+  <div class="rule"><div class="icon">📊</div><div>
+    <div class="head">Deliverables</div>
+    <div class="text">Interactive dashboards must be <strong>deployed online</strong>. Slide decks and write-ups must be submitted as <strong>PDF</strong> documents.</div>
+  </div></div>
+
+  <div class="rule"><div class="icon">🤝</div><div>
+    <div class="head">Friendly competition</div>
+    <div class="text">Collaboration between teams is encouraged, but teams still compete against each other for prizes.</div>
+  </div></div>
+
+  <div class="rule"><div class="icon">📍</div><div>
+    <div class="head">Where you work</div>
+    <div class="text">Come and go as you please, but <strong>all work must be completed at the indicated venue</strong> for that day.</div>
+  </div></div>
+
+  <div class="rule warn"><div class="icon">🔒</div><div>
+    <div class="head">Data confidentiality (important!)</div>
+    <div class="text">Before downloading the dataset, you must <strong>sign the Non-Disclosure Agreement</strong> by agreeing to the terms of use and entering your name and email address. The data are sensitive: at the end of DataFest, <strong>delete all data</strong> from thumb drives, hard drives, and any other storage.</div>
+  </div></div>
+</div>
+
+<div class="mentor-box">
+  <div class="title">🧭 Working with mentors</div>
+  <div class="intro">
+    Mentors will be available at set times during the competition; their schedule will be shared at the beginning of the event.
+    They have different areas of expertise, so ask accordingly. This isn't an exam; it's a collaborative competition, so feel free to ask anything!
+  </div>
+  <div class="dodont">
+    <div class="do">
+      <div class="label">✓ Mentors will</div>
+      <ul>
+        <li>Answer your questions</li>
+        <li>Help point you in the right direction</li>
+        <li>Share advice from their area of expertise</li>
+      </ul>
+    </div>
+    <div class="dont">
+      <div class="label">✗ Mentors won't</div>
+      <ul>
+        <li>Write code for you</li>
+        <li>Do your data management</li>
+        <li>Build the solution for you. Getting there is your team's job!</li>
+      </ul>
+    </div>
+  </div>
+</div>
 </section>
 <section id="presentation-rules" class="level2">
-<h2 class="anchored" data-anchor-id="presentation-rules">Presentation rules</h2>
-<ul>
-<li><p>The maximum time / number of slides to present for each team will be announced at the beginning of the event.</p></li>
-<li><p>All team members must be present for the presentation, but not all team members need to actually speak (given the time limitation).</p></li>
-<li><p>Your presentation must be uploaded in the link provided by 11:45 am on Sunday. If using a web-based tool like GoogleDocs or Prezi, please export to PDF and send the PDF as your submission, you will not have time to log on/off to your account during the presentations.</p></li>
-<li><p>Along with your presentation you will also turn in a one-page write-up of your project. You can think about this as the text of your presentation. The judges will refer to these during deliberation.</p></li>
-<li><p>Awards will be given to four teams - first, second, third place, and people’s choice.</p></li>
-<li><p>Winners will be awarded the ASA Student membership, along with other prizes that will be announced later.</p></li>
-</ul>
+<h2 class="anchored" data-anchor-id="presentation-rules">Presentation Rules</h2>
+<div class="deadline">
+  <div class="icon">⏰</div>
+  <div>
+    <div class="big">Submit by 11:45 am on Sunday</div>
+    <div class="small">Upload your presentation (PDF) and one-page write-up to the link provided. Using Google Slides, Prezi, or another web tool? Export to PDF; there won't be time to log in to your account during presentations.</div>
+  </div>
+</div>
+
+<div class="rule-list">
+  <div class="rule"><div class="icon">⏱️</div><div>
+    <div class="head">Time &amp; slide limits</div>
+    <div class="text">The maximum presentation time and number of slides will be announced at the beginning of the event.</div>
+  </div></div>
+
+  <div class="rule"><div class="icon">🙋</div><div>
+    <div class="head">Who presents</div>
+    <div class="text"><strong>All team members must be present</strong> for the presentation, but not everyone needs to speak, given the time limit.</div>
+  </div></div>
+
+  <div class="rule"><div class="icon">📝</div><div>
+    <div class="head">One-page write-up</div>
+    <div class="text">Along with your slides, turn in a <strong>one-page write-up</strong> of your project. Think of it as the text of your presentation. The judges refer to it during deliberation.</div>
+  </div></div>
+
+  <div class="rule"><div class="icon">🏆</div><div>
+    <div class="head">Awards &amp; prizes</div>
+    <div class="text">Awards go to four teams: <strong>first, second, and third place, and people's choice</strong>. Winners receive an <strong>ASA student membership</strong>, along with other prizes to be announced.</div>
+  </div></div>
+</div>
 </section>
-<section id="guidelines-to-students" class="level2">
-<h2 class="anchored" data-anchor-id="guidelines-to-students">Guidelines to students</h2>
-<ul>
-<li><p>We recommend that every member of the team <strong>bring a laptop</strong>.You might find it helpful to have a mix of PCs and Macs, since they have different strengths.</p></li>
-<li><p>We recommend that you make sure beforehand that the software you will be using throughout the weekend is <strong>properly installed and running</strong> on your computer. You will probably be working with a large dataset so <strong>make sure that you have the space</strong> for it on your drive.</p></li>
-<li><p>We strongly recommend you <strong>create a small data set</strong> that you can use to test things on. Then, if it works out, you can apply your procedure to the large dataset. Some procedures can take a long time to run on large data sets, and so it will be comforting to know that your procedure works (because you tested it on a smaller data set) while you wait. We recommend taking a random sample of rows from the original data set, but there might be other approaches you find useful.</p></li>
-<li><p>This is a collaborative event, and team work is required. We recommend creating an <strong>interdisciplinary team</strong> with a variety of skills. Find friends who are skilled in different software like Python, R, Tableau, AWS, SAS, or any other software package that you feel will be helpful. We encourage interdisciplinary educational backgrounds. For example, a team might consist of students studying Data Science, Mathematics, Computer Science, Business, and Art.</p></li>
-</ul>
+<section id="tips-for-students" class="level2">
+<h2 class="anchored" data-anchor-id="tips-for-students">Tips for Students</h2>
+<div class="tips">
+  <div class="tip">
+    <div class="icon">💻</div>
+    <div class="head">Everyone brings a laptop</div>
+    <div class="text">We recommend every team member bring a laptop. A mix of PCs and Macs can help, since they have different strengths.</div>
+  </div>
+  <div class="tip">
+    <div class="icon">⚙️</div>
+    <div class="head">Set up before you arrive</div>
+    <div class="text">Make sure your software is properly installed and running, and that you have enough disk space for a large dataset.</div>
+  </div>
+  <div class="tip">
+    <div class="icon">🧪</div>
+    <div class="head">Test on a small sample first</div>
+    <div class="text">Create a small dataset (for example, a random sample of rows) to test your code. Once it works, run it on the full data. Some procedures take a long time on large datasets, so it's reassuring to know your code works while you wait.</div>
+  </div>
+  <div class="tip">
+    <div class="icon">🧩</div>
+    <div class="head">Build an interdisciplinary team</div>
+    <div class="text">Teamwork is essential. Find teammates with different skills and backgrounds, such as Data Science, Mathematics, Computer Science, Business, or Art.</div>
+    <div class="tool-chips"><span>Python</span><span>R</span><span>Tableau</span><span>AWS</span><span>SAS</span><span>…and more</span></div>
+  </div>
+</div>
 </section>
 <section id="code-of-conduct" class="level2">
 <h2 class="anchored" data-anchor-id="code-of-conduct">Code of Conduct</h2>
-<p>Everyone must follow the ASA <a href="https://ww2.amstat.org/education/datafest/pdfs/ASA-DataFestCoC.pdf">Code of Conduct</a> during the entire duration of the event.</p>
+<div class="coc">
+  <div class="icon">🛡️</div>
+  <div class="body">
+    <b>ASA DataFest Code of Conduct</b>
+    Everyone must follow the Code of Conduct for the entire duration of the event.
+  </div>
+  <a class="coc-btn" href="https://ww2.amstat.org/education/datafest/pdfs/ASA-DataFestCoC.pdf" target="_blank">Read the Code of Conduct →</a>
+</div>
 
 
 </section>
