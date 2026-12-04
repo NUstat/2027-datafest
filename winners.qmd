@@ -269,7 +269,7 @@ format: html
       <li>The analysis <strong>connected actionable drivers</strong>, especially geographic variation and MyChart activation, <strong>to a concrete intervention</strong>: targeted reminders, calls, and care coordination.</li>
       <li>He showed strong analytical maturity by <strong>emphasizing interpretability</strong>, patient-level prediction, class imbalance, regularization, and the limitations of the available data, and answered the judges' questions convincingly.</li>
     </ul>
-    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>It was the most <strong>complete end-to-end solution</strong>: a compelling problem, credible analysis, a usable prototype, solid answers to the judges' questions, and a clear path from prediction to intervention and savings.</div></div>
+    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>Emmanuel made it easy to picture how his work could help. A patient goes home after a fracture and never makes it back for follow-up. His prototype showed how clinic staff could spot that risk early and reach out while there was still time to help. That made the value of his analysis easy to see.</div></div>
   </div>
 </div>
 
@@ -291,7 +291,7 @@ format: html
       <li>Their <strong>recommendations were practical and data-driven</strong>: new clinics or partnerships, improved digital scheduling, community access hubs, and a real-time journey dashboard.</li>
       <li>The <strong>deck was especially polished visually</strong>, using maps, care-journey diagrams, and a clear narrative arc from patient problem to solution.</li>
     </ul>
-    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>It combined a <strong>strong equity-centered story</strong> with visually effective analysis and thoughtful, <strong>practically implementable recommendations</strong> that could improve access in rural and underserved areas.</div></div>
+    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>By following Emre’s trip to get care, the team made you think about what it takes to get to an appointment when the clinic is far from home. Their maps showed where other patients faced the same long trips, helping the audience see where a local clinic partnership could make the biggest difference.</div></div>
   </div>
 </div>
 
@@ -314,7 +314,7 @@ format: html
       <li>They connected care-path fragmentation to hospital finances, using <strong>external payment benchmarks</strong> to show how avoidable repeat encounters create excess costs.</li>
       <li>Their <strong>recommendations were highly implementable</strong>: better advance staffing, earlier bed planning, targeted care coordination, and a phased rollout using existing EHR data.</li>
     </ul>
-    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>It stood out for combining an original, <strong>interpretable modeling approach with highly specific operational decisions</strong> that hospital managers could act on quickly.</div></div>
+    <div class="why"><div class="icon">💡</div><div><b>Why it won</b>The team showed what a few days’ notice could mean for a hospital. If several patients are likely to need rehab after discharge, staff could start arranging placements while those patients are still on the ward. That example made it easy to see how the model could help patients move to the next stage of care sooner.</div></div>
   </div>
 </div>
 
