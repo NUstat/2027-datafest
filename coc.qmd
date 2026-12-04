@@ -182,7 +182,7 @@ format: html
 
   <div class="rule"><div class="icon">🔄</div><div>
     <div class="head">If teammates drop out</div>
-    <div class="text">If members of your team drop out at the last minute, you may be merged with another team that is also missing members.</div>
+    <div class="text">If members of your team drop out at the last minute, you will be merged with another team that is also missing members.</div>
   </div></div>
 
   <div class="rule"><div class="icon">🌐</div><div>
