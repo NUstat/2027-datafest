@@ -244,6 +244,16 @@ ul.task-list li input[type="checkbox"] {
 .kf .icon { font-size: 1.7rem; line-height: 1; }
 .kf .big { font-size: 1.35rem; font-weight: 800; margin-top: 0.35rem; line-height: 1.15; }
 .kf .small { font-size: 0.84rem; opacity: 0.85; margin-top: 0.15rem; }
+.kf-link {
+  display: block;
+  text-decoration: none !important;
+  color: #fff !important;
+  background: linear-gradient(135deg, #6b3fb0, var(--df-purple));
+  outline: 3px solid #ffd54a;
+  outline-offset: -3px;
+  transition: transform 0.15s ease;
+}
+.kf-link:hover { transform: translateY(-3px); }
 
 /* ---------- Rule lists ---------- */
 .rule-list { display: grid; gap: 0.75rem; margin: 0.8rem 0 1.8rem; }
@@ -362,9 +372,9 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 <div class="key-facts">
+  <a class="kf kf-link" href="signup.html"><div class="icon">📝</div><div class="big">March 1, 2027</div><div class="small">Registration deadline</div><div class="small" style="font-weight:800; opacity:1; color:#ffd54a;">Sign up →</div></a>
+  <div class="kf"><div class="icon">📅</div><div class="big">April 2–4, 2027</div><div class="small">Competition weekend</div></div>
   <div class="kf"><div class="icon">👥</div><div class="big">3–5</div><div class="small">students per team</div></div>
-  <div class="kf"><div class="icon">⏰</div><div class="big">11:45 am</div><div class="small">Sunday submission deadline</div></div>
-  <div class="kf"><div class="icon">📄</div><div class="big">PDF</div><div class="small">slides + 1-page write-up</div></div>
   <div class="kf"><div class="icon">💰</div><div class="big">Cash prizes</div><div class="small">for 4 winning teams</div></div>
 </div>
 <section id="general-rules" class="level2">
@@ -437,7 +447,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="deadline">
   <div class="icon">⏰</div>
   <div>
-    <div class="big">Submit by 11:45 am on Sunday</div>
+    <div class="big">Submit by 11:45 am on Sunday, April 4</div>
     <div class="small">Upload your presentation (PDF) and one-page write-up to the link provided. Using Google Slides, Prezi, or another web tool? Export to PDF; there won't be time to log in to your account during presentations.</div>
   </div>
 </div>
