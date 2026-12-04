@@ -276,7 +276,7 @@ format: html
 </div>
 ```
 
-## DataFest 2026 Guests
+## Looking back: DataFest 2026 Guests
 
 <p class="year-intro">A look back at the distinguished guests who joined us in 2026. Click a card to read their full profile.</p>
 
