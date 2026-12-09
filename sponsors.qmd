@@ -57,6 +57,19 @@ format: html
   line-height: 1.35;
 }
 
+/* Featured sponsor with a description (spans the full row) */
+.logo-card.featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  text-align: left;
+  gap: 1.4rem;
+}
+.logo-card.featured .logo-box { flex: 0 0 42%; margin-bottom: 0; height: 90px; }
+.logo-card.featured .featured-body { flex: 1; }
+.logo-card.featured .logo-name { border-top: none; padding-top: 0; font-size: 1.05rem; color: var(--df-purple); }
+.logo-card.featured .logo-desc { font-size: 0.93rem; color: var(--df-muted); line-height: 1.55; margin-top: 0.35rem; }
+
 /* ---------- Impact strip ---------- */
 .impact {
   background: linear-gradient(135deg, var(--df-purple), var(--df-purple-dark));
@@ -129,6 +142,8 @@ format: html
 
 @media (max-width: 800px) {
   .logo-wall, .opps { grid-template-columns: 1fr; }
+  .logo-card.featured { flex-direction: column; text-align: center; }
+  .logo-card.featured .logo-box { flex: none; width: 100%; }
   .impact-stats { grid-template-columns: repeat(2, 1fr); }
 }
 </style>
@@ -145,6 +160,13 @@ format: html
   <div class="logo-card">
     <div class="logo-box"><img src="images/McCormick_logo.png" alt="McCormick School of Engineering, Northwestern University"></div>
     <div class="logo-name">McCormick School of Engineering, Northwestern University</div>
+  </div>
+  <div class="logo-card featured">
+    <div class="logo-box"><img src="images/Weinberg_logo.png" alt="Northwestern Weinberg College of Arts and Sciences"></div>
+    <div class="featured-body">
+      <div class="logo-name">Simeon E. Leland Forum</div>
+      <div class="logo-desc">The Simeon E. Leland Forum was established by members of the University community in grateful recognition of Simeon E. Leland's outstanding contribution to the University's cultural life while he was Dean of the College of Arts and Sciences from 1946 to 1966.</div>
+    </div>
   </div>
   <div class="logo-card">
     <div class="logo-box"><img src="images/ASA.jpg" alt="American Statistical Association"></div>
